@@ -1,0 +1,201 @@
+ProductID,ProductName,Category,Supplier,Warehouse,StockQty,ReorderLevel,UnitCost,UnitPrice,StockValue,LastRestockDate,UnitsSoldLast30Days,StockStatus,LeadTimeDays,ProductRating
+P4001,Tablet - Model 36,Electronics,Apex Traders,Ahmedabad,64,42,4171.0,5274.0,266944.0,2025-11-15,64,In Stock,20,4.4
+P4002,Stapler - Model 7,Stationery,Prime Imports,Mumbai,186,47,378.0,538.0,70308.0,2025-11-10,8,In Stock,19,3.4
+P4003,Desk Organizer - Model 28,Stationery,Metro Wholesale,Ahmedabad,0,56,297.0,422.0,0.0,2025-08-31,91,Out of Stock,12,4.7
+P4004,Trimmer - Model 6,Personal Care,Sunrise Distributors,Delhi,58,25,500.0,807.0,29000.0,2025-10-04,17,In Stock,4,4.6
+P4005,Water Bottle - Model 35,Home & Kitchen,Apex Traders,Mumbai,39,32,406.0,551.0,15834.0,2025-10-28,29,In Stock,7,4.2
+P4006,LED Monitor - Model 37,Electronics,Apex Traders,Bengaluru,77,69,4192.0,5241.0,322784.0,2025-10-28,34,In Stock,12,3.8
+P4007,Gel Pen Box - Model 6,Stationery,Apex Traders,Delhi,18,24,145.0,199.0,2610.0,2025-11-28,5,Low Stock,6,4.7
+P4008,Sunscreen - Model 33,Personal Care,Sunrise Distributors,Mumbai,17,65,740.0,975.0,12580.0,2025-10-20,82,Low Stock,3,4.0
+P4009,Power Bank - Model 28,Electronics,Global Supplies,Ahmedabad,142,50,1887.0,2747.0,267954.0,2025-08-28,81,In Stock,3,3.4
+P4010,Shoe Rack - Model 32,Furniture,Global Supplies,Delhi,134,61,3987.0,6567.0,534258.0,2025-11-07,110,In Stock,2,4.0
+P4011,Bookshelf - Model 20,Furniture,Prime Imports,Delhi,25,33,2560.0,4093.0,64000.0,2025-10-07,55,Low Stock,7,5.0
+P4012,Cookware Set - Model 6,Home & Kitchen,Global Supplies,Mumbai,54,39,600.0,993.0,32400.0,2025-11-02,41,In Stock,9,3.4
+P4013,Shoe Rack - Model 5,Furniture,Apex Traders,Kolkata,52,38,1802.0,2776.0,93704.0,2025-09-13,26,In Stock,8,3.5
+P4014,Moisturizer - Model 1,Personal Care,Global Supplies,Bengaluru,27,20,229.0,334.0,6183.0,2025-12-05,24,In Stock,6,3.8
+P4015,Gel Pen Box - Model 36,Stationery,Prime Imports,Ahmedabad,7,62,102.0,171.0,714.0,2025-11-08,51,Low Stock,12,3.6
+P4016,Water Bottle - Model 20,Home & Kitchen,Sunrise Distributors,Mumbai,218,69,201.0,293.0,43818.0,2025-10-05,63,In Stock,15,3.8
+P4017,Basmati Rice 5kg - Model 33,Groceries,Sunrise Distributors,Ahmedabad,0,70,302.0,418.0,0.0,2025-11-09,84,Out of Stock,2,3.4
+P4018,Bookshelf - Model 39,Furniture,Metro Wholesale,Delhi,22,54,3865.0,5144.0,85030.0,2025-11-11,53,Low Stock,2,4.7
+P4019,Cookware Set - Model 1,Home & Kitchen,Prime Imports,Delhi,209,67,665.0,840.0,138985.0,2025-10-03,166,In Stock,7,3.0
+P4020,Moisturizer - Model 4,Personal Care,Metro Wholesale,Kolkata,153,62,386.0,536.0,59058.0,2025-12-06,101,In Stock,14,4.0
+P4021,Study Table - Model 19,Furniture,Sunrise Distributors,Mumbai,28,31,778.0,969.0,21784.0,2025-10-31,35,Low Stock,9,3.8
+P4022,Office Chair - Model 30,Furniture,Global Supplies,Mumbai,63,56,3983.0,5483.0,250929.0,2025-08-28,0,In Stock,16,4.6
+P4023,Dinner Set - Model 15,Home & Kitchen,Metro Wholesale,Kolkata,125,75,766.0,920.0,95750.0,2025-11-03,92,In Stock,4,4.1
+P4024,Face Wash - Model 39,Personal Care,Sunrise Distributors,Bengaluru,68,37,254.0,337.0,17272.0,2025-08-28,34,In Stock,17,3.3
+P4025,USB-C Hub - Model 32,Electronics,Metro Wholesale,Delhi,95,48,2838.0,3880.0,269610.0,2025-08-20,49,In Stock,6,3.9
+P4026,Gel Pen Box - Model 24,Stationery,Sunrise Distributors,Mumbai,5,21,789.0,1075.0,3945.0,2025-09-06,31,Low Stock,14,4.1
+P4027,Webcam - Model 38,Electronics,Sunrise Distributors,Kolkata,45,52,4181.0,5641.0,188145.0,2025-11-15,65,Low Stock,13,3.2
+P4028,Air Fryer - Model 11,Home & Kitchen,Metro Wholesale,Ahmedabad,0,68,658.0,804.0,0.0,2025-11-07,110,Out of Stock,19,4.4
+P4029,Air Fryer - Model 10,Home & Kitchen,Metro Wholesale,Ahmedabad,70,40,344.0,453.0,24080.0,2025-12-06,10,In Stock,3,3.0
+P4030,Smart Watch - Model 26,Electronics,Apex Traders,Bengaluru,85,24,4350.0,5330.0,369750.0,2025-09-13,31,In Stock,6,4.9
+P4031,Mixer Grinder - Model 22,Home & Kitchen,Prime Imports,Ahmedabad,227,58,444.0,534.0,100788.0,2025-09-07,50,In Stock,4,4.4
+P4032,Shampoo - Model 11,Personal Care,Sunrise Distributors,Bengaluru,87,32,494.0,621.0,42978.0,2025-10-12,35,In Stock,15,4.4
+P4033,Power Bank - Model 32,Electronics,Metro Wholesale,Bengaluru,47,39,1268.0,1688.0,59596.0,2025-10-25,36,In Stock,19,3.9
+P4034,Shampoo - Model 15,Personal Care,Apex Traders,Delhi,61,45,353.0,541.0,21533.0,2025-09-25,23,In Stock,11,3.8
+P4035,LED Monitor - Model 8,Electronics,Sunrise Distributors,Delhi,97,31,361.0,585.0,35017.0,2025-10-13,45,In Stock,16,4.4
+P4036,Cookware Set - Model 19,Home & Kitchen,Prime Imports,Ahmedabad,23,37,871.0,1409.0,20033.0,2025-11-15,43,Low Stock,18,4.0
+P4037,Shampoo - Model 26,Personal Care,Global Supplies,Kolkata,27,57,196.0,271.0,5292.0,2025-11-20,113,Low Stock,17,4.2
+P4038,Wardrobe - Model 28,Furniture,Apex Traders,Bengaluru,197,71,4229.0,6315.0,833113.0,2025-10-10,45,In Stock,2,4.8
+P4039,Tablet - Model 39,Electronics,Global Supplies,Bengaluru,64,67,4467.0,5839.0,285888.0,2025-08-28,71,Low Stock,9,4.3
+P4040,Peanut Butter - Model 25,Groceries,Apex Traders,Delhi,126,65,648.0,780.0,81648.0,2025-08-30,91,In Stock,14,4.5
+P4041,Sunscreen - Model 36,Personal Care,Prime Imports,Ahmedabad,241,65,655.0,1109.0,157855.0,2025-09-14,106,In Stock,3,5.0
+P4042,LED Monitor - Model 38,Electronics,Prime Imports,Ahmedabad,69,42,3479.0,4562.0,240051.0,2025-11-30,42,In Stock,9,3.6
+P4043,Almonds 500g - Model 6,Groceries,Global Supplies,Delhi,135,65,626.0,951.0,84510.0,2025-12-05,104,In Stock,8,3.9
+P4044,Router - Model 5,Electronics,Apex Traders,Ahmedabad,143,51,4318.0,7118.0,617474.0,2025-11-23,73,In Stock,3,3.9
+P4045,Water Bottle - Model 22,Home & Kitchen,Global Supplies,Mumbai,190,74,582.0,754.0,110580.0,2025-09-06,47,In Stock,4,3.8
+P4046,Dinner Set - Model 38,Home & Kitchen,Metro Wholesale,Kolkata,24,65,486.0,632.0,11664.0,2025-11-23,89,Low Stock,13,3.8
+P4047,Peanut Butter - Model 36,Groceries,Sunrise Distributors,Bengaluru,94,28,127.0,177.0,11938.0,2025-11-10,55,In Stock,3,4.6
+P4048,Wardrobe - Model 37,Furniture,Apex Traders,Kolkata,0,27,4184.0,5359.0,0.0,2025-10-21,9,Out of Stock,15,3.9
+P4049,Stapler - Model 22,Stationery,Metro Wholesale,Bengaluru,271,78,895.0,1279.0,242545.0,2025-08-25,66,In Stock,14,4.6
+P4050,Stapler - Model 37,Stationery,Apex Traders,Ahmedabad,24,16,642.0,879.0,15408.0,2025-11-10,13,In Stock,17,4.9
+P4051,Whiteboard - Model 2,Stationery,Apex Traders,Delhi,58,43,426.0,601.0,24708.0,2025-08-24,61,In Stock,16,4.3
+P4052,Face Wash - Model 32,Personal Care,Prime Imports,Bengaluru,61,58,745.0,1090.0,45445.0,2025-10-13,101,In Stock,10,3.9
+P4053,Router - Model 38,Electronics,Metro Wholesale,Bengaluru,104,41,215.0,279.0,22360.0,2025-10-13,15,In Stock,17,4.7
+P4054,Router - Model 18,Electronics,Prime Imports,Bengaluru,96,31,1957.0,3042.0,187872.0,2025-11-26,40,In Stock,18,4.3
+P4055,Water Bottle - Model 16,Home & Kitchen,Global Supplies,Bengaluru,50,65,114.0,141.0,5700.0,2025-08-22,59,Low Stock,20,4.4
+P4056,Shoe Rack - Model 27,Furniture,Apex Traders,Kolkata,83,65,2529.0,3326.0,209907.0,2025-09-24,106,In Stock,8,4.4
+P4057,Whiteboard - Model 28,Stationery,Sunrise Distributors,Kolkata,250,79,102.0,163.0,25500.0,2025-11-03,123,In Stock,19,5.0
+P4058,Tablet - Model 14,Electronics,Apex Traders,Ahmedabad,183,77,1636.0,2468.0,299388.0,2025-10-08,130,In Stock,19,3.2
+P4059,Water Bottle - Model 26,Home & Kitchen,Apex Traders,Bengaluru,76,24,272.0,355.0,20672.0,2025-11-27,34,In Stock,14,3.6
+P4060,Dinner Set - Model 26,Home & Kitchen,Prime Imports,Ahmedabad,136,74,232.0,333.0,31552.0,2025-10-23,28,In Stock,15,4.3
+P4061,Stapler - Model 6,Stationery,Metro Wholesale,Kolkata,74,47,549.0,761.0,40626.0,2025-11-24,84,In Stock,19,4.3
+P4062,Whiteboard - Model 39,Stationery,Sunrise Distributors,Ahmedabad,61,35,752.0,1003.0,45872.0,2025-09-08,31,In Stock,4,4.1
+P4063,Electric Kettle - Model 17,Home & Kitchen,Apex Traders,Mumbai,32,67,59.0,76.0,1888.0,2025-12-04,72,Low Stock,3,3.5
+P4064,USB-C Hub - Model 31,Electronics,Sunrise Distributors,Bengaluru,43,70,4414.0,6828.0,189802.0,2025-11-29,98,Low Stock,12,4.2
+P4065,Wireless Earbuds - Model 25,Electronics,Apex Traders,Delhi,63,41,184.0,263.0,11592.0,2025-09-17,66,In Stock,6,3.6
+P4066,Dinner Set - Model 19,Home & Kitchen,Metro Wholesale,Kolkata,87,71,597.0,1005.0,51939.0,2025-08-27,93,In Stock,12,4.3
+P4067,LED Monitor - Model 6,Electronics,Sunrise Distributors,Mumbai,59,31,3274.0,4606.0,193166.0,2025-11-28,53,In Stock,16,4.4
+P4068,Stapler - Model 6,Stationery,Global Supplies,Kolkata,125,74,713.0,1086.0,89125.0,2025-10-26,93,In Stock,17,4.1
+P4069,Webcam - Model 26,Electronics,Apex Traders,Bengaluru,211,41,3735.0,5962.0,788085.0,2025-11-26,52,In Stock,20,4.8
+P4070,Router - Model 23,Electronics,Sunrise Distributors,Mumbai,14,24,4430.0,6111.0,62020.0,2025-11-03,36,Low Stock,17,4.7
+P4071,Vacuum Cleaner - Model 24,Home & Kitchen,Sunrise Distributors,Kolkata,128,46,866.0,1375.0,110848.0,2025-11-17,26,In Stock,17,4.3
+P4072,Dinner Set - Model 7,Home & Kitchen,Prime Imports,Kolkata,23,41,611.0,821.0,14053.0,2025-09-22,29,Low Stock,8,3.7
+P4073,Power Bank - Model 12,Electronics,Global Supplies,Kolkata,13,41,3703.0,5168.0,48139.0,2025-08-31,27,Low Stock,19,4.1
+P4074,Mixer Grinder - Model 38,Home & Kitchen,Sunrise Distributors,Kolkata,61,52,415.0,645.0,25315.0,2025-11-09,70,In Stock,13,4.2
+P4075,Dinner Set - Model 23,Home & Kitchen,Sunrise Distributors,Bengaluru,81,44,896.0,1244.0,72576.0,2025-09-23,17,In Stock,16,4.1
+P4076,Office Chair - Model 36,Furniture,Global Supplies,Ahmedabad,64,51,1510.0,1825.0,96640.0,2025-09-14,70,In Stock,11,3.5
+P4077,Peanut Butter - Model 4,Groceries,Prime Imports,Kolkata,175,72,879.0,1407.0,153825.0,2025-11-29,50,In Stock,12,4.1
+P4078,Wireless Earbuds - Model 34,Electronics,Global Supplies,Bengaluru,98,49,1630.0,2680.0,159740.0,2025-11-21,58,In Stock,3,4.5
+P4079,Power Bank - Model 15,Electronics,Metro Wholesale,Delhi,82,52,2792.0,3831.0,228944.0,2025-11-09,55,In Stock,9,3.8
+P4080,Stapler - Model 30,Stationery,Prime Imports,Mumbai,326,78,847.0,1115.0,276122.0,2025-10-21,110,In Stock,5,4.7
+P4081,Olive Oil 1L - Model 16,Groceries,Global Supplies,Delhi,85,37,316.0,386.0,26860.0,2025-10-06,51,In Stock,3,3.8
+P4082,Study Table - Model 18,Furniture,Global Supplies,Delhi,22,22,2384.0,3836.0,52448.0,2025-08-24,51,Low Stock,3,3.9
+P4083,Whiteboard - Model 38,Stationery,Sunrise Distributors,Kolkata,135,64,613.0,977.0,82755.0,2025-11-04,77,In Stock,11,4.0
+P4084,Cookware Set - Model 13,Home & Kitchen,Prime Imports,Kolkata,80,47,443.0,731.0,35440.0,2025-09-10,0,In Stock,17,3.9
+P4085,Router - Model 21,Electronics,Apex Traders,Bengaluru,86,71,1092.0,1750.0,93912.0,2025-11-04,138,In Stock,9,3.4
+P4086,Water Bottle - Model 27,Home & Kitchen,Global Supplies,Kolkata,20,78,534.0,864.0,10680.0,2025-10-17,32,Low Stock,3,5.0
+P4087,Study Table - Model 37,Furniture,Global Supplies,Bengaluru,109,48,757.0,937.0,82513.0,2025-11-05,79,In Stock,2,4.3
+P4088,Desk Organizer - Model 19,Stationery,Global Supplies,Kolkata,165,61,262.0,317.0,43230.0,2025-08-29,74,In Stock,2,4.4
+P4089,USB-C Hub - Model 1,Electronics,Global Supplies,Delhi,79,42,681.0,871.0,53799.0,2025-09-27,82,In Stock,20,4.4
+P4090,Trimmer - Model 5,Personal Care,Global Supplies,Ahmedabad,93,65,684.0,1100.0,63612.0,2025-11-27,75,In Stock,8,4.9
+P4091,Shoe Rack - Model 23,Furniture,Global Supplies,Ahmedabad,117,41,3411.0,4423.0,399087.0,2025-10-10,27,In Stock,10,4.9
+P4092,Power Bank - Model 35,Electronics,Apex Traders,Mumbai,61,22,2243.0,3068.0,136823.0,2025-09-25,28,In Stock,17,4.3
+P4093,Water Bottle - Model 31,Home & Kitchen,Apex Traders,Kolkata,32,18,502.0,831.0,16064.0,2025-10-21,16,In Stock,20,4.5
+P4094,Electric Kettle - Model 36,Home & Kitchen,Global Supplies,Ahmedabad,92,25,295.0,370.0,27140.0,2025-11-03,23,In Stock,4,4.2
+P4095,Sunscreen - Model 2,Personal Care,Prime Imports,Ahmedabad,212,55,651.0,955.0,138012.0,2025-11-23,12,In Stock,4,3.9
+P4096,Power Bank - Model 22,Electronics,Metro Wholesale,Mumbai,50,15,3653.0,4855.0,182650.0,2025-09-15,11,In Stock,16,4.2
+P4097,Wireless Earbuds - Model 7,Electronics,Global Supplies,Ahmedabad,41,47,3017.0,4968.0,123697.0,2025-11-08,56,Low Stock,15,3.9
+P4098,Mixer Grinder - Model 30,Home & Kitchen,Global Supplies,Ahmedabad,17,17,49.0,74.0,833.0,2025-10-22,16,Low Stock,12,4.2
+P4099,Basmati Rice 5kg - Model 23,Groceries,Metro Wholesale,Kolkata,82,46,412.0,500.0,33784.0,2025-11-28,55,In Stock,20,4.4
+P4100,Dinner Set - Model 19,Home & Kitchen,Sunrise Distributors,Bengaluru,55,38,301.0,402.0,16555.0,2025-09-26,14,In Stock,17,3.4
+P4101,Vacuum Cleaner - Model 15,Home & Kitchen,Metro Wholesale,Mumbai,82,32,621.0,856.0,50922.0,2025-09-21,46,In Stock,15,3.7
+P4102,Notebook Pack - Model 12,Stationery,Prime Imports,Kolkata,72,54,128.0,163.0,9216.0,2025-09-30,119,In Stock,13,3.9
+P4103,Highlighter Set - Model 9,Stationery,Global Supplies,Kolkata,241,61,319.0,492.0,76879.0,2025-11-24,59,In Stock,10,4.2
+P4104,Mixer Grinder - Model 23,Home & Kitchen,Sunrise Distributors,Delhi,28,43,140.0,183.0,3920.0,2025-11-02,52,Low Stock,2,3.3
+P4105,Desk Organizer - Model 30,Stationery,Sunrise Distributors,Ahmedabad,44,18,448.0,644.0,19712.0,2025-11-18,28,In Stock,10,3.9
+P4106,Power Bank - Model 17,Electronics,Sunrise Distributors,Mumbai,138,73,1899.0,2486.0,262062.0,2025-12-08,7,In Stock,14,4.7
+P4107,Shampoo - Model 37,Personal Care,Global Supplies,Delhi,0,57,567.0,947.0,0.0,2025-10-23,57,Out of Stock,8,4.3
+P4108,Notebook Pack - Model 26,Stationery,Global Supplies,Kolkata,41,35,622.0,880.0,25502.0,2025-10-01,28,In Stock,2,4.4
+P4109,Peanut Butter - Model 24,Groceries,Prime Imports,Delhi,209,75,760.0,1017.0,158840.0,2025-10-15,34,In Stock,18,4.4
+P4110,Dinner Set - Model 37,Home & Kitchen,Prime Imports,Kolkata,163,53,128.0,191.0,20864.0,2025-10-09,69,In Stock,9,4.2
+P4111,Bookshelf - Model 24,Furniture,Sunrise Distributors,Ahmedabad,161,52,2676.0,3462.0,430836.0,2025-10-27,74,In Stock,15,4.8
+P4112,Gel Pen Box - Model 37,Stationery,Apex Traders,Bengaluru,54,44,531.0,677.0,28674.0,2025-10-31,36,In Stock,3,5.0
+P4113,Sunscreen - Model 26,Personal Care,Sunrise Distributors,Ahmedabad,27,18,578.0,738.0,15606.0,2025-12-04,33,In Stock,19,3.5
+P4114,Whiteboard - Model 9,Stationery,Metro Wholesale,Kolkata,56,15,737.0,1077.0,41272.0,2025-11-13,17,In Stock,10,4.2
+P4115,Olive Oil 1L - Model 17,Groceries,Apex Traders,Delhi,81,72,226.0,299.0,18306.0,2025-12-04,59,In Stock,2,4.4
+P4116,Wardrobe - Model 36,Furniture,Sunrise Distributors,Delhi,38,20,3249.0,4364.0,123462.0,2025-10-09,31,In Stock,12,4.3
+P4117,Dinner Set - Model 20,Home & Kitchen,Prime Imports,Kolkata,217,71,884.0,1409.0,191828.0,2025-10-22,53,In Stock,20,4.3
+P4118,Basmati Rice 5kg - Model 3,Groceries,Metro Wholesale,Kolkata,138,77,705.0,1071.0,97290.0,2025-10-15,113,In Stock,15,4.4
+P4119,Office Chair - Model 2,Furniture,Global Supplies,Mumbai,86,46,3003.0,4987.0,258258.0,2025-09-03,38,In Stock,13,3.8
+P4120,Router - Model 20,Electronics,Metro Wholesale,Mumbai,189,73,3258.0,4265.0,615762.0,2025-09-17,54,In Stock,9,4.2
+P4121,Wardrobe - Model 27,Furniture,Apex Traders,Mumbai,52,21,3487.0,4317.0,181324.0,2025-10-13,23,In Stock,20,4.3
+P4122,Office Chair - Model 21,Furniture,Metro Wholesale,Bengaluru,106,43,4465.0,6182.0,473290.0,2025-12-05,82,In Stock,2,4.4
+P4123,Almonds 500g - Model 3,Groceries,Metro Wholesale,Bengaluru,192,69,321.0,415.0,61632.0,2025-09-30,90,In Stock,6,3.9
+P4124,Shoe Rack - Model 26,Furniture,Global Supplies,Delhi,127,44,1918.0,2840.0,243586.0,2025-11-16,61,In Stock,4,4.3
+P4125,Olive Oil 1L - Model 38,Groceries,Global Supplies,Ahmedabad,147,43,50.0,66.0,7350.0,2025-09-12,64,In Stock,12,4.0
+P4126,USB-C Hub - Model 9,Electronics,Sunrise Distributors,Ahmedabad,108,75,2461.0,4154.0,265788.0,2025-11-07,84,In Stock,14,4.0
+P4127,Router - Model 39,Electronics,Prime Imports,Delhi,0,27,3064.0,4209.0,0.0,2025-10-12,29,Out of Stock,7,3.6
+P4128,Sunscreen - Model 9,Personal Care,Prime Imports,Kolkata,74,31,766.0,933.0,56684.0,2025-12-08,48,In Stock,17,3.9
+P4129,Sunscreen - Model 33,Personal Care,Apex Traders,Ahmedabad,241,56,153.0,190.0,36873.0,2025-11-14,51,In Stock,20,3.8
+P4130,Highlighter Set - Model 34,Stationery,Prime Imports,Delhi,49,23,238.0,376.0,11662.0,2025-12-03,26,In Stock,5,5.0
+P4131,LED Monitor - Model 22,Electronics,Global Supplies,Bengaluru,68,27,1620.0,2306.0,110160.0,2025-08-19,18,In Stock,8,4.5
+P4132,Smart Watch - Model 33,Electronics,Global Supplies,Bengaluru,86,55,482.0,739.0,41452.0,2025-12-11,17,In Stock,16,4.2
+P4133,Notebook Pack - Model 37,Stationery,Sunrise Distributors,Bengaluru,74,52,396.0,621.0,29304.0,2025-10-10,43,In Stock,7,4.7
+P4134,Olive Oil 1L - Model 1,Groceries,Apex Traders,Kolkata,0,54,462.0,667.0,0.0,2025-09-06,63,Out of Stock,14,3.2
+P4135,Almonds 500g - Model 19,Groceries,Global Supplies,Bengaluru,209,61,462.0,709.0,96558.0,2025-09-01,95,In Stock,2,4.5
+P4136,Basmati Rice 5kg - Model 16,Groceries,Metro Wholesale,Kolkata,140,62,338.0,495.0,47320.0,2025-09-28,29,In Stock,7,4.3
+P4137,Sunscreen - Model 15,Personal Care,Global Supplies,Ahmedabad,230,69,285.0,473.0,65550.0,2025-09-08,111,In Stock,4,4.3
+P4138,Highlighter Set - Model 26,Stationery,Global Supplies,Mumbai,72,28,191.0,282.0,13752.0,2025-11-08,16,In Stock,14,4.3
+P4139,Desk Organizer - Model 22,Stationery,Metro Wholesale,Mumbai,153,60,258.0,423.0,39474.0,2025-08-30,41,In Stock,16,4.4
+P4140,Desk Organizer - Model 24,Stationery,Global Supplies,Kolkata,175,59,446.0,606.0,78050.0,2025-12-08,60,In Stock,9,4.3
+P4141,Office Chair - Model 2,Furniture,Metro Wholesale,Kolkata,173,50,87.0,116.0,15051.0,2025-09-29,74,In Stock,11,3.9
+P4142,Office Chair - Model 4,Furniture,Global Supplies,Delhi,19,21,3282.0,4985.0,62358.0,2025-10-19,36,Low Stock,8,4.4
+P4143,Electric Kettle - Model 16,Home & Kitchen,Apex Traders,Ahmedabad,177,50,532.0,883.0,94164.0,2025-10-26,73,In Stock,19,4.6
+P4144,Water Bottle - Model 21,Home & Kitchen,Sunrise Distributors,Ahmedabad,138,50,768.0,1119.0,105984.0,2025-08-24,61,In Stock,19,4.6
+P4145,Smart Watch - Model 32,Electronics,Sunrise Distributors,Delhi,318,77,2995.0,3624.0,952410.0,2025-10-17,201,In Stock,3,4.4
+P4146,Peanut Butter - Model 3,Groceries,Apex Traders,Ahmedabad,52,20,831.0,1336.0,43212.0,2025-08-31,27,In Stock,4,5.0
+P4147,Webcam - Model 20,Electronics,Apex Traders,Bengaluru,51,20,2620.0,4035.0,133620.0,2025-12-02,29,In Stock,9,4.0
+P4148,Power Bank - Model 20,Electronics,Metro Wholesale,Delhi,144,40,1005.0,1270.0,144720.0,2025-11-19,74,In Stock,5,4.1
+P4149,Desk Organizer - Model 36,Stationery,Apex Traders,Delhi,5,39,720.0,1095.0,3600.0,2025-09-13,53,Low Stock,10,4.2
+P4150,Peanut Butter - Model 27,Groceries,Apex Traders,Kolkata,105,53,155.0,249.0,16275.0,2025-10-03,57,In Stock,9,3.6
+P4151,Moisturizer - Model 35,Personal Care,Global Supplies,Delhi,20,31,66.0,99.0,1320.0,2025-11-23,28,Low Stock,18,4.0
+P4152,Mixer Grinder - Model 23,Home & Kitchen,Apex Traders,Bengaluru,14,71,161.0,195.0,2254.0,2025-09-05,103,Low Stock,14,3.6
+P4153,Desk Organizer - Model 27,Stationery,Apex Traders,Mumbai,170,72,209.0,315.0,35530.0,2025-12-07,97,In Stock,18,4.6
+P4154,Sunscreen - Model 18,Personal Care,Metro Wholesale,Delhi,45,29,524.0,800.0,23580.0,2025-10-11,22,In Stock,4,4.8
+P4155,Study Table - Model 25,Furniture,Apex Traders,Delhi,0,55,628.0,868.0,0.0,2025-10-09,77,Out of Stock,18,4.3
+P4156,Cookware Set - Model 25,Home & Kitchen,Apex Traders,Mumbai,84,48,734.0,938.0,61656.0,2025-10-13,38,In Stock,6,4.6
+P4157,USB-C Hub - Model 39,Electronics,Apex Traders,Delhi,229,62,2306.0,3415.0,528074.0,2025-12-03,54,In Stock,11,3.8
+P4158,Notebook Pack - Model 20,Stationery,Global Supplies,Delhi,72,30,431.0,707.0,31032.0,2025-08-29,9,In Stock,17,4.2
+P4159,LED Monitor - Model 4,Electronics,Sunrise Distributors,Bengaluru,101,43,3405.0,5169.0,343905.0,2025-09-15,61,In Stock,7,3.8
+P4160,Webcam - Model 3,Electronics,Metro Wholesale,Delhi,112,57,3797.0,5518.0,425264.0,2025-10-27,78,In Stock,15,4.9
+P4161,Basmati Rice 5kg - Model 31,Groceries,Prime Imports,Ahmedabad,115,31,804.0,1148.0,92460.0,2025-10-06,31,In Stock,6,3.9
+P4162,Peanut Butter - Model 10,Groceries,Sunrise Distributors,Mumbai,145,55,364.0,560.0,52780.0,2025-11-12,59,In Stock,20,4.0
+P4163,Desk Organizer - Model 6,Stationery,Apex Traders,Delhi,85,18,376.0,622.0,31960.0,2025-09-18,25,In Stock,7,3.6
+P4164,Router - Model 15,Electronics,Apex Traders,Mumbai,144,63,1363.0,1695.0,196272.0,2025-08-30,90,In Stock,12,4.4
+P4165,Gel Pen Box - Model 38,Stationery,Apex Traders,Delhi,66,44,339.0,480.0,22374.0,2025-10-29,0,In Stock,7,4.5
+P4166,Sunscreen - Model 26,Personal Care,Sunrise Distributors,Kolkata,150,51,354.0,477.0,53100.0,2025-11-17,98,In Stock,4,3.6
+P4167,Electric Kettle - Model 32,Home & Kitchen,Apex Traders,Kolkata,123,61,764.0,1119.0,93972.0,2025-11-20,42,In Stock,2,4.7
+P4168,Tablet - Model 34,Electronics,Apex Traders,Delhi,134,69,264.0,416.0,35376.0,2025-08-22,92,In Stock,9,3.9
+P4169,Face Wash - Model 18,Personal Care,Apex Traders,Mumbai,38,28,285.0,432.0,10830.0,2025-10-13,40,In Stock,10,3.4
+P4170,Gel Pen Box - Model 37,Stationery,Global Supplies,Mumbai,27,17,693.0,833.0,18711.0,2025-10-26,10,In Stock,6,3.8
+P4171,Vacuum Cleaner - Model 16,Home & Kitchen,Global Supplies,Kolkata,99,66,657.0,1000.0,65043.0,2025-11-21,77,In Stock,8,3.5
+P4172,Whiteboard - Model 23,Stationery,Prime Imports,Bengaluru,169,52,706.0,953.0,119314.0,2025-09-12,65,In Stock,14,4.7
+P4173,Office Chair - Model 23,Furniture,Metro Wholesale,Bengaluru,128,70,1894.0,3073.0,242432.0,2025-10-21,40,In Stock,4,3.9
+P4174,Trimmer - Model 33,Personal Care,Prime Imports,Kolkata,7,37,793.0,1286.0,5551.0,2025-08-26,34,Low Stock,4,3.7
+P4175,Mixer Grinder - Model 19,Home & Kitchen,Sunrise Distributors,Delhi,122,64,843.0,1351.0,102846.0,2025-09-07,107,In Stock,11,4.5
+P4176,Trimmer - Model 28,Personal Care,Sunrise Distributors,Ahmedabad,135,50,762.0,1209.0,102870.0,2025-10-01,64,In Stock,6,5.0
+P4177,Stapler - Model 14,Stationery,Metro Wholesale,Mumbai,54,17,723.0,1085.0,39042.0,2025-12-02,13,In Stock,8,4.0
+P4178,Stapler - Model 23,Stationery,Global Supplies,Delhi,89,59,338.0,546.0,30082.0,2025-10-04,61,In Stock,11,3.8
+P4179,Smart Watch - Model 24,Electronics,Metro Wholesale,Ahmedabad,116,66,3313.0,4306.0,384308.0,2025-11-10,51,In Stock,16,4.2
+P4180,Shampoo - Model 11,Personal Care,Global Supplies,Ahmedabad,0,77,134.0,219.0,0.0,2025-09-20,119,Out of Stock,7,4.4
+P4181,Face Wash - Model 19,Personal Care,Prime Imports,Delhi,147,39,364.0,544.0,53508.0,2025-10-05,52,In Stock,12,2.8
+P4182,Tablet - Model 4,Electronics,Prime Imports,Ahmedabad,188,58,4007.0,5838.0,753316.0,2025-11-29,53,In Stock,9,3.9
+P4183,Face Wash - Model 36,Personal Care,Global Supplies,Mumbai,15,31,738.0,1017.0,11070.0,2025-09-25,55,Low Stock,16,4.2
+P4184,Electric Kettle - Model 23,Home & Kitchen,Prime Imports,Delhi,146,48,457.0,592.0,66722.0,2025-08-28,28,In Stock,10,4.6
+P4185,Stapler - Model 33,Stationery,Prime Imports,Bengaluru,51,20,220.0,374.0,11220.0,2025-08-18,15,In Stock,7,4.3
+P4186,Face Wash - Model 17,Personal Care,Prime Imports,Bengaluru,222,41,827.0,1087.0,183594.0,2025-09-01,42,In Stock,8,3.8
+P4187,Tablet - Model 16,Electronics,Prime Imports,Kolkata,85,70,239.0,337.0,20315.0,2025-11-03,67,In Stock,8,4.4
+P4188,Sunscreen - Model 12,Personal Care,Apex Traders,Delhi,108,75,560.0,798.0,60480.0,2025-09-28,83,In Stock,5,3.7
+P4189,Bookshelf - Model 27,Furniture,Apex Traders,Mumbai,197,60,492.0,801.0,96924.0,2025-09-29,91,In Stock,16,3.7
+P4190,Vacuum Cleaner - Model 21,Home & Kitchen,Global Supplies,Delhi,235,78,143.0,186.0,33605.0,2025-12-04,50,In Stock,12,3.7
+P4191,Router - Model 6,Electronics,Prime Imports,Delhi,189,75,249.0,331.0,47061.0,2025-12-01,33,In Stock,20,4.5
+P4192,USB-C Hub - Model 27,Electronics,Global Supplies,Kolkata,50,43,3601.0,4754.0,180050.0,2025-11-17,13,In Stock,15,3.9
+P4193,Moisturizer - Model 25,Personal Care,Global Supplies,Kolkata,94,31,864.0,1373.0,81216.0,2025-09-19,26,In Stock,14,3.3
+P4194,Stapler - Model 16,Stationery,Apex Traders,Mumbai,73,79,425.0,545.0,31025.0,2025-12-09,92,Low Stock,4,4.4
+P4195,Cookware Set - Model 6,Home & Kitchen,Apex Traders,Mumbai,0,64,849.0,1393.0,0.0,2025-11-19,124,Out of Stock,9,4.6
+P4196,Green Tea Box - Model 5,Groceries,Apex Traders,Bengaluru,42,22,596.0,884.0,25032.0,2025-11-12,43,In Stock,12,5.0
+P4197,Desk Organizer - Model 39,Stationery,Prime Imports,Mumbai,0,15,594.0,802.0,0.0,2025-11-15,8,Out of Stock,7,4.4
+P4198,LED Monitor - Model 10,Electronics,Prime Imports,Mumbai,43,29,149.0,196.0,6407.0,2025-09-27,31,In Stock,20,4.8
+P4199,Air Fryer - Model 4,Home & Kitchen,Sunrise Distributors,Ahmedabad,23,24,61.0,89.0,1403.0,2025-09-11,22,Low Stock,8,4.3
+P4200,Whiteboard - Model 22,Stationery,Prime Imports,Mumbai,74,41,471.0,587.0,34854.0,2025-11-27,68,In Stock,5,3.6

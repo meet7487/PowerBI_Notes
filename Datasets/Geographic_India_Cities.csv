@@ -1,0 +1,121 @@
+City,State,Region,Country,Latitude,Longitude,PopulationMillions,Year,SalesLakhs,Customers,Stores,GrowthPct
+Mumbai,Maharashtra,West,India,19.076,72.8777,12.5,2023,175.82,13445,10,0.0
+Mumbai,Maharashtra,West,India,19.076,72.8777,12.5,2024,205.55,11345,13,12.2
+Mumbai,Maharashtra,West,India,19.076,72.8777,12.5,2025,231.68,16954,10,17.9
+Delhi,Delhi,North,India,28.6139,77.209,16.8,2023,226.88,18447,11,0.0
+Delhi,Delhi,North,India,28.6139,77.209,16.8,2024,255.07,14461,14,11.5
+Delhi,Delhi,North,India,28.6139,77.209,16.8,2025,316.66,22035,19,27.6
+Bengaluru,Karnataka,South,India,12.9716,77.5946,8.4,2023,135.8,7911,8,0.0
+Bengaluru,Karnataka,South,India,12.9716,77.5946,8.4,2024,162.23,12565,7,13.2
+Bengaluru,Karnataka,South,India,12.9716,77.5946,8.4,2025,175.72,12852,11,29.3
+Hyderabad,Telangana,South,India,17.385,78.4867,6.9,2023,138.6,10032,9,0.0
+Hyderabad,Telangana,South,India,17.385,78.4867,6.9,2024,164.99,11907,7,9.4
+Hyderabad,Telangana,South,India,17.385,78.4867,6.9,2025,197.43,15360,12,25.3
+Ahmedabad,Gujarat,West,India,23.0225,72.5714,5.6,2023,128.74,9646,6,0.0
+Ahmedabad,Gujarat,West,India,23.0225,72.5714,5.6,2024,151.78,9384,7,15.2
+Ahmedabad,Gujarat,West,India,23.0225,72.5714,5.6,2025,172.01,10182,8,21.1
+Chennai,Tamil Nadu,South,India,13.0827,80.2707,7.1,2023,137.61,10613,6,0.0
+Chennai,Tamil Nadu,South,India,13.0827,80.2707,7.1,2024,158.82,11752,7,11.7
+Chennai,Tamil Nadu,South,India,13.0827,80.2707,7.1,2025,187.62,14380,8,32.0
+Kolkata,West Bengal,East,India,22.5726,88.3639,4.5,2023,116.45,9861,5,0.0
+Kolkata,West Bengal,East,India,22.5726,88.3639,4.5,2024,137.03,8236,8,11.9
+Kolkata,West Bengal,East,India,22.5726,88.3639,4.5,2025,143.92,11138,8,25.6
+Pune,Maharashtra,West,India,18.5204,73.8567,3.1,2023,62.49,4998,2,0.0
+Pune,Maharashtra,West,India,18.5204,73.8567,3.1,2024,79.72,6359,4,15.2
+Pune,Maharashtra,West,India,18.5204,73.8567,3.1,2025,90.29,6142,5,23.4
+Surat,Gujarat,West,India,21.1702,72.8311,4.5,2023,84.68,7055,5,0.0
+Surat,Gujarat,West,India,21.1702,72.8311,4.5,2024,92.07,5494,6,11.8
+Surat,Gujarat,West,India,21.1702,72.8311,4.5,2025,108.63,9152,6,26.7
+Jaipur,Rajasthan,North,India,26.9124,75.7873,3.0,2023,83.16,5063,5,0.0
+Jaipur,Rajasthan,North,India,26.9124,75.7873,3.0,2024,90.74,5661,4,12.2
+Jaipur,Rajasthan,North,India,26.9124,75.7873,3.0,2025,93.7,6672,4,29.9
+Lucknow,Uttar Pradesh,North,India,26.8467,80.9462,2.8,2023,76.75,5066,4,0.0
+Lucknow,Uttar Pradesh,North,India,26.8467,80.9462,2.8,2024,80.69,4450,4,8.9
+Lucknow,Uttar Pradesh,North,India,26.8467,80.9462,2.8,2025,95.57,5596,5,31.5
+Kanpur,Uttar Pradesh,North,India,26.4499,80.3319,2.8,2023,63.69,3952,3,0.0
+Kanpur,Uttar Pradesh,North,India,26.4499,80.3319,2.8,2024,79.23,5574,4,10.3
+Kanpur,Uttar Pradesh,North,India,26.4499,80.3319,2.8,2025,88.81,5637,5,29.3
+Nagpur,Maharashtra,West,India,21.1458,79.0882,2.4,2023,82.26,6057,4,0.0
+Nagpur,Maharashtra,West,India,21.1458,79.0882,2.4,2024,94.93,6686,5,14.2
+Nagpur,Maharashtra,West,India,21.1458,79.0882,2.4,2025,99.18,7472,5,27.6
+Indore,Madhya Pradesh,Central,India,22.7196,75.8577,2.0,2023,71.76,5139,4,0.0
+Indore,Madhya Pradesh,Central,India,22.7196,75.8577,2.0,2024,81.38,6701,4,10.7
+Indore,Madhya Pradesh,Central,India,22.7196,75.8577,2.0,2025,92.92,7818,4,28.4
+Bhopal,Madhya Pradesh,Central,India,23.2599,77.4126,1.8,2023,58.63,4110,3,0.0
+Bhopal,Madhya Pradesh,Central,India,23.2599,77.4126,1.8,2024,63.6,3788,3,15.5
+Bhopal,Madhya Pradesh,Central,India,23.2599,77.4126,1.8,2025,75.01,4166,4,23.3
+Visakhapatnam,Andhra Pradesh,South,India,17.6868,83.2185,1.7,2023,51.31,3347,3,0.0
+Visakhapatnam,Andhra Pradesh,South,India,17.6868,83.2185,1.7,2024,60.72,4549,2,9.3
+Visakhapatnam,Andhra Pradesh,South,India,17.6868,83.2185,1.7,2025,72.94,4183,4,22.0
+Patna,Bihar,East,India,25.5941,85.1376,1.7,2023,56.5,3183,3,0.0
+Patna,Bihar,East,India,25.5941,85.1376,1.7,2024,62.25,5091,3,11.9
+Patna,Bihar,East,India,25.5941,85.1376,1.7,2025,67.36,5429,4,32.0
+Vadodara,Gujarat,West,India,22.3072,73.1812,1.7,2023,57.26,4293,2,0.0
+Vadodara,Gujarat,West,India,22.3072,73.1812,1.7,2024,59.16,4844,3,14.3
+Vadodara,Gujarat,West,India,22.3072,73.1812,1.7,2025,70.31,5464,3,21.8
+Ludhiana,Punjab,North,India,30.901,75.8573,1.6,2023,58.94,3650,3,0.0
+Ludhiana,Punjab,North,India,30.901,75.8573,1.6,2024,71.11,5512,3,14.4
+Ludhiana,Punjab,North,India,30.901,75.8573,1.6,2025,81.24,5701,3,19.8
+Agra,Uttar Pradesh,North,India,27.1767,78.0081,1.6,2023,43.58,3064,3,0.0
+Agra,Uttar Pradesh,North,India,27.1767,78.0081,1.6,2024,53.49,4298,3,15.1
+Agra,Uttar Pradesh,North,India,27.1767,78.0081,1.6,2025,55.79,3322,3,18.9
+Nashik,Maharashtra,West,India,19.9975,73.7898,1.6,2023,53.4,4472,2,0.0
+Nashik,Maharashtra,West,India,19.9975,73.7898,1.6,2024,52.73,3299,2,13.3
+Nashik,Maharashtra,West,India,19.9975,73.7898,1.6,2025,61.33,4084,3,27.9
+Faridabad,Haryana,North,India,28.4089,77.3178,1.4,2023,49.94,3385,3,0.0
+Faridabad,Haryana,North,India,28.4089,77.3178,1.4,2024,56.38,3346,2,12.5
+Faridabad,Haryana,North,India,28.4089,77.3178,1.4,2025,58.35,4812,3,23.5
+Meerut,Uttar Pradesh,North,India,28.9845,77.7064,1.4,2023,50.77,3876,3,0.0
+Meerut,Uttar Pradesh,North,India,28.9845,77.7064,1.4,2024,50.47,2789,2,8.8
+Meerut,Uttar Pradesh,North,India,28.9845,77.7064,1.4,2025,58.23,4372,2,25.3
+Rajkot,Gujarat,West,India,22.3039,70.8022,1.3,2023,41.78,2646,2,0.0
+Rajkot,Gujarat,West,India,22.3039,70.8022,1.3,2024,43.56,2956,1,14.0
+Rajkot,Gujarat,West,India,22.3039,70.8022,1.3,2025,45.74,3697,2,26.5
+Varanasi,Uttar Pradesh,North,India,25.3176,82.9739,1.2,2023,35.66,2428,2,0.0
+Varanasi,Uttar Pradesh,North,India,25.3176,82.9739,1.2,2024,40.3,2892,2,13.8
+Varanasi,Uttar Pradesh,North,India,25.3176,82.9739,1.2,2025,46.9,3692,3,29.8
+Srinagar,Jammu and Kashmir,North,India,34.0837,74.7973,1.2,2023,54.14,4448,2,0.0
+Srinagar,Jammu and Kashmir,North,India,34.0837,74.7973,1.2,2024,56.25,4174,3,11.8
+Srinagar,Jammu and Kashmir,North,India,34.0837,74.7973,1.2,2025,66.71,5402,3,20.9
+Amritsar,Punjab,North,India,31.634,74.8723,1.1,2023,46.83,3157,2,0.0
+Amritsar,Punjab,North,India,31.634,74.8723,1.1,2024,57.35,3875,2,10.6
+Amritsar,Punjab,North,India,31.634,74.8723,1.1,2025,62.51,4683,3,24.8
+Ranchi,Jharkhand,East,India,23.3441,85.3096,1.1,2023,47.52,2940,2,0.0
+Ranchi,Jharkhand,East,India,23.3441,85.3096,1.1,2024,56.71,4344,3,13.1
+Ranchi,Jharkhand,East,India,23.3441,85.3096,1.1,2025,58.66,3500,3,29.9
+Coimbatore,Tamil Nadu,South,India,11.0168,76.9558,2.1,2023,77.84,5276,4,0.0
+Coimbatore,Tamil Nadu,South,India,11.0168,76.9558,2.1,2024,79.3,4724,4,13.9
+Coimbatore,Tamil Nadu,South,India,11.0168,76.9558,2.1,2025,94.13,5807,4,22.2
+Kochi,Kerala,South,India,9.9312,76.2673,2.1,2023,54.56,3232,3,0.0
+Kochi,Kerala,South,India,9.9312,76.2673,2.1,2024,58.91,4393,3,13.9
+Kochi,Kerala,South,India,9.9312,76.2673,2.1,2025,72.97,4914,3,30.3
+Thiruvananthapuram,Kerala,South,India,8.5241,76.9366,1.7,2023,62.53,4738,3,0.0
+Thiruvananthapuram,Kerala,South,India,8.5241,76.9366,1.7,2024,75.87,4414,4,12.1
+Thiruvananthapuram,Kerala,South,India,8.5241,76.9366,1.7,2025,74.36,5608,4,22.5
+Guwahati,Assam,East,India,26.1445,91.7362,1.1,2023,51.37,3812,2,0.0
+Guwahati,Assam,East,India,26.1445,91.7362,1.1,2024,58.75,4392,3,10.6
+Guwahati,Assam,East,India,26.1445,91.7362,1.1,2025,64.89,4274,4,21.2
+Bhubaneswar,Odisha,East,India,20.2961,85.8245,1.0,2023,42.07,2708,1,0.0
+Bhubaneswar,Odisha,East,India,20.2961,85.8245,1.0,2024,46.88,3340,2,10.5
+Bhubaneswar,Odisha,East,India,20.2961,85.8245,1.0,2025,54.48,4160,3,18.1
+Chandigarh,Chandigarh,North,India,30.7333,76.7794,1.2,2023,52.2,3033,3,0.0
+Chandigarh,Chandigarh,North,India,30.7333,76.7794,1.2,2024,56.95,4280,3,10.7
+Chandigarh,Chandigarh,North,India,30.7333,76.7794,1.2,2025,64.48,4236,3,17.9
+Dehradun,Uttarakhand,North,India,30.3165,78.0322,0.8,2023,36.63,2322,2,0.0
+Dehradun,Uttarakhand,North,India,30.3165,78.0322,0.8,2024,38.31,2215,2,12.5
+Dehradun,Uttarakhand,North,India,30.3165,78.0322,0.8,2025,43.81,3559,2,26.4
+Mysuru,Karnataka,South,India,12.2958,76.6394,1.0,2023,44.06,2725,2,0.0
+Mysuru,Karnataka,South,India,12.2958,76.6394,1.0,2024,47.91,2959,2,13.7
+Mysuru,Karnataka,South,India,12.2958,76.6394,1.0,2025,53.35,4017,3,29.8
+Madurai,Tamil Nadu,South,India,9.9252,78.1198,1.5,2023,46.32,3199,2,0.0
+Madurai,Tamil Nadu,South,India,9.9252,78.1198,1.5,2024,50.98,2916,2,15.0
+Madurai,Tamil Nadu,South,India,9.9252,78.1198,1.5,2025,57.33,4213,3,28.8
+Jodhpur,Rajasthan,North,India,26.2389,73.0243,1.1,2023,35.06,1960,2,0.0
+Jodhpur,Rajasthan,North,India,26.2389,73.0243,1.1,2024,42.05,2978,2,14.3
+Jodhpur,Rajasthan,North,India,26.2389,73.0243,1.1,2025,46.98,2635,2,21.5
+Raipur,Chhattisgarh,Central,India,21.2514,81.6296,1.2,2023,39.22,2592,1,0.0
+Raipur,Chhattisgarh,Central,India,21.2514,81.6296,1.2,2024,40.51,2704,1,9.8
+Raipur,Chhattisgarh,Central,India,21.2514,81.6296,1.2,2025,47.62,3105,2,27.4
+Udaipur,Rajasthan,North,India,24.5854,73.7125,0.6,2023,29.87,2200,2,0.0
+Udaipur,Rajasthan,North,India,24.5854,73.7125,0.6,2024,32.51,2217,2,11.6
+Udaipur,Rajasthan,North,India,24.5854,73.7125,0.6,2025,38.86,2648,2,24.9

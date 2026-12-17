@@ -1,0 +1,601 @@
+PatientID,AdmissionDate,DischargeDate,Age,AgeGroup,Gender,Department,Diagnosis,DoctorName,HospitalCity,LengthOfStayDays,TreatmentCost,InsuranceType,AdmissionType,Severity,Readmitted30Days,PatientSatisfaction,BMI,SmokerStatus,ChronicCondition,Outcome
+PT5001,2025-08-25,2025-08-27,30,30-44,Male,Gynecology,PCOS,Dr. Nisha Desai,Ahmedabad,2,18900,Self-Pay,Emergency,Low,No,4,20.9,Current Smoker,No,Recovered
+PT5002,2024-06-10,2024-06-14,28,15-29,Male,General Medicine,Dengue,Dr. Rohan Yadav,Ahmedabad,4,25300,Private,Emergency,Medium,No,3,26.3,Non-Smoker,Yes,Referred
+PT5003,2023-05-17,2023-05-22,88,60+,Female,Orthopedics,Spinal Disorder,Dr. Mohit Desai,Delhi,5,56000,Private,Planned,Medium,No,3,17.5,Non-Smoker,No,Recovered
+PT5004,2025-04-28,2025-05-08,42,30-44,Male,Cardiology,Arrhythmia,Dr. Shreya Kapoor,Bengaluru,10,118800,Private,Planned,High,No,4,17.0,Non-Smoker,No,Referred
+PT5005,2024-02-16,2024-02-17,61,60+,Male,Gynecology,Pregnancy Care,Dr. Sneha Mehta,Mumbai,1,17000,Government,Planned,Low,No,3,33.4,Former Smoker,No,Recovered
+PT5006,2023-08-21,2023-08-23,43,30-44,Female,Neurology,Epilepsy,Dr. Isha Reddy,Mumbai,2,36300,Private,Planned,Low,Yes,3,23.4,Non-Smoker,No,Improved
+PT5007,2023-12-25,2023-12-26,53,45-59,Male,Cardiology,Hypertension,Dr. Karan Verma,Bengaluru,1,11000,Self-Pay,Planned,Low,No,4,24.1,Current Smoker,No,Improved
+PT5008,2025-04-19,2025-04-21,89,60+,Male,General Medicine,Diabetes,Dr. Nisha Nair,Ahmedabad,2,26500,Private,Emergency,Low,No,4,21.8,Current Smoker,Yes,Improved
+PT5009,2024-02-04,2024-02-09,1,0-14,Male,General Medicine,Infection,Dr. Nisha Pillai,Bengaluru,5,44100,Private,Planned,Medium,No,4,24.2,Former Smoker,Yes,Improved
+PT5010,2024-06-16,2024-06-25,48,45-59,Male,General Medicine,Diabetes,Dr. Manish Agarwal,Delhi,9,48800,Self-Pay,Emergency,Critical,Yes,4,18.9,Non-Smoker,No,Referred
+PT5011,2023-05-11,2023-05-13,41,30-44,Male,Neurology,Epilepsy,Dr. Swati Kapoor,Bengaluru,2,36400,Government,Planned,Low,No,5,19.5,Non-Smoker,No,Improved
+PT5012,2024-11-16,2024-11-19,47,45-59,Female,Oncology,Breast Cancer,Dr. Tanvi Kumar,Mumbai,3,56700,Private,Planned,Medium,No,4,29.1,Non-Smoker,Yes,Recovered
+PT5013,2023-12-28,2024-01-04,33,30-44,Female,Orthopedics,Arthritis,Dr. Tanvi Agarwal,Kolkata,7,67500,Private,Planned,High,No,2,34.7,Current Smoker,No,Recovered
+PT5014,2025-10-24,2025-10-28,10,0-14,Male,Cardiology,Heart Failure,Dr. Tanvi Agarwal,Mumbai,4,43100,Private,Emergency,Medium,No,3,21.9,Non-Smoker,No,Recovered
+PT5015,2023-02-17,2023-02-27,40,30-44,Female,Neurology,Epilepsy,Dr. Ananya Banerjee,Ahmedabad,10,131800,Government,Planned,High,No,5,25.1,Current Smoker,No,Improved
+PT5016,2023-04-25,2023-04-30,35,30-44,Male,General Medicine,Typhoid,Dr. Aadhya Shah,Delhi,5,35200,Private,Planned,Medium,No,4,31.6,Current Smoker,No,Recovered
+PT5017,2025-02-07,2025-02-21,3,0-14,Male,Pediatrics,Asthma,Dr. Priya Iyer,Delhi,14,93600,Government,Planned,Critical,No,4,34.2,Current Smoker,No,Referred
+PT5018,2024-09-01,2024-09-10,40,30-44,Male,Orthopedics,Arthritis,Dr. Kunal Gupta,Mumbai,9,78800,Government,Planned,High,No,4,22.2,Former Smoker,No,Improved
+PT5019,2024-12-09,2024-12-12,55,45-59,Female,Orthopedics,Spinal Disorder,Dr. Rahul Yadav,Ahmedabad,3,49300,Self-Pay,Planned,Medium,No,5,28.5,Non-Smoker,No,Recovered
+PT5020,2023-12-02,2023-12-08,43,30-44,Female,General Medicine,Dengue,Dr. Nisha Joshi,Bengaluru,6,33600,Self-Pay,Planned,Medium,Yes,4,23.8,Non-Smoker,Yes,Improved
+PT5021,2025-02-23,2025-03-03,45,45-59,Female,Oncology,Lymphoma,Dr. Aadhya Kumar,Ahmedabad,8,118100,Private,Planned,High,No,4,24.6,Current Smoker,Yes,Recovered
+PT5022,2025-07-29,2025-07-31,54,45-59,Male,Gynecology,Pregnancy Care,Dr. Nikhil Malhotra,Ahmedabad,2,28700,Government,Planned,Low,No,4,24.6,Former Smoker,No,Recovered
+PT5023,2025-08-31,2025-09-04,39,30-44,Female,Cardiology,Angina,Dr. Kritika Chopra,Mumbai,4,51700,Government,Planned,High,Yes,4,26.2,Non-Smoker,No,Improved
+PT5024,2023-04-05,2023-04-09,11,0-14,Male,Pediatrics,Asthma,Dr. Preeti Bose,Bengaluru,4,33800,Private,Planned,High,No,4,27.9,Non-Smoker,No,Improved
+PT5025,2025-11-26,2025-12-04,1,0-14,Male,Pediatrics,Pneumonia,Dr. Suresh Agarwal,Ahmedabad,8,56600,Government,Planned,High,Yes,4,23.7,Non-Smoker,No,Recovered
+PT5026,2024-01-02,2024-01-06,1,0-14,Female,Neurology,Stroke,Dr. Sneha Yadav,Kolkata,4,68700,Self-Pay,Emergency,Medium,No,4,25.1,Non-Smoker,No,Recovered
+PT5027,2024-11-24,2024-11-27,46,45-59,Male,Neurology,Stroke,Dr. Kritika Kapoor,Delhi,3,45500,Government,Planned,Low,No,5,32.1,Current Smoker,No,Recovered
+PT5028,2024-11-19,2024-11-24,25,15-29,Female,General Medicine,Infection,Dr. Vivaan Chopra,Chennai,5,38500,Private,Planned,High,No,5,23.8,Non-Smoker,No,Recovered
+PT5029,2025-08-04,2025-08-07,5,0-14,Male,Pediatrics,Asthma,Dr. Aadhya Yadav,Kolkata,3,39600,Private,Emergency,Low,No,5,28.6,Non-Smoker,Yes,Improved
+PT5030,2024-11-12,2024-11-18,10,0-14,Female,Pediatrics,Viral Fever,Dr. Rahul Verma,Chennai,6,35300,Government,Planned,Medium,No,5,27.8,Non-Smoker,No,Improved
+PT5031,2024-03-23,2024-03-25,33,30-44,Female,Orthopedics,Spinal Disorder,Dr. Mohit Chopra,Bengaluru,2,41900,Self-Pay,Planned,Low,No,3,22.4,Non-Smoker,No,Recovered
+PT5032,2025-12-04,2025-12-09,11,0-14,Female,Pediatrics,Pneumonia,Dr. Aarav Agarwal,Mumbai,5,41100,Private,Planned,High,Yes,5,27.8,Current Smoker,No,Recovered
+PT5033,2025-02-28,2025-03-04,62,60+,Female,General Medicine,Infection,Dr. Swati Gupta,Ahmedabad,4,26100,Self-Pay,Emergency,Medium,Yes,4,23.6,Non-Smoker,No,Recovered
+PT5034,2024-09-07,2024-09-13,13,0-14,Male,Pediatrics,Asthma,Dr. Preeti Banerjee,Mumbai,6,35800,Self-Pay,Planned,High,No,3,31.0,Non-Smoker,No,Referred
+PT5035,2024-10-12,2024-10-18,59,45-59,Male,Emergency,Trauma,Dr. Yash Khan,Bengaluru,6,63500,Private,Planned,Medium,No,3,28.4,Non-Smoker,Yes,Recovered
+PT5036,2023-02-26,2023-03-04,75,60+,Female,Gynecology,Pregnancy Care,Dr. Suresh Khan,Kolkata,6,48500,Private,Planned,Medium,No,5,19.3,Current Smoker,Yes,Improved
+PT5037,2023-01-15,2023-01-20,39,30-44,Female,Gynecology,Fibroids,Dr. Mohit Rao,Chennai,5,49600,Self-Pay,Emergency,Medium,No,4,27.0,Current Smoker,Yes,Recovered
+PT5038,2024-06-22,2024-06-25,12,0-14,Male,Cardiology,Angina,Dr. Vivaan Banerjee,Mumbai,3,33800,Government,Planned,Low,No,3,32.1,Non-Smoker,Yes,Recovered
+PT5039,2023-02-03,2023-02-05,1,0-14,Female,General Medicine,Dengue,Dr. Pooja Desai,Kolkata,2,11700,Self-Pay,Planned,Medium,Yes,5,25.7,Current Smoker,No,Recovered
+PT5040,2025-11-25,2025-11-26,11,0-14,Female,Pediatrics,Viral Fever,Dr. Arjun Mehta,Mumbai,1,14600,Government,Planned,Low,No,4,20.9,Non-Smoker,Yes,Recovered
+PT5041,2024-05-04,2024-05-09,49,45-59,Male,Neurology,Epilepsy,Dr. Neha Kapoor,Bengaluru,5,55300,Private,Planned,Medium,No,4,28.9,Former Smoker,Yes,Improved
+PT5042,2023-08-31,2023-09-03,39,30-44,Male,Cardiology,Angina,Dr. Vikram Yadav,Kolkata,3,50900,Private,Planned,Medium,No,3,24.6,Non-Smoker,No,Improved
+PT5043,2025-09-03,2025-09-08,28,15-29,Female,General Medicine,Typhoid,Dr. Diya Chopra,Delhi,5,47400,Private,Planned,High,No,5,20.0,Non-Smoker,Yes,Improved
+PT5044,2025-03-16,2025-03-19,42,30-44,Female,Emergency,Poisoning,Dr. Vikram Sharma,Ahmedabad,3,43600,Self-Pay,Planned,Low,No,4,21.6,Non-Smoker,No,Recovered
+PT5045,2025-01-16,2025-01-19,5,0-14,Male,Pediatrics,Viral Fever,Dr. Manish Singh,Delhi,3,39400,Government,Planned,Medium,No,3,23.8,Non-Smoker,No,Recovered
+PT5046,2024-08-05,2024-08-09,29,15-29,Male,Gynecology,Fibroids,Dr. Vikram Singh,Chennai,4,47600,Self-Pay,Planned,Medium,Yes,5,26.6,Non-Smoker,Yes,Improved
+PT5047,2023-03-20,2023-03-22,5,0-14,Male,Pediatrics,Pneumonia,Dr. Kunal Gupta,Ahmedabad,2,23300,Private,Planned,Low,No,4,27.9,Non-Smoker,Yes,Recovered
+PT5048,2025-11-25,2025-12-07,34,30-44,Female,Orthopedics,Arthritis,Dr. Neha Kapoor,Mumbai,12,128200,Self-Pay,Planned,Critical,No,5,26.3,Former Smoker,Yes,Recovered
+PT5049,2023-07-30,2023-07-31,14,0-14,Female,Pediatrics,Asthma,Dr. Vikram Agarwal,Chennai,1,22200,Self-Pay,Emergency,Low,No,3,30.1,Non-Smoker,Yes,Recovered
+PT5050,2024-07-14,2024-07-24,35,30-44,Female,Neurology,Stroke,Dr. Harsh Joshi,Mumbai,10,110300,Self-Pay,Planned,High,No,3,26.1,Non-Smoker,Yes,Improved
+PT5051,2023-11-14,2023-11-19,34,30-44,Female,General Medicine,Dengue,Dr. Rahul Yadav,Mumbai,5,32300,Government,Emergency,Medium,Yes,4,25.8,Non-Smoker,Yes,Recovered
+PT5052,2025-08-12,2025-08-14,85,60+,Male,Cardiology,Heart Failure,Dr. Aditya Kapoor,Chennai,2,26700,Private,Planned,Low,No,3,26.7,Non-Smoker,Yes,Referred
+PT5053,2025-03-14,2025-03-19,35,30-44,Male,Emergency,Trauma,Dr. Deepak Agarwal,Delhi,5,47700,Private,Emergency,Medium,No,4,24.1,Current Smoker,No,Recovered
+PT5054,2024-06-06,2024-06-11,20,15-29,Female,Neurology,Epilepsy,Dr. Shreya Iyer,Kolkata,5,70700,Private,Emergency,High,No,4,32.6,Non-Smoker,No,Recovered
+PT5055,2023-03-20,2023-03-22,71,60+,Male,Orthopedics,Spinal Disorder,Dr. Riya Banerjee,Chennai,2,43200,Self-Pay,Planned,Low,No,5,26.6,Non-Smoker,Yes,Improved
+PT5056,2023-05-23,2023-06-02,33,30-44,Male,Oncology,Lung Cancer,Dr. Sneha Joshi,Mumbai,10,139800,Private,Planned,High,No,4,28.3,Non-Smoker,No,Improved
+PT5057,2025-01-12,2025-01-17,1,0-14,Male,Pediatrics,Pneumonia,Dr. Swati Kumar,Mumbai,5,24900,Self-Pay,Emergency,High,No,4,21.7,Non-Smoker,No,Recovered
+PT5058,2024-12-20,2024-12-25,90,60+,Male,Orthopedics,Spinal Disorder,Dr. Arjun Yadav,Mumbai,5,38900,Private,Planned,Medium,No,5,22.5,Current Smoker,No,Improved
+PT5059,2024-10-23,2024-10-29,45,45-59,Male,General Medicine,Diabetes,Dr. Neha Pillai,Delhi,6,38900,Private,Emergency,High,No,4,21.4,Current Smoker,Yes,Improved
+PT5060,2023-04-20,2023-04-24,11,0-14,Female,Orthopedics,Arthritis,Dr. Simran Singh,Ahmedabad,4,45400,Private,Planned,High,Yes,5,28.1,Non-Smoker,No,Improved
+PT5061,2023-03-15,2023-03-17,2,0-14,Male,Cardiology,Hypertension,Dr. Amit Bose,Mumbai,2,22200,Self-Pay,Emergency,Low,No,5,26.2,Non-Smoker,No,Recovered
+PT5062,2024-06-18,2024-06-30,57,45-59,Female,Gynecology,Fibroids,Dr. Rohan Kapoor,Mumbai,12,80500,Self-Pay,Emergency,Critical,No,4,23.7,Non-Smoker,Yes,Improved
+PT5063,2024-10-21,2024-11-03,64,60+,Female,Cardiology,Heart Failure,Dr. Nikhil Das,Chennai,13,127900,Self-Pay,Emergency,Critical,Yes,5,25.7,Non-Smoker,No,Improved
+PT5064,2023-01-31,2023-02-08,58,45-59,Female,General Medicine,Infection,Dr. Rahul Reddy,Mumbai,8,46100,Government,Planned,High,Yes,4,20.1,Non-Smoker,Yes,Improved
+PT5065,2025-04-28,2025-05-01,64,60+,Male,Orthopedics,Fracture,Dr. Nikhil Patel,Delhi,3,36500,Self-Pay,Planned,Low,No,4,29.5,Non-Smoker,No,Recovered
+PT5066,2024-08-10,2024-08-12,41,30-44,Female,Cardiology,Heart Failure,Dr. Karan Pillai,Bengaluru,2,43700,Self-Pay,Planned,Low,No,5,30.9,Non-Smoker,No,Recovered
+PT5067,2025-11-24,2025-11-26,38,30-44,Male,Neurology,Epilepsy,Dr. Manish Shah,Delhi,2,34200,Government,Emergency,Low,No,3,20.5,Non-Smoker,Yes,Recovered
+PT5068,2025-09-27,2025-09-29,27,15-29,Male,Neurology,Stroke,Dr. Isha Iyer,Ahmedabad,2,37500,Self-Pay,Planned,Low,No,5,30.6,Non-Smoker,Yes,Improved
+PT5069,2024-08-24,2024-08-26,30,30-44,Male,Emergency,Acute Abdomen,Dr. Yash Yadav,Kolkata,2,32600,Private,Emergency,Low,No,2,26.7,Non-Smoker,Yes,Recovered
+PT5070,2024-12-13,2024-12-18,74,60+,Male,Orthopedics,Fracture,Dr. Kavya Malhotra,Mumbai,5,54300,Private,Emergency,High,No,3,28.8,Current Smoker,Yes,Recovered
+PT5071,2024-04-13,2024-04-19,8,0-14,Female,Emergency,Trauma,Dr. Amit Kapoor,Ahmedabad,6,67800,Self-Pay,Emergency,Medium,No,3,20.6,Current Smoker,Yes,Improved
+PT5072,2024-10-22,2024-10-26,2,0-14,Female,General Medicine,Typhoid,Dr. Nikhil Singh,Delhi,4,35900,Private,Emergency,Medium,No,5,27.7,Current Smoker,Yes,Improved
+PT5073,2023-04-22,2023-04-25,1,0-14,Male,Orthopedics,Arthritis,Dr. Kritika Malhotra,Chennai,3,32700,Private,Planned,Medium,No,4,27.8,Non-Smoker,No,Recovered
+PT5074,2024-02-05,2024-02-11,75,60+,Female,Cardiology,Arrhythmia,Dr. Deepak Yadav,Delhi,6,79200,Private,Planned,Medium,No,5,24.3,Non-Smoker,No,Improved
+PT5075,2024-09-28,2024-10-01,63,60+,Male,General Medicine,Dengue,Dr. Kunal Malhotra,Delhi,3,20200,Government,Emergency,Medium,No,4,27.1,Former Smoker,No,Recovered
+PT5076,2024-08-16,2024-08-19,21,15-29,Male,Cardiology,Angina,Dr. Rahul Malhotra,Mumbai,3,34500,Self-Pay,Planned,Low,No,5,25.6,Non-Smoker,No,Recovered
+PT5077,2024-07-16,2024-07-19,81,60+,Female,General Medicine,Dengue,Dr. Aarav Joshi,Kolkata,3,21200,Self-Pay,Planned,Low,No,4,27.6,Non-Smoker,No,Improved
+PT5078,2024-01-31,2024-02-02,56,45-59,Male,Oncology,Lymphoma,Dr. Amit Malhotra,Ahmedabad,2,48500,Self-Pay,Emergency,Low,No,3,25.0,Non-Smoker,Yes,Recovered
+PT5079,2024-11-12,2024-11-18,65,60+,Female,Oncology,Breast Cancer,Dr. Sneha Joshi,Bengaluru,6,86500,Government,Planned,Medium,No,2,30.0,Current Smoker,No,Improved
+PT5080,2025-09-13,2025-09-16,42,30-44,Female,General Medicine,Diabetes,Dr. Priya Malhotra,Ahmedabad,3,19300,Government,Planned,Low,No,4,28.5,Current Smoker,No,Improved
+PT5081,2024-09-24,2024-09-25,58,45-59,Female,Oncology,Lymphoma,Dr. Aadhya Agarwal,Mumbai,1,24000,Self-Pay,Emergency,Low,Yes,3,22.3,Non-Smoker,No,Improved
+PT5082,2024-07-30,2024-08-01,19,15-29,Male,Neurology,Migraine,Dr. Aadhya Das,Delhi,2,23100,Private,Planned,Low,No,5,30.4,Current Smoker,Yes,Recovered
+PT5083,2023-08-04,2023-08-09,11,0-14,Female,Pediatrics,Viral Fever,Dr. Diya Pillai,Bengaluru,5,34600,Self-Pay,Planned,Medium,No,5,20.5,Non-Smoker,No,Improved
+PT5084,2025-05-23,2025-06-02,66,60+,Female,Cardiology,Arrhythmia,Dr. Aditya Chopra,Bengaluru,10,99600,Private,Planned,High,No,5,24.3,Former Smoker,Yes,Improved
+PT5085,2024-11-21,2024-11-23,61,60+,Female,Orthopedics,Fracture,Dr. Aditya Iyer,Mumbai,2,40000,Self-Pay,Planned,Low,No,4,26.1,Non-Smoker,Yes,Recovered
+PT5086,2025-08-16,2025-08-20,36,30-44,Male,General Medicine,Dengue,Dr. Kavya Rao,Bengaluru,4,32700,Self-Pay,Emergency,Medium,No,5,31.9,Former Smoker,Yes,Improved
+PT5087,2025-09-02,2025-09-04,41,30-44,Male,General Medicine,Diabetes,Dr. Ananya Rao,Mumbai,2,27400,Private,Planned,Low,No,5,29.7,Non-Smoker,No,Recovered
+PT5088,2024-09-10,2024-09-19,14,0-14,Female,Cardiology,Angina,Dr. Anjali Yadav,Bengaluru,9,89000,Government,Planned,High,No,2,27.5,Non-Smoker,No,Improved
+PT5089,2023-04-03,2023-04-09,49,45-59,Female,Cardiology,Heart Failure,Dr. Diya Shah,Delhi,6,77100,Self-Pay,Planned,Medium,No,4,27.3,Non-Smoker,No,Recovered
+PT5090,2025-10-01,2025-10-06,3,0-14,Female,Pediatrics,Pneumonia,Dr. Suresh Kapoor,Mumbai,5,40500,Self-Pay,Emergency,Medium,Yes,3,30.3,Current Smoker,No,Improved
+PT5091,2023-07-02,2023-07-04,2,0-14,Male,Pediatrics,Pneumonia,Dr. Ankit Nair,Bengaluru,2,27300,Private,Emergency,Low,No,4,16.0,Non-Smoker,No,Recovered
+PT5092,2024-04-26,2024-05-02,13,0-14,Male,Pediatrics,Asthma,Dr. Manish Chopra,Delhi,6,57800,Private,Planned,High,No,5,28.6,Current Smoker,No,Recovered
+PT5093,2024-02-11,2024-02-15,35,30-44,Female,Cardiology,Hypertension,Dr. Swati Verma,Delhi,4,45000,Private,Planned,Medium,Yes,2,15.0,Current Smoker,Yes,Improved
+PT5094,2025-09-06,2025-09-10,42,30-44,Female,Oncology,Lung Cancer,Dr. Rahul Pillai,Ahmedabad,4,75900,Government,Planned,High,No,5,25.3,Non-Smoker,Yes,Improved
+PT5095,2025-04-19,2025-04-21,78,60+,Female,Cardiology,Angina,Dr. Rohan Joshi,Kolkata,2,33400,Private,Planned,Medium,No,5,35.2,Non-Smoker,Yes,Recovered
+PT5096,2023-06-15,2023-06-18,83,60+,Female,Neurology,Stroke,Dr. Swati Verma,Mumbai,3,47000,Self-Pay,Planned,Medium,No,5,34.0,Current Smoker,No,Recovered
+PT5097,2025-12-13,2025-12-16,38,30-44,Male,General Medicine,Infection,Dr. Simran Nair,Ahmedabad,3,20700,Government,Planned,Medium,No,3,29.3,Non-Smoker,No,Improved
+PT5098,2025-02-11,2025-02-13,68,60+,Male,General Medicine,Dengue,Dr. Aadhya Sharma,Mumbai,2,31900,Private,Planned,Low,No,4,26.0,Current Smoker,No,Referred
+PT5099,2023-06-30,2023-07-05,30,30-44,Female,Oncology,Lung Cancer,Dr. Simran Singh,Ahmedabad,5,66700,Government,Planned,Medium,No,4,26.3,Former Smoker,No,Referred
+PT5100,2024-05-16,2024-05-19,37,30-44,Male,Gynecology,Fibroids,Dr. Priya Kumar,Bengaluru,3,33500,Government,Emergency,Low,No,4,18.6,Non-Smoker,No,Recovered
+PT5101,2024-12-14,2024-12-28,13,0-14,Female,Emergency,Poisoning,Dr. Kritika Agarwal,Bengaluru,14,160400,Government,Emergency,Critical,No,5,24.4,Current Smoker,No,Improved
+PT5102,2023-06-07,2023-06-16,85,60+,Male,Cardiology,Hypertension,Dr. Ananya Yadav,Ahmedabad,9,102100,Private,Planned,High,No,4,26.3,Non-Smoker,No,Improved
+PT5103,2025-08-03,2025-08-05,36,30-44,Male,Orthopedics,Fracture,Dr. Sandeep Shah,Chennai,2,33100,Self-Pay,Planned,Low,No,4,19.0,Current Smoker,No,Improved
+PT5104,2025-11-17,2025-11-20,75,60+,Female,General Medicine,Dengue,Dr. Neha Sharma,Mumbai,3,16100,Private,Emergency,Medium,Yes,5,27.2,Non-Smoker,No,Recovered
+PT5105,2023-02-10,2023-02-19,59,45-59,Male,General Medicine,Diabetes,Dr. Pooja Malhotra,Kolkata,9,59900,Private,Planned,High,No,2,19.8,Former Smoker,No,Recovered
+PT5106,2025-02-18,2025-02-26,59,45-59,Male,Gynecology,Fibroids,Dr. Vivaan Sharma,Delhi,8,54100,Private,Planned,High,No,3,34.2,Non-Smoker,Yes,Recovered
+PT5107,2025-09-15,2025-09-19,50,45-59,Male,Oncology,Lung Cancer,Dr. Riya Kumar,Chennai,4,62400,Self-Pay,Planned,Medium,No,5,29.0,Non-Smoker,No,Improved
+PT5108,2024-05-11,2024-05-13,28,15-29,Female,Cardiology,Arrhythmia,Dr. Riya Kapoor,Mumbai,2,44700,Government,Planned,Low,No,4,22.8,Current Smoker,Yes,Recovered
+PT5109,2024-11-19,2024-11-23,1,0-14,Female,Orthopedics,Arthritis,Dr. Nisha Pillai,Bengaluru,4,34700,Government,Emergency,Medium,No,4,25.6,Non-Smoker,Yes,Improved
+PT5110,2023-03-19,2023-03-22,69,60+,Male,General Medicine,Typhoid,Dr. Aarav Desai,Ahmedabad,3,19200,Private,Planned,Low,No,5,27.0,Non-Smoker,No,Improved
+PT5111,2025-06-23,2025-06-25,36,30-44,Male,Orthopedics,Fracture,Dr. Kritika Kapoor,Mumbai,2,23900,Private,Planned,Low,No,4,23.4,Non-Smoker,Yes,Improved
+PT5112,2024-04-05,2024-04-07,75,60+,Female,Emergency,Trauma,Dr. Ananya Shah,Chennai,2,34400,Government,Emergency,Low,No,5,24.6,Non-Smoker,No,Improved
+PT5113,2025-03-12,2025-03-15,54,45-59,Female,Neurology,Migraine,Dr. Nikhil Joshi,Kolkata,3,40400,Private,Emergency,Medium,Yes,4,20.1,Non-Smoker,No,Recovered
+PT5114,2024-11-18,2024-11-20,59,45-59,Female,Oncology,Lymphoma,Dr. Arjun Joshi,Mumbai,2,46500,Private,Planned,Low,No,3,24.7,Former Smoker,Yes,Recovered
+PT5115,2024-08-14,2024-08-16,46,45-59,Female,Neurology,Stroke,Dr. Rahul Yadav,Ahmedabad,2,34400,Government,Emergency,Low,No,4,19.1,Non-Smoker,Yes,Recovered
+PT5116,2024-08-28,2024-09-09,46,45-59,Female,Gynecology,PCOS,Dr. Yash Kumar,Kolkata,12,90000,Self-Pay,Planned,Critical,No,3,16.9,Current Smoker,No,Improved
+PT5117,2023-01-03,2023-01-08,48,45-59,Female,Gynecology,Fibroids,Dr. Pooja Sharma,Ahmedabad,5,51600,Self-Pay,Emergency,Medium,No,4,32.7,Non-Smoker,No,Improved
+PT5118,2023-07-12,2023-07-18,14,0-14,Female,Orthopedics,Fracture,Dr. Neha Iyer,Delhi,6,61600,Private,Planned,High,No,5,32.1,Current Smoker,No,Improved
+PT5119,2024-10-01,2024-10-04,1,0-14,Male,Neurology,Epilepsy,Dr. Karan Chopra,Chennai,3,53300,Self-Pay,Planned,Medium,No,3,30.7,Former Smoker,No,Recovered
+PT5120,2025-07-26,2025-07-27,24,15-29,Male,Cardiology,Angina,Dr. Aadhya Rao,Bengaluru,1,14200,Government,Emergency,Low,No,4,23.5,Non-Smoker,No,Improved
+PT5121,2023-05-14,2023-05-17,35,30-44,Female,Gynecology,Pregnancy Care,Dr. Sneha Desai,Delhi,3,37000,Government,Planned,Medium,No,4,23.8,Non-Smoker,No,Improved
+PT5122,2023-01-18,2023-02-01,10,0-14,Male,General Medicine,Infection,Dr. Yash Bose,Kolkata,14,61500,Government,Planned,Critical,No,5,21.5,Non-Smoker,No,Referred
+PT5123,2024-03-16,2024-03-26,41,30-44,Female,General Medicine,Typhoid,Dr. Priya Khan,Mumbai,10,52800,Private,Planned,High,No,4,22.9,Former Smoker,Yes,Improved
+PT5124,2025-09-30,2025-10-02,48,45-59,Male,General Medicine,Diabetes,Dr. Rahul Singh,Kolkata,2,11800,Government,Planned,Low,No,3,28.0,Former Smoker,Yes,Recovered
+PT5125,2024-12-31,2025-01-03,39,30-44,Female,General Medicine,Infection,Dr. Riya Yadav,Delhi,3,18900,Government,Emergency,Medium,No,5,24.5,Non-Smoker,Yes,Improved
+PT5126,2023-09-20,2023-09-28,35,30-44,Female,Orthopedics,Spinal Disorder,Dr. Nikhil Shah,Kolkata,8,73500,Private,Planned,High,No,5,29.7,Non-Smoker,No,Improved
+PT5127,2025-10-27,2025-11-03,20,15-29,Male,Oncology,Lymphoma,Dr. Manish Reddy,Chennai,7,129600,Government,Planned,High,No,4,26.4,Non-Smoker,No,Improved
+PT5128,2025-11-23,2025-12-05,55,45-59,Male,Oncology,Lung Cancer,Dr. Ankit Sharma,Kolkata,12,226200,Government,Planned,Critical,No,5,18.8,Current Smoker,Yes,Improved
+PT5129,2025-09-03,2025-09-08,1,0-14,Female,Neurology,Stroke,Dr. Swati Nair,Ahmedabad,5,60700,Government,Planned,Medium,No,3,30.1,Non-Smoker,No,Recovered
+PT5130,2024-10-18,2024-10-20,57,45-59,Female,General Medicine,Dengue,Dr. Pooja Das,Mumbai,2,31100,Self-Pay,Planned,Low,No,4,32.0,Non-Smoker,Yes,Recovered
+PT5131,2023-04-18,2023-04-23,50,45-59,Female,General Medicine,Typhoid,Dr. Riya Iyer,Chennai,5,31000,Private,Planned,Medium,Yes,5,30.7,Former Smoker,No,Improved
+PT5132,2025-05-24,2025-05-26,7,0-14,Female,Pediatrics,Viral Fever,Dr. Deepak Chopra,Ahmedabad,2,30800,Self-Pay,Planned,Medium,No,3,28.4,Non-Smoker,No,Recovered
+PT5133,2023-02-12,2023-02-14,3,0-14,Male,Pediatrics,Asthma,Dr. Arjun Banerjee,Chennai,2,21700,Self-Pay,Emergency,Low,No,5,25.6,Non-Smoker,Yes,Improved
+PT5134,2025-08-20,2025-08-22,11,0-14,Male,Orthopedics,Fracture,Dr. Mohit Kumar,Mumbai,2,31900,Self-Pay,Planned,Low,No,4,20.2,Non-Smoker,Yes,Recovered
+PT5135,2025-02-17,2025-02-20,39,30-44,Female,Orthopedics,Arthritis,Dr. Vikram Agarwal,Bengaluru,3,42700,Self-Pay,Planned,Medium,No,3,20.1,Current Smoker,No,Recovered
+PT5136,2025-10-12,2025-10-13,63,60+,Male,Emergency,Acute Abdomen,Dr. Vivaan Iyer,Kolkata,1,16100,Government,Emergency,Low,No,5,18.3,Former Smoker,No,Recovered
+PT5137,2024-06-22,2024-06-26,26,15-29,Female,Orthopedics,Fracture,Dr. Kavya Pillai,Delhi,4,29700,Private,Planned,Medium,No,4,19.2,Current Smoker,Yes,Improved
+PT5138,2025-01-27,2025-01-31,21,15-29,Male,Cardiology,Arrhythmia,Dr. Aarav Nair,Kolkata,4,51000,Private,Emergency,Medium,No,4,22.7,Non-Smoker,No,Recovered
+PT5139,2023-08-31,2023-09-02,39,30-44,Male,General Medicine,Dengue,Dr. Aditya Yadav,Bengaluru,2,20600,Private,Planned,Low,No,3,26.3,Non-Smoker,No,Recovered
+PT5140,2023-03-25,2023-03-27,14,0-14,Female,Pediatrics,Viral Fever,Dr. Pooja Desai,Ahmedabad,2,23800,Government,Planned,Low,No,4,30.1,Non-Smoker,No,Improved
+PT5141,2024-07-23,2024-07-26,45,45-59,Female,Neurology,Migraine,Dr. Diya Joshi,Delhi,3,57000,Government,Emergency,Medium,No,5,30.9,Non-Smoker,No,Recovered
+PT5142,2024-07-15,2024-07-21,8,0-14,Female,Pediatrics,Viral Fever,Dr. Preeti Pillai,Chennai,6,49000,Private,Planned,Medium,No,3,27.6,Non-Smoker,No,Improved
+PT5143,2023-04-14,2023-04-19,46,45-59,Male,Orthopedics,Arthritis,Dr. Arjun Yadav,Chennai,5,53800,Government,Planned,Medium,No,4,26.7,Non-Smoker,Yes,Recovered
+PT5144,2024-09-24,2024-09-26,55,45-59,Female,Emergency,Poisoning,Dr. Vikram Rao,Delhi,2,33100,Government,Emergency,Low,No,3,27.7,Non-Smoker,No,Improved
+PT5145,2024-06-20,2024-06-23,61,60+,Female,Gynecology,Pregnancy Care,Dr. Riya Singh,Kolkata,3,43300,Private,Emergency,Low,No,5,29.6,Non-Smoker,No,Recovered
+PT5146,2024-01-20,2024-01-22,8,0-14,Female,Pediatrics,Asthma,Dr. Aarav Chopra,Delhi,2,14000,Private,Planned,Low,No,4,18.8,Non-Smoker,No,Referred
+PT5147,2023-07-10,2023-07-12,31,30-44,Female,Neurology,Epilepsy,Dr. Mohit Bose,Delhi,2,36200,Government,Emergency,Low,No,4,20.2,Non-Smoker,Yes,Improved
+PT5148,2025-04-27,2025-05-06,40,30-44,Female,General Medicine,Typhoid,Dr. Harsh Singh,Bengaluru,9,70400,Government,Emergency,High,No,4,29.2,Non-Smoker,Yes,Improved
+PT5149,2024-03-03,2024-03-11,58,45-59,Female,Neurology,Stroke,Dr. Divya Patel,Delhi,8,98300,Private,Planned,High,Yes,4,26.6,Current Smoker,Yes,Improved
+PT5150,2025-11-28,2025-12-01,23,15-29,Female,Neurology,Migraine,Dr. Aarav Das,Kolkata,3,35600,Government,Planned,Medium,No,5,33.9,Non-Smoker,Yes,Recovered
+PT5151,2023-10-20,2023-10-23,70,60+,Male,Cardiology,Hypertension,Dr. Arjun Kumar,Delhi,3,47000,Private,Planned,Medium,No,4,22.0,Non-Smoker,Yes,Recovered
+PT5152,2025-07-27,2025-07-29,34,30-44,Female,General Medicine,Infection,Dr. Ravi Mehta,Ahmedabad,2,13500,Private,Emergency,Low,No,5,28.7,Non-Smoker,No,Recovered
+PT5153,2025-10-27,2025-11-04,21,15-29,Female,Oncology,Lung Cancer,Dr. Diya Iyer,Delhi,8,122500,Government,Emergency,High,No,5,23.5,Non-Smoker,No,Recovered
+PT5154,2024-09-15,2024-09-18,47,45-59,Female,General Medicine,Dengue,Dr. Pooja Pillai,Ahmedabad,3,26100,Private,Emergency,Medium,No,3,28.4,Non-Smoker,No,Recovered
+PT5155,2024-03-19,2024-03-28,29,15-29,Female,Emergency,Acute Abdomen,Dr. Shreya Verma,Bengaluru,9,92800,Private,Emergency,Critical,No,4,28.9,Non-Smoker,Yes,Improved
+PT5156,2023-12-12,2023-12-16,44,30-44,Female,Gynecology,PCOS,Dr. Nisha Banerjee,Bengaluru,4,36900,Government,Planned,Medium,No,4,23.6,Non-Smoker,Yes,Improved
+PT5157,2023-11-23,2023-11-29,34,30-44,Female,Cardiology,Arrhythmia,Dr. Sandeep Nair,Bengaluru,6,57000,Private,Emergency,High,No,5,29.5,Non-Smoker,Yes,Recovered
+PT5158,2024-06-20,2024-06-24,33,30-44,Male,Gynecology,PCOS,Dr. Aditya Kapoor,Delhi,4,38700,Government,Planned,Medium,No,4,28.6,Non-Smoker,Yes,Recovered
+PT5159,2023-03-06,2023-03-11,51,45-59,Female,Orthopedics,Arthritis,Dr. Sneha Iyer,Mumbai,5,57600,Private,Emergency,Medium,No,4,17.0,Non-Smoker,No,Recovered
+PT5160,2023-07-28,2023-08-02,4,0-14,Male,Pediatrics,Asthma,Dr. Anjali Singh,Chennai,5,29500,Government,Planned,Medium,No,5,29.6,Former Smoker,No,Improved
+PT5161,2024-01-22,2024-01-27,46,45-59,Female,Oncology,Lymphoma,Dr. Ankit Yadav,Ahmedabad,5,69500,Self-Pay,Emergency,Medium,No,1,24.3,Non-Smoker,No,Improved
+PT5162,2024-05-21,2024-05-26,89,60+,Male,General Medicine,Typhoid,Dr. Karan Rao,Bengaluru,5,36800,Private,Planned,Medium,No,4,27.5,Non-Smoker,No,Recovered
+PT5163,2024-01-24,2024-01-25,23,15-29,Male,General Medicine,Diabetes,Dr. Deepak Sharma,Mumbai,1,12800,Private,Planned,Low,Yes,5,35.4,Non-Smoker,No,Recovered
+PT5164,2023-08-10,2023-08-22,68,60+,Female,General Medicine,Diabetes,Dr. Aarav Bose,Kolkata,12,65000,Government,Planned,Critical,No,4,29.6,Non-Smoker,No,Referred
+PT5165,2023-08-27,2023-08-30,60,60+,Female,Cardiology,Angina,Dr. Anjali Singh,Mumbai,3,43000,Self-Pay,Planned,Low,No,4,18.0,Non-Smoker,Yes,Recovered
+PT5166,2025-06-18,2025-07-02,46,45-59,Female,General Medicine,Typhoid,Dr. Kavya Joshi,Bengaluru,14,85800,Government,Emergency,Critical,No,4,28.9,Non-Smoker,Yes,Referred
+PT5167,2023-03-28,2023-04-07,15,15-29,Male,Neurology,Stroke,Dr. Yash Verma,Delhi,10,112700,Private,Planned,High,No,4,22.0,Non-Smoker,Yes,Referred
+PT5168,2024-09-10,2024-09-20,48,45-59,Male,Neurology,Stroke,Dr. Preeti Sharma,Kolkata,10,103300,Private,Planned,High,No,5,20.7,Non-Smoker,No,Referred
+PT5169,2024-01-25,2024-01-28,45,45-59,Female,Gynecology,Fibroids,Dr. Swati Nair,Mumbai,3,42900,Private,Planned,Medium,No,3,31.1,Current Smoker,No,Recovered
+PT5170,2024-05-27,2024-06-10,14,0-14,Female,Pediatrics,Asthma,Dr. Nisha Kapoor,Chennai,14,77400,Self-Pay,Planned,Critical,No,5,26.8,Non-Smoker,No,Improved
+PT5171,2025-05-31,2025-06-09,43,30-44,Male,Neurology,Migraine,Dr. Preeti Malhotra,Chennai,9,105800,Private,Planned,Critical,No,4,20.7,Current Smoker,Yes,Improved
+PT5172,2024-04-18,2024-04-23,1,0-14,Female,Pediatrics,Asthma,Dr. Ananya Verma,Mumbai,5,30400,Private,Planned,Medium,No,5,23.4,Non-Smoker,No,Recovered
+PT5173,2024-07-10,2024-07-16,70,60+,Female,Oncology,Lymphoma,Dr. Suresh Banerjee,Chennai,6,92700,Self-Pay,Planned,High,No,4,30.0,Non-Smoker,Yes,Improved
+PT5174,2024-04-02,2024-04-05,84,60+,Male,General Medicine,Typhoid,Dr. Sneha Iyer,Mumbai,3,24500,Private,Planned,Medium,No,5,25.1,Former Smoker,No,Recovered
+PT5175,2025-06-14,2025-06-16,22,15-29,Female,Neurology,Stroke,Dr. Arjun Iyer,Kolkata,2,20100,Self-Pay,Planned,Low,No,4,25.0,Non-Smoker,No,Improved
+PT5176,2025-03-15,2025-03-21,66,60+,Female,Cardiology,Angina,Dr. Yash Patel,Delhi,6,79600,Government,Planned,Medium,No,5,20.6,Former Smoker,No,Improved
+PT5177,2025-05-21,2025-05-30,4,0-14,Male,General Medicine,Dengue,Dr. Manish Bose,Bengaluru,9,46800,Private,Planned,High,No,4,25.2,Non-Smoker,Yes,Recovered
+PT5178,2025-03-01,2025-03-03,42,30-44,Female,Emergency,Acute Abdomen,Dr. Kunal Desai,Bengaluru,2,41000,Self-Pay,Emergency,Low,No,4,21.8,Non-Smoker,No,Recovered
+PT5179,2025-03-29,2025-03-31,31,30-44,Male,Cardiology,Angina,Dr. Karan Iyer,Delhi,2,41700,Self-Pay,Planned,Low,No,5,20.5,Former Smoker,Yes,Recovered
+PT5180,2023-02-24,2023-02-28,10,0-14,Male,Pediatrics,Viral Fever,Dr. Riya Desai,Bengaluru,4,29200,Government,Planned,Medium,No,4,26.5,Non-Smoker,No,Improved
+PT5181,2023-11-15,2023-11-22,47,45-59,Male,General Medicine,Infection,Dr. Neha Khan,Kolkata,7,56000,Private,Planned,High,No,3,26.7,Non-Smoker,Yes,Recovered
+PT5182,2024-11-07,2024-11-10,37,30-44,Male,Cardiology,Heart Failure,Dr. Suresh Shah,Delhi,3,37500,Self-Pay,Planned,Medium,No,3,30.0,Non-Smoker,No,Improved
+PT5183,2025-05-23,2025-06-01,13,0-14,Male,General Medicine,Typhoid,Dr. Aadhya Mehta,Chennai,9,63500,Private,Emergency,Critical,No,5,30.3,Current Smoker,No,Improved
+PT5184,2023-01-03,2023-01-04,17,15-29,Female,Emergency,Poisoning,Dr. Sandeep Malhotra,Delhi,1,17100,Government,Emergency,Low,No,4,34.3,Current Smoker,No,Recovered
+PT5185,2023-01-31,2023-02-04,47,45-59,Male,Gynecology,PCOS,Dr. Kavya Khan,Kolkata,4,32600,Private,Emergency,Medium,No,5,20.4,Current Smoker,No,Recovered
+PT5186,2023-12-17,2023-12-25,42,30-44,Female,Cardiology,Angina,Dr. Aarav Iyer,Ahmedabad,8,83500,Government,Planned,High,No,4,27.0,Non-Smoker,Yes,Improved
+PT5187,2024-02-02,2024-02-04,78,60+,Female,Neurology,Epilepsy,Dr. Kunal Rao,Mumbai,2,29800,Self-Pay,Planned,Low,No,2,23.5,Current Smoker,No,Improved
+PT5188,2025-10-14,2025-10-30,41,30-44,Female,Cardiology,Hypertension,Dr. Neha Chopra,Bengaluru,16,124900,Self-Pay,Planned,Critical,Yes,4,29.4,Non-Smoker,Yes,Recovered
+PT5189,2025-04-02,2025-04-14,46,45-59,Female,Gynecology,PCOS,Dr. Rahul Reddy,Mumbai,12,83700,Government,Planned,Critical,No,4,24.9,Non-Smoker,Yes,Improved
+PT5190,2024-04-27,2024-04-29,53,45-59,Female,Orthopedics,Fracture,Dr. Mohit Iyer,Kolkata,2,36200,Government,Planned,Low,No,5,16.7,Former Smoker,No,Improved
+PT5191,2024-06-21,2024-06-27,29,15-29,Female,Oncology,Breast Cancer,Dr. Karan Banerjee,Bengaluru,6,95400,Government,Planned,High,Yes,5,26.4,Current Smoker,Yes,Recovered
+PT5192,2023-01-23,2023-01-28,57,45-59,Female,Oncology,Lymphoma,Dr. Yash Bose,Mumbai,5,104900,Government,Planned,Medium,No,4,26.5,Non-Smoker,Yes,Improved
+PT5193,2024-02-23,2024-02-28,11,0-14,Male,Pediatrics,Asthma,Dr. Shreya Iyer,Chennai,5,44000,Private,Planned,Medium,No,5,32.4,Non-Smoker,Yes,Improved
+PT5194,2025-07-17,2025-07-23,49,45-59,Female,General Medicine,Infection,Dr. Priya Chopra,Kolkata,6,42800,Government,Emergency,Medium,No,5,26.1,Non-Smoker,No,Recovered
+PT5195,2023-07-23,2023-07-31,8,0-14,Male,General Medicine,Infection,Dr. Amit Iyer,Mumbai,8,63100,Government,Emergency,High,No,2,25.7,Non-Smoker,Yes,Recovered
+PT5196,2025-02-04,2025-02-06,62,60+,Male,Neurology,Stroke,Dr. Suresh Kapoor,Delhi,2,40800,Private,Planned,Low,No,5,30.3,Non-Smoker,No,Recovered
+PT5197,2023-07-10,2023-07-23,43,30-44,Male,Gynecology,Fibroids,Dr. Shreya Singh,Ahmedabad,13,80700,Private,Planned,Critical,No,4,17.5,Non-Smoker,No,Improved
+PT5198,2023-05-11,2023-05-14,48,45-59,Male,General Medicine,Infection,Dr. Harsh Gupta,Ahmedabad,3,18900,Private,Planned,Low,No,4,24.0,Current Smoker,No,Recovered
+PT5199,2025-03-22,2025-03-25,52,45-59,Male,Gynecology,PCOS,Dr. Meera Khan,Kolkata,3,33900,Private,Planned,Low,No,4,26.4,Non-Smoker,No,Improved
+PT5200,2025-11-17,2025-11-20,86,60+,Female,General Medicine,Typhoid,Dr. Amit Khan,Kolkata,3,17300,Government,Planned,Low,No,5,21.1,Non-Smoker,No,Recovered
+PT5201,2025-07-14,2025-07-27,42,30-44,Male,Cardiology,Angina,Dr. Kavya Chopra,Bengaluru,13,123100,Self-Pay,Emergency,Critical,No,4,29.7,Non-Smoker,Yes,Referred
+PT5202,2025-07-23,2025-07-28,15,15-29,Female,Cardiology,Hypertension,Dr. Aditya Verma,Mumbai,5,56000,Private,Planned,Medium,No,5,25.4,Current Smoker,No,Improved
+PT5203,2025-12-05,2025-12-06,32,30-44,Male,Emergency,Trauma,Dr. Vikram Das,Bengaluru,1,29500,Government,Emergency,Low,No,4,32.6,Former Smoker,Yes,Improved
+PT5204,2023-08-23,2023-08-27,60,60+,Female,Emergency,Acute Abdomen,Dr. Deepak Kumar,Ahmedabad,4,54100,Private,Emergency,Medium,No,5,25.6,Former Smoker,No,Recovered
+PT5205,2023-07-27,2023-07-30,7,0-14,Male,Pediatrics,Viral Fever,Dr. Kritika Patel,Kolkata,3,35600,Government,Planned,Medium,No,4,24.3,Non-Smoker,No,Recovered
+PT5206,2024-01-15,2024-01-16,27,15-29,Female,Cardiology,Heart Failure,Dr. Kunal Patel,Chennai,1,19100,Private,Emergency,Low,No,5,19.7,Non-Smoker,Yes,Recovered
+PT5207,2023-04-12,2023-04-17,18,15-29,Female,General Medicine,Dengue,Dr. Arjun Reddy,Mumbai,5,41800,Government,Planned,High,No,4,20.8,Current Smoker,No,Improved
+PT5208,2023-12-12,2023-12-20,7,0-14,Male,Pediatrics,Viral Fever,Dr. Meera Iyer,Kolkata,8,46200,Self-Pay,Emergency,High,No,2,32.3,Non-Smoker,No,Recovered
+PT5209,2024-06-30,2024-07-06,51,45-59,Female,General Medicine,Infection,Dr. Suresh Rao,Chennai,6,45600,Government,Planned,Medium,No,4,26.9,Non-Smoker,No,Improved
+PT5210,2024-10-05,2024-10-10,54,45-59,Male,Gynecology,Fibroids,Dr. Suresh Das,Ahmedabad,5,55500,Government,Planned,Medium,No,5,24.2,Non-Smoker,Yes,Improved
+PT5211,2024-02-21,2024-02-26,73,60+,Female,Cardiology,Heart Failure,Dr. Aarav Chopra,Ahmedabad,5,61800,Government,Planned,High,No,5,21.8,Non-Smoker,No,Recovered
+PT5212,2023-05-08,2023-05-13,30,30-44,Male,General Medicine,Dengue,Dr. Harsh Shah,Kolkata,5,49700,Government,Planned,Medium,No,5,31.6,Former Smoker,Yes,Referred
+PT5213,2023-02-01,2023-02-04,60,60+,Male,Cardiology,Hypertension,Dr. Nikhil Singh,Delhi,3,43500,Government,Planned,Medium,No,4,27.5,Current Smoker,No,Improved
+PT5214,2023-02-05,2023-02-10,90,60+,Male,General Medicine,Diabetes,Dr. Aarav Singh,Ahmedabad,5,26600,Government,Emergency,Medium,No,4,31.2,Non-Smoker,Yes,Referred
+PT5215,2024-12-16,2024-12-25,67,60+,Female,Gynecology,Pregnancy Care,Dr. Neha Verma,Mumbai,9,75300,Private,Planned,High,Yes,4,25.0,Former Smoker,No,Improved
+PT5216,2023-11-11,2023-11-15,44,30-44,Male,Cardiology,Hypertension,Dr. Meera Mehta,Chennai,4,57100,Private,Planned,Medium,No,5,28.2,Non-Smoker,No,Improved
+PT5217,2024-05-05,2024-05-14,44,30-44,Male,Oncology,Lung Cancer,Dr. Mohit Nair,Kolkata,9,126900,Private,Planned,High,Yes,4,21.6,Non-Smoker,No,Referred
+PT5218,2024-05-15,2024-05-20,48,45-59,Female,Neurology,Epilepsy,Dr. Riya Kapoor,Kolkata,5,71700,Government,Emergency,Medium,No,4,30.1,Former Smoker,No,Improved
+PT5219,2023-01-14,2023-01-16,36,30-44,Male,Orthopedics,Fracture,Dr. Shreya Kapoor,Mumbai,2,41300,Private,Planned,Low,No,4,26.4,Non-Smoker,Yes,Recovered
+PT5220,2024-12-24,2024-12-28,38,30-44,Male,General Medicine,Typhoid,Dr. Diya Banerjee,Kolkata,4,38700,Government,Planned,Medium,No,4,29.0,Non-Smoker,No,Improved
+PT5221,2024-04-25,2024-04-26,56,45-59,Male,General Medicine,Dengue,Dr. Swati Iyer,Kolkata,1,13500,Private,Planned,Low,No,5,29.4,Non-Smoker,Yes,Recovered
+PT5222,2025-10-05,2025-10-08,2,0-14,Female,Pediatrics,Pneumonia,Dr. Aadhya Singh,Bengaluru,3,37200,Self-Pay,Planned,Medium,No,4,30.1,Current Smoker,Yes,Improved
+PT5223,2024-12-02,2024-12-07,76,60+,Female,Gynecology,Pregnancy Care,Dr. Riya Nair,Mumbai,5,35400,Private,Planned,Medium,No,4,30.3,Non-Smoker,No,Improved
+PT5224,2025-06-25,2025-07-03,36,30-44,Female,General Medicine,Typhoid,Dr. Kavya Gupta,Ahmedabad,8,37500,Private,Planned,High,Yes,4,24.4,Former Smoker,No,Improved
+PT5225,2023-05-09,2023-05-19,53,45-59,Male,General Medicine,Infection,Dr. Simran Chopra,Mumbai,10,47300,Private,Planned,High,Yes,5,22.6,Current Smoker,Yes,Improved
+PT5226,2023-07-03,2023-07-05,20,15-29,Male,Emergency,Acute Abdomen,Dr. Pooja Banerjee,Ahmedabad,2,45100,Government,Emergency,Low,No,4,29.3,Former Smoker,Yes,Improved
+PT5227,2025-03-01,2025-03-03,68,60+,Male,Cardiology,Hypertension,Dr. Ravi Malhotra,Ahmedabad,2,38200,Government,Emergency,Low,No,4,30.6,Current Smoker,No,Improved
+PT5228,2024-09-30,2024-10-03,45,45-59,Female,Cardiology,Arrhythmia,Dr. Suresh Gupta,Delhi,3,56900,Self-Pay,Planned,Low,No,4,23.9,Former Smoker,No,Improved
+PT5229,2024-01-10,2024-01-15,25,15-29,Female,Cardiology,Heart Failure,Dr. Simran Reddy,Delhi,5,76800,Private,Planned,Medium,No,4,26.0,Non-Smoker,No,Improved
+PT5230,2025-06-23,2025-07-01,11,0-14,Female,Pediatrics,Pneumonia,Dr. Rahul Banerjee,Chennai,8,46100,Self-Pay,Planned,Critical,No,3,26.2,Non-Smoker,No,Improved
+PT5231,2025-03-25,2025-03-27,18,15-29,Female,Neurology,Epilepsy,Dr. Mohit Bose,Ahmedabad,2,32400,Government,Planned,Low,No,5,25.4,Non-Smoker,No,Recovered
+PT5232,2023-01-04,2023-01-06,60,60+,Male,Oncology,Breast Cancer,Dr. Nisha Sharma,Mumbai,2,50800,Private,Planned,Low,No,4,30.8,Non-Smoker,No,Recovered
+PT5233,2024-02-19,2024-02-22,27,15-29,Male,Gynecology,PCOS,Dr. Rohan Reddy,Chennai,3,30300,Private,Planned,Medium,No,4,30.2,Current Smoker,No,Improved
+PT5234,2023-02-09,2023-02-13,42,30-44,Male,Oncology,Lung Cancer,Dr. Ananya Agarwal,Bengaluru,4,88800,Self-Pay,Emergency,Medium,No,4,23.0,Non-Smoker,No,Improved
+PT5235,2025-09-13,2025-09-17,12,0-14,Female,General Medicine,Infection,Dr. Kavya Patel,Mumbai,4,42300,Government,Planned,Medium,No,3,31.5,Non-Smoker,No,Improved
+PT5236,2024-09-24,2024-09-25,46,45-59,Female,Gynecology,PCOS,Dr. Nikhil Yadav,Kolkata,1,18700,Private,Planned,Low,No,4,29.9,Current Smoker,No,Recovered
+PT5237,2025-01-06,2025-01-09,1,0-14,Female,Pediatrics,Pneumonia,Dr. Vikram Shah,Ahmedabad,3,37600,Self-Pay,Emergency,Low,No,4,25.8,Non-Smoker,No,Recovered
+PT5238,2024-09-13,2024-09-14,46,45-59,Male,General Medicine,Dengue,Dr. Divya Khan,Mumbai,1,12800,Government,Planned,Low,No,3,33.0,Current Smoker,No,Recovered
+PT5239,2024-03-13,2024-03-19,74,60+,Female,Gynecology,Pregnancy Care,Dr. Arjun Pillai,Ahmedabad,6,57500,Government,Planned,Medium,No,5,33.8,Non-Smoker,Yes,Recovered
+PT5240,2023-02-08,2023-02-15,9,0-14,Female,Pediatrics,Pneumonia,Dr. Rohan Das,Mumbai,7,46800,Private,Planned,Critical,No,4,23.8,Non-Smoker,No,Referred
+PT5241,2025-05-22,2025-05-24,1,0-14,Female,Pediatrics,Pneumonia,Dr. Meera Kapoor,Chennai,2,27800,Self-Pay,Planned,Low,No,4,27.0,Former Smoker,No,Improved
+PT5242,2024-05-30,2024-06-04,35,30-44,Male,Cardiology,Hypertension,Dr. Harsh Reddy,Kolkata,5,65900,Government,Emergency,High,No,4,35.0,Former Smoker,No,Referred
+PT5243,2024-11-30,2024-12-04,66,60+,Male,Oncology,Lymphoma,Dr. Aditya Bose,Delhi,4,63500,Private,Planned,Medium,No,5,23.7,Non-Smoker,No,Referred
+PT5244,2025-01-11,2025-01-12,69,60+,Male,General Medicine,Diabetes,Dr. Suresh Rao,Ahmedabad,1,18600,Private,Emergency,Low,No,4,17.5,Non-Smoker,No,Recovered
+PT5245,2025-09-08,2025-09-09,31,30-44,Female,Neurology,Epilepsy,Dr. Karan Agarwal,Mumbai,1,32300,Private,Planned,Low,No,5,18.6,Non-Smoker,No,Recovered
+PT5246,2025-05-20,2025-05-29,62,60+,Male,Cardiology,Heart Failure,Dr. Arjun Patel,Bengaluru,9,87000,Government,Emergency,High,Yes,4,24.7,Former Smoker,Yes,Referred
+PT5247,2025-06-23,2025-06-28,48,45-59,Male,Cardiology,Arrhythmia,Dr. Simran Desai,Bengaluru,5,62000,Government,Emergency,Medium,No,5,27.3,Non-Smoker,No,Recovered
+PT5248,2024-10-05,2024-10-21,71,60+,Female,Neurology,Stroke,Dr. Sandeep Singh,Ahmedabad,16,165500,Private,Planned,Critical,No,4,23.2,Current Smoker,No,Improved
+PT5249,2025-02-21,2025-02-23,1,0-14,Male,Pediatrics,Viral Fever,Dr. Arjun Banerjee,Kolkata,2,29700,Self-Pay,Emergency,Low,No,5,25.4,Former Smoker,Yes,Improved
+PT5250,2024-05-12,2024-05-15,8,0-14,Female,Gynecology,Fibroids,Dr. Anjali Joshi,Ahmedabad,3,47500,Private,Emergency,Low,No,3,24.8,Non-Smoker,No,Recovered
+PT5251,2025-09-28,2025-10-01,38,30-44,Male,General Medicine,Infection,Dr. Priya Shah,Kolkata,3,39600,Government,Planned,Low,Yes,4,24.4,Former Smoker,No,Referred
+PT5252,2024-11-05,2024-11-14,9,0-14,Male,Pediatrics,Pneumonia,Dr. Preeti Agarwal,Mumbai,9,55400,Self-Pay,Planned,High,No,5,26.1,Current Smoker,No,Improved
+PT5253,2024-06-02,2024-06-05,37,30-44,Male,Gynecology,Fibroids,Dr. Amit Sharma,Mumbai,3,39600,Government,Emergency,Low,Yes,4,33.6,Non-Smoker,Yes,Recovered
+PT5254,2023-01-07,2023-01-09,18,15-29,Male,Neurology,Stroke,Dr. Rohan Pillai,Delhi,2,35600,Private,Planned,Low,No,4,23.0,Non-Smoker,No,Recovered
+PT5255,2024-02-01,2024-02-03,19,15-29,Male,Cardiology,Hypertension,Dr. Sneha Gupta,Chennai,2,22400,Private,Planned,Low,No,4,27.2,Current Smoker,Yes,Improved
+PT5256,2024-03-08,2024-03-13,43,30-44,Female,Oncology,Lung Cancer,Dr. Nisha Patel,Delhi,5,77500,Private,Planned,High,Yes,4,28.3,Non-Smoker,Yes,Improved
+PT5257,2025-01-17,2025-01-20,30,30-44,Male,General Medicine,Typhoid,Dr. Vikram Joshi,Mumbai,3,36900,Government,Planned,Medium,No,4,30.4,Non-Smoker,Yes,Recovered
+PT5258,2023-10-23,2023-11-02,2,0-14,Female,Pediatrics,Pneumonia,Dr. Sandeep Banerjee,Ahmedabad,10,82400,Self-Pay,Planned,High,No,2,23.0,Current Smoker,No,Improved
+PT5259,2025-10-14,2025-10-16,37,30-44,Female,Oncology,Lymphoma,Dr. Karan Agarwal,Mumbai,2,44900,Private,Planned,Low,No,5,21.6,Current Smoker,Yes,Improved
+PT5260,2023-03-28,2023-03-31,15,15-29,Male,General Medicine,Dengue,Dr. Nikhil Sharma,Kolkata,3,23300,Self-Pay,Emergency,Medium,No,3,21.8,Former Smoker,Yes,Improved
+PT5261,2024-07-10,2024-07-13,42,30-44,Male,Orthopedics,Fracture,Dr. Kunal Pillai,Bengaluru,3,37600,Private,Emergency,Low,Yes,5,32.6,Non-Smoker,No,Recovered
+PT5262,2024-06-14,2024-06-16,29,15-29,Male,Oncology,Lung Cancer,Dr. Isha Rao,Mumbai,2,37500,Self-Pay,Planned,Low,No,2,31.7,Non-Smoker,No,Improved
+PT5263,2023-07-26,2023-07-29,9,0-14,Male,Pediatrics,Pneumonia,Dr. Preeti Rao,Delhi,3,21700,Government,Emergency,Medium,No,3,28.2,Non-Smoker,No,Referred
+PT5264,2025-01-12,2025-01-14,57,45-59,Female,Cardiology,Angina,Dr. Harsh Shah,Mumbai,2,41600,Private,Planned,Low,No,4,27.0,Non-Smoker,Yes,Improved
+PT5265,2025-07-07,2025-07-08,73,60+,Female,Orthopedics,Spinal Disorder,Dr. Kritika Singh,Bengaluru,1,25100,Private,Planned,Low,No,4,15.0,Non-Smoker,Yes,Recovered
+PT5266,2025-03-26,2025-03-28,84,60+,Female,Neurology,Stroke,Dr. Deepak Banerjee,Kolkata,2,30300,Self-Pay,Emergency,Low,No,4,18.1,Current Smoker,No,Recovered
+PT5267,2025-04-04,2025-04-07,42,30-44,Female,Gynecology,Fibroids,Dr. Ananya Iyer,Delhi,3,31700,Private,Planned,Medium,No,3,33.0,Non-Smoker,Yes,Recovered
+PT5268,2024-09-12,2024-09-15,34,30-44,Male,Orthopedics,Arthritis,Dr. Isha Das,Delhi,3,43600,Government,Planned,Medium,No,4,24.0,Non-Smoker,Yes,Recovered
+PT5269,2023-09-30,2023-10-05,37,30-44,Female,Orthopedics,Spinal Disorder,Dr. Anjali Gupta,Mumbai,5,63300,Self-Pay,Emergency,Medium,No,5,26.5,Current Smoker,No,Recovered
+PT5270,2023-08-25,2023-08-28,34,30-44,Female,Emergency,Acute Abdomen,Dr. Pooja Banerjee,Delhi,3,48900,Private,Emergency,Medium,No,4,23.6,Former Smoker,No,Recovered
+PT5271,2024-01-31,2024-02-04,46,45-59,Male,Orthopedics,Fracture,Dr. Rohan Pillai,Bengaluru,4,51600,Self-Pay,Planned,Medium,No,3,22.1,Current Smoker,Yes,Improved
+PT5272,2025-08-13,2025-08-15,12,0-14,Male,Emergency,Trauma,Dr. Rohan Kapoor,Mumbai,2,39100,Government,Emergency,Low,No,4,29.2,Non-Smoker,No,Improved
+PT5273,2024-10-04,2024-10-08,34,30-44,Female,Neurology,Migraine,Dr. Arjun Sharma,Chennai,4,64600,Self-Pay,Planned,Medium,No,4,18.2,Non-Smoker,Yes,Recovered
+PT5274,2023-11-10,2023-11-22,55,45-59,Male,Cardiology,Heart Failure,Dr. Shreya Patel,Chennai,12,157200,Private,Emergency,Critical,No,5,27.2,Current Smoker,Yes,Recovered
+PT5275,2023-04-22,2023-04-24,46,45-59,Female,General Medicine,Diabetes,Dr. Rohan Kumar,Kolkata,2,34400,Government,Planned,Low,No,5,30.5,Former Smoker,No,Recovered
+PT5276,2024-04-22,2024-04-25,54,45-59,Male,Cardiology,Angina,Dr. Harsh Mehta,Delhi,3,45700,Government,Planned,Medium,No,4,23.9,Non-Smoker,Yes,Improved
+PT5277,2023-11-21,2023-11-23,9,0-14,Female,Pediatrics,Asthma,Dr. Shreya Shah,Mumbai,2,23500,Government,Emergency,Low,No,4,21.8,Former Smoker,Yes,Recovered
+PT5278,2023-06-14,2023-06-19,5,0-14,Male,Neurology,Epilepsy,Dr. Nikhil Banerjee,Mumbai,5,78700,Private,Emergency,Medium,No,5,26.1,Former Smoker,No,Improved
+PT5279,2024-03-02,2024-03-04,29,15-29,Female,Cardiology,Heart Failure,Dr. Simran Reddy,Chennai,2,44300,Self-Pay,Planned,Low,No,4,19.3,Non-Smoker,Yes,Recovered
+PT5280,2024-07-18,2024-07-27,52,45-59,Female,Gynecology,PCOS,Dr. Aadhya Nair,Chennai,9,70200,Private,Planned,Critical,No,3,31.3,Non-Smoker,No,Improved
+PT5281,2023-12-15,2023-12-21,59,45-59,Female,Orthopedics,Fracture,Dr. Sneha Verma,Ahmedabad,6,59200,Government,Emergency,Medium,No,3,16.4,Non-Smoker,No,Referred
+PT5282,2025-04-29,2025-05-04,12,0-14,Female,Pediatrics,Pneumonia,Dr. Nisha Yadav,Delhi,5,37100,Private,Planned,High,No,5,28.5,Non-Smoker,Yes,Recovered
+PT5283,2024-12-02,2024-12-06,89,60+,Female,General Medicine,Typhoid,Dr. Meera Rao,Mumbai,4,37700,Government,Emergency,Medium,No,4,27.8,Current Smoker,Yes,Recovered
+PT5284,2024-09-03,2024-09-05,1,0-14,Male,Cardiology,Angina,Dr. Ravi Patel,Mumbai,2,29400,Private,Planned,Low,No,3,16.1,Current Smoker,No,Recovered
+PT5285,2024-10-10,2024-10-14,8,0-14,Male,General Medicine,Typhoid,Dr. Nisha Pillai,Chennai,4,28300,Government,Emergency,High,No,3,27.7,Non-Smoker,Yes,Improved
+PT5286,2024-10-26,2024-10-29,65,60+,Female,Cardiology,Angina,Dr. Sneha Joshi,Mumbai,3,35100,Private,Emergency,Low,No,4,27.1,Non-Smoker,No,Recovered
+PT5287,2024-12-30,2025-01-08,25,15-29,Female,Cardiology,Arrhythmia,Dr. Harsh Malhotra,Mumbai,9,97000,Self-Pay,Planned,Critical,No,5,32.2,Current Smoker,No,Improved
+PT5288,2023-05-16,2023-05-19,90,60+,Female,Orthopedics,Arthritis,Dr. Tanvi Yadav,Delhi,3,39400,Self-Pay,Planned,Low,No,4,19.8,Non-Smoker,Yes,Recovered
+PT5289,2024-11-30,2024-12-03,19,15-29,Male,Gynecology,Fibroids,Dr. Mohit Das,Chennai,3,42200,Government,Planned,Low,No,4,27.4,Non-Smoker,No,Improved
+PT5290,2025-10-05,2025-10-21,48,45-59,Male,General Medicine,Infection,Dr. Simran Joshi,Kolkata,16,74300,Self-Pay,Planned,Critical,No,3,29.1,Non-Smoker,No,Improved
+PT5291,2025-10-23,2025-10-25,53,45-59,Male,Orthopedics,Arthritis,Dr. Yash Mehta,Delhi,2,33000,Government,Planned,Low,No,3,19.5,Non-Smoker,No,Improved
+PT5292,2025-09-18,2025-09-22,41,30-44,Female,General Medicine,Infection,Dr. Sandeep Banerjee,Ahmedabad,4,41000,Government,Emergency,Medium,No,4,29.9,Non-Smoker,No,Improved
+PT5293,2023-04-11,2023-04-18,73,60+,Female,General Medicine,Infection,Dr. Tanvi Rao,Delhi,7,56600,Private,Planned,High,No,3,14.0,Non-Smoker,No,Recovered
+PT5294,2024-12-15,2024-12-18,62,60+,Female,General Medicine,Diabetes,Dr. Aadhya Gupta,Ahmedabad,3,29800,Private,Planned,Low,No,4,17.6,Non-Smoker,No,Recovered
+PT5295,2023-09-20,2023-09-22,33,30-44,Male,Orthopedics,Spinal Disorder,Dr. Karan Agarwal,Mumbai,2,30000,Government,Emergency,Low,No,3,31.5,Non-Smoker,Yes,Improved
+PT5296,2024-11-01,2024-11-04,38,30-44,Female,Gynecology,Fibroids,Dr. Harsh Khan,Ahmedabad,3,28400,Government,Emergency,Medium,No,4,24.5,Former Smoker,No,Improved
+PT5297,2023-05-10,2023-05-18,90,60+,Female,Orthopedics,Arthritis,Dr. Vivaan Banerjee,Bengaluru,8,68900,Private,Emergency,High,No,3,19.4,Non-Smoker,No,Recovered
+PT5298,2025-02-25,2025-03-07,27,15-29,Male,Orthopedics,Spinal Disorder,Dr. Vikram Pillai,Mumbai,10,100900,Government,Planned,High,No,4,16.9,Non-Smoker,No,Referred
+PT5299,2024-09-16,2024-09-20,81,60+,Male,Gynecology,PCOS,Dr. Sneha Gupta,Ahmedabad,4,36400,Government,Emergency,Medium,No,4,27.0,Non-Smoker,Yes,Improved
+PT5300,2025-03-29,2025-04-07,70,60+,Male,Orthopedics,Fracture,Dr. Ananya Singh,Mumbai,9,75900,Private,Planned,High,No,4,25.3,Non-Smoker,No,Improved
+PT5301,2023-03-09,2023-03-13,73,60+,Male,Cardiology,Hypertension,Dr. Amit Chopra,Bengaluru,4,53800,Private,Planned,Medium,No,3,19.6,Non-Smoker,Yes,Recovered
+PT5302,2023-07-31,2023-08-03,29,15-29,Male,Cardiology,Hypertension,Dr. Mohit Desai,Kolkata,3,48500,Self-Pay,Planned,Low,No,4,16.5,Former Smoker,No,Recovered
+PT5303,2025-04-08,2025-04-13,41,30-44,Female,Emergency,Poisoning,Dr. Vikram Agarwal,Chennai,5,51400,Self-Pay,Emergency,High,No,5,25.1,Former Smoker,No,Improved
+PT5304,2025-12-15,2025-12-18,46,45-59,Male,Gynecology,Pregnancy Care,Dr. Aarav Joshi,Delhi,3,47200,Private,Planned,Medium,No,4,31.9,Non-Smoker,Yes,Improved
+PT5305,2025-10-10,2025-10-17,67,60+,Male,Emergency,Trauma,Dr. Aadhya Patel,Ahmedabad,7,83900,Self-Pay,Emergency,High,No,3,18.5,Non-Smoker,Yes,Referred
+PT5306,2023-06-09,2023-06-11,90,60+,Male,Oncology,Lymphoma,Dr. Aarav Nair,Kolkata,2,42900,Private,Planned,Low,No,3,32.4,Non-Smoker,No,Improved
+PT5307,2025-05-09,2025-05-13,73,60+,Male,Gynecology,Pregnancy Care,Dr. Kunal Reddy,Mumbai,4,38500,Self-Pay,Emergency,Medium,No,5,21.1,Current Smoker,No,Improved
+PT5308,2024-10-13,2024-10-18,45,45-59,Female,Cardiology,Angina,Dr. Mohit Das,Ahmedabad,5,74300,Government,Emergency,Medium,No,5,21.3,Non-Smoker,Yes,Improved
+PT5309,2024-06-03,2024-06-06,90,60+,Female,Oncology,Lymphoma,Dr. Tanvi Khan,Mumbai,3,68100,Government,Planned,Medium,No,4,22.3,Current Smoker,No,Recovered
+PT5310,2025-05-29,2025-06-02,21,15-29,Male,Orthopedics,Arthritis,Dr. Divya Iyer,Bengaluru,4,56200,Self-Pay,Planned,Medium,No,3,28.7,Non-Smoker,Yes,Recovered
+PT5311,2023-09-22,2023-09-24,35,30-44,Female,Neurology,Stroke,Dr. Ankit Kumar,Ahmedabad,2,25200,Self-Pay,Planned,Low,No,3,18.8,Current Smoker,No,Recovered
+PT5312,2025-08-15,2025-08-25,74,60+,Female,Emergency,Trauma,Dr. Kavya Shah,Delhi,10,117000,Self-Pay,Emergency,High,No,3,19.5,Current Smoker,Yes,Improved
+PT5313,2024-10-25,2024-10-29,1,0-14,Male,Pediatrics,Viral Fever,Dr. Vikram Kapoor,Ahmedabad,4,26600,Government,Planned,Medium,No,4,21.5,Non-Smoker,Yes,Recovered
+PT5314,2025-09-21,2025-09-26,10,0-14,Male,Pediatrics,Pneumonia,Dr. Ananya Patel,Chennai,5,38200,Self-Pay,Planned,Medium,No,4,19.9,Non-Smoker,No,Recovered
+PT5315,2023-12-28,2024-01-05,1,0-14,Male,Cardiology,Heart Failure,Dr. Amit Kapoor,Chennai,8,78800,Government,Emergency,High,No,4,28.8,Non-Smoker,No,Improved
+PT5316,2024-07-07,2024-07-14,74,60+,Female,Cardiology,Heart Failure,Dr. Rahul Agarwal,Delhi,7,97300,Private,Planned,High,No,4,24.0,Non-Smoker,No,Improved
+PT5317,2024-08-20,2024-08-26,32,30-44,Female,Neurology,Stroke,Dr. Tanvi Rao,Chennai,6,62300,Government,Emergency,High,No,4,23.4,Non-Smoker,No,Improved
+PT5318,2025-01-28,2025-02-06,61,60+,Male,General Medicine,Diabetes,Dr. Aadhya Sharma,Ahmedabad,9,39200,Private,Planned,Critical,No,5,24.2,Non-Smoker,No,Referred
+PT5319,2025-08-27,2025-08-30,13,0-14,Female,Pediatrics,Viral Fever,Dr. Manish Nair,Kolkata,3,25200,Government,Planned,Low,No,5,20.5,Current Smoker,Yes,Recovered
+PT5320,2023-02-17,2023-02-25,55,45-59,Female,Orthopedics,Arthritis,Dr. Rahul Nair,Kolkata,8,106200,Government,Planned,High,No,4,22.7,Current Smoker,No,Improved
+PT5321,2023-10-17,2023-10-21,57,45-59,Male,General Medicine,Infection,Dr. Kritika Iyer,Ahmedabad,4,37500,Private,Planned,Medium,No,3,28.3,Non-Smoker,Yes,Recovered
+PT5322,2025-06-29,2025-07-13,43,30-44,Male,Neurology,Epilepsy,Dr. Rohan Shah,Delhi,14,133400,Self-Pay,Emergency,Critical,Yes,4,28.6,Non-Smoker,No,Referred
+PT5323,2024-06-27,2024-06-30,51,45-59,Female,Neurology,Migraine,Dr. Swati Rao,Mumbai,3,57400,Government,Planned,Low,No,5,27.5,Current Smoker,No,Recovered
+PT5324,2025-05-23,2025-06-01,39,30-44,Male,Neurology,Epilepsy,Dr. Divya Agarwal,Delhi,9,83400,Private,Emergency,High,No,5,21.3,Current Smoker,Yes,Referred
+PT5325,2025-06-13,2025-06-18,87,60+,Male,Cardiology,Arrhythmia,Dr. Sandeep Das,Ahmedabad,5,75000,Private,Emergency,Medium,No,3,26.4,Former Smoker,No,Recovered
+PT5326,2023-08-05,2023-08-12,43,30-44,Male,Cardiology,Angina,Dr. Manish Bose,Delhi,7,97700,Private,Emergency,Critical,No,4,26.0,Non-Smoker,No,Improved
+PT5327,2023-12-05,2023-12-10,38,30-44,Male,Neurology,Migraine,Dr. Anjali Sharma,Chennai,5,56100,Private,Planned,High,No,3,26.8,Non-Smoker,No,Improved
+PT5328,2023-11-08,2023-11-10,52,45-59,Male,Gynecology,PCOS,Dr. Pooja Das,Ahmedabad,2,21900,Private,Planned,Low,No,3,21.3,Current Smoker,No,Recovered
+PT5329,2025-12-11,2025-12-18,50,45-59,Male,Emergency,Poisoning,Dr. Sneha Mehta,Mumbai,7,84500,Government,Emergency,High,No,4,23.4,Non-Smoker,No,Recovered
+PT5330,2023-08-09,2023-08-12,1,0-14,Male,Neurology,Migraine,Dr. Priya Pillai,Bengaluru,3,55400,Self-Pay,Planned,Medium,No,3,26.7,Current Smoker,Yes,Recovered
+PT5331,2024-09-24,2024-10-03,33,30-44,Male,Gynecology,Fibroids,Dr. Vikram Iyer,Mumbai,9,58300,Private,Planned,High,No,4,18.7,Current Smoker,Yes,Recovered
+PT5332,2025-05-18,2025-05-24,17,15-29,Male,Oncology,Breast Cancer,Dr. Meera Banerjee,Ahmedabad,6,113800,Self-Pay,Planned,Medium,No,4,28.1,Former Smoker,No,Recovered
+PT5333,2024-11-20,2024-12-05,73,60+,Female,Cardiology,Arrhythmia,Dr. Priya Das,Delhi,15,191800,Private,Planned,Critical,No,4,33.0,Non-Smoker,Yes,Improved
+PT5334,2023-01-04,2023-01-13,7,0-14,Male,Pediatrics,Pneumonia,Dr. Ravi Malhotra,Mumbai,9,75400,Government,Planned,High,No,5,33.8,Former Smoker,Yes,Improved
+PT5335,2025-05-19,2025-05-25,61,60+,Male,Orthopedics,Arthritis,Dr. Meera Kapoor,Kolkata,6,55200,Government,Planned,Medium,No,4,22.4,Former Smoker,No,Recovered
+PT5336,2024-03-22,2024-03-24,24,15-29,Female,Orthopedics,Fracture,Dr. Neha Banerjee,Mumbai,2,25600,Private,Emergency,Low,No,3,29.0,Non-Smoker,No,Improved
+PT5337,2025-08-20,2025-08-23,65,60+,Male,Neurology,Stroke,Dr. Kunal Rao,Ahmedabad,3,42700,Private,Planned,Medium,No,3,26.6,Non-Smoker,No,Improved
+PT5338,2024-12-03,2024-12-17,49,45-59,Male,General Medicine,Typhoid,Dr. Riya Reddy,Chennai,14,70700,Self-Pay,Emergency,Critical,Yes,4,29.5,Non-Smoker,No,Improved
+PT5339,2024-10-14,2024-10-15,90,60+,Male,General Medicine,Diabetes,Dr. Tanvi Sharma,Mumbai,1,23300,Self-Pay,Planned,Low,No,4,20.2,Non-Smoker,No,Referred
+PT5340,2025-05-26,2025-05-29,33,30-44,Female,Neurology,Epilepsy,Dr. Rahul Patel,Mumbai,3,55500,Private,Planned,Medium,No,4,23.3,Current Smoker,No,Recovered
+PT5341,2023-09-25,2023-09-27,8,0-14,Female,Cardiology,Arrhythmia,Dr. Amit Sharma,Delhi,2,27700,Self-Pay,Emergency,Low,No,4,27.1,Non-Smoker,No,Recovered
+PT5342,2025-10-16,2025-10-23,6,0-14,Male,Pediatrics,Pneumonia,Dr. Divya Pillai,Ahmedabad,7,48700,Government,Planned,High,No,5,25.9,Current Smoker,No,Referred
+PT5343,2025-11-19,2025-11-20,4,0-14,Female,Pediatrics,Pneumonia,Dr. Meera Banerjee,Mumbai,1,18000,Private,Emergency,Low,No,4,22.4,Non-Smoker,No,Recovered
+PT5344,2023-09-04,2023-09-08,31,30-44,Male,Gynecology,Fibroids,Dr. Manish Gupta,Bengaluru,4,36000,Self-Pay,Planned,Medium,Yes,4,39.5,Non-Smoker,No,Improved
+PT5345,2025-02-06,2025-02-08,52,45-59,Male,Gynecology,PCOS,Dr. Aarav Yadav,Kolkata,2,21900,Private,Emergency,Low,No,3,25.1,Non-Smoker,Yes,Recovered
+PT5346,2025-09-24,2025-09-30,29,15-29,Female,Gynecology,Fibroids,Dr. Preeti Rao,Mumbai,6,46900,Self-Pay,Planned,Medium,No,5,26.9,Former Smoker,Yes,Referred
+PT5347,2024-06-13,2024-06-15,43,30-44,Male,General Medicine,Infection,Dr. Tanvi Das,Delhi,2,15400,Private,Emergency,Low,No,4,26.1,Current Smoker,No,Improved
+PT5348,2024-10-19,2024-10-21,22,15-29,Female,Orthopedics,Spinal Disorder,Dr. Anjali Agarwal,Delhi,2,21500,Private,Planned,Low,No,5,31.6,Former Smoker,Yes,Recovered
+PT5349,2024-06-12,2024-06-18,54,45-59,Male,Gynecology,Pregnancy Care,Dr. Preeti Yadav,Mumbai,6,62200,Self-Pay,Planned,Medium,No,3,24.5,Non-Smoker,Yes,Recovered
+PT5350,2023-12-19,2023-12-29,33,30-44,Female,General Medicine,Dengue,Dr. Isha Rao,Ahmedabad,10,77000,Government,Planned,High,No,4,27.5,Former Smoker,No,Recovered
+PT5351,2023-04-08,2023-04-14,52,45-59,Female,Orthopedics,Fracture,Dr. Karan Reddy,Ahmedabad,6,48700,Government,Planned,Medium,Yes,3,22.8,Current Smoker,No,Recovered
+PT5352,2023-01-08,2023-01-11,34,30-44,Female,Neurology,Stroke,Dr. Preeti Mehta,Ahmedabad,3,33900,Private,Planned,Medium,No,4,27.9,Current Smoker,Yes,Improved
+PT5353,2024-02-04,2024-02-06,60,60+,Female,Cardiology,Hypertension,Dr. Nisha Nair,Kolkata,2,34300,Private,Planned,Low,No,4,31.7,Non-Smoker,Yes,Recovered
+PT5354,2024-03-29,2024-03-31,45,45-59,Male,Gynecology,PCOS,Dr. Kunal Patel,Delhi,2,35900,Self-Pay,Emergency,Low,No,4,29.0,Non-Smoker,No,Recovered
+PT5355,2025-10-13,2025-10-15,45,45-59,Female,Gynecology,Fibroids,Dr. Rohan Yadav,Mumbai,2,28600,Government,Planned,Low,No,4,24.8,Current Smoker,No,Recovered
+PT5356,2024-09-13,2024-09-26,41,30-44,Female,Cardiology,Heart Failure,Dr. Preeti Das,Ahmedabad,13,118000,Government,Planned,Critical,No,5,31.4,Non-Smoker,Yes,Improved
+PT5357,2023-02-04,2023-02-10,19,15-29,Male,General Medicine,Infection,Dr. Kavya Singh,Bengaluru,6,42600,Private,Emergency,Medium,No,5,20.9,Non-Smoker,No,Recovered
+PT5358,2025-11-01,2025-11-02,29,15-29,Male,Cardiology,Arrhythmia,Dr. Pooja Mehta,Ahmedabad,1,22000,Government,Planned,Low,No,3,26.9,Former Smoker,Yes,Recovered
+PT5359,2025-07-22,2025-07-24,11,0-14,Male,Oncology,Lymphoma,Dr. Rahul Pillai,Delhi,2,45700,Government,Planned,Low,No,4,29.3,Non-Smoker,No,Improved
+PT5360,2024-07-09,2024-07-12,71,60+,Female,General Medicine,Dengue,Dr. Sneha Iyer,Mumbai,3,19800,Private,Emergency,Low,No,5,23.8,Former Smoker,Yes,Recovered
+PT5361,2023-06-19,2023-06-21,60,60+,Female,Cardiology,Arrhythmia,Dr. Tanvi Nair,Delhi,2,29700,Private,Emergency,Medium,No,5,37.1,Non-Smoker,No,Improved
+PT5362,2024-04-17,2024-04-23,4,0-14,Female,Pediatrics,Viral Fever,Dr. Aditya Joshi,Ahmedabad,6,34200,Government,Planned,Medium,No,5,23.0,Non-Smoker,No,Improved
+PT5363,2024-01-04,2024-01-09,44,30-44,Male,Orthopedics,Fracture,Dr. Simran Patel,Kolkata,5,60500,Private,Planned,Medium,No,5,27.6,Non-Smoker,No,Improved
+PT5364,2024-05-01,2024-05-02,54,45-59,Male,Cardiology,Arrhythmia,Dr. Preeti Kapoor,Bengaluru,1,32800,Private,Emergency,Low,No,5,20.5,Non-Smoker,Yes,Recovered
+PT5365,2025-07-07,2025-07-14,31,30-44,Male,Gynecology,Fibroids,Dr. Arjun Shah,Kolkata,7,76400,Government,Planned,Critical,No,5,26.1,Non-Smoker,Yes,Referred
+PT5366,2023-11-05,2023-11-07,5,0-14,Female,Cardiology,Heart Failure,Dr. Pooja Patel,Bengaluru,2,23800,Government,Planned,Low,No,4,31.0,Non-Smoker,No,Recovered
+PT5367,2024-11-24,2024-11-27,49,45-59,Male,Cardiology,Angina,Dr. Mohit Patel,Bengaluru,3,53700,Self-Pay,Planned,Low,No,4,20.6,Current Smoker,No,Recovered
+PT5368,2024-02-04,2024-02-07,12,0-14,Female,Pediatrics,Pneumonia,Dr. Karan Reddy,Kolkata,3,21600,Government,Planned,Medium,No,4,28.0,Former Smoker,Yes,Referred
+PT5369,2023-05-10,2023-05-19,90,60+,Female,Cardiology,Arrhythmia,Dr. Kavya Pillai,Delhi,9,100700,Government,Planned,Critical,No,5,21.8,Non-Smoker,Yes,Improved
+PT5370,2023-08-28,2023-09-02,15,15-29,Female,Orthopedics,Fracture,Dr. Ananya Pillai,Chennai,5,64300,Government,Emergency,High,Yes,4,21.6,Non-Smoker,Yes,Improved
+PT5371,2024-11-19,2024-11-20,21,15-29,Female,Neurology,Stroke,Dr. Riya Desai,Ahmedabad,1,21300,Government,Emergency,Low,No,4,28.2,Non-Smoker,Yes,Recovered
+PT5372,2024-11-24,2024-11-25,57,45-59,Male,Neurology,Epilepsy,Dr. Swati Bose,Chennai,1,24800,Government,Planned,Low,No,4,26.8,Non-Smoker,Yes,Recovered
+PT5373,2023-12-01,2023-12-03,34,30-44,Male,Oncology,Lung Cancer,Dr. Harsh Khan,Ahmedabad,2,40500,Private,Planned,Low,No,5,23.1,Former Smoker,No,Recovered
+PT5374,2023-09-02,2023-09-15,20,15-29,Male,Emergency,Acute Abdomen,Dr. Pooja Iyer,Chennai,13,107900,Self-Pay,Planned,Critical,No,4,24.3,Non-Smoker,No,Referred
+PT5375,2024-09-01,2024-09-03,39,30-44,Male,Emergency,Poisoning,Dr. Pooja Verma,Mumbai,2,42100,Government,Emergency,Low,No,4,23.0,Non-Smoker,Yes,Improved
+PT5376,2023-01-29,2023-02-03,1,0-14,Female,Pediatrics,Pneumonia,Dr. Kavya Kapoor,Chennai,5,38300,Private,Planned,High,No,4,19.9,Former Smoker,No,Referred
+PT5377,2025-04-28,2025-05-13,55,45-59,Female,Emergency,Poisoning,Dr. Vivaan Iyer,Bengaluru,15,151100,Government,Emergency,Critical,Yes,3,21.7,Non-Smoker,No,Recovered
+PT5378,2024-09-09,2024-09-11,53,45-59,Male,General Medicine,Typhoid,Dr. Simran Desai,Mumbai,2,11700,Government,Planned,Low,No,5,32.3,Non-Smoker,No,Recovered
+PT5379,2024-11-20,2024-12-04,42,30-44,Female,Cardiology,Heart Failure,Dr. Neha Malhotra,Mumbai,14,126800,Government,Planned,Critical,No,4,29.4,Non-Smoker,Yes,Improved
+PT5380,2023-08-11,2023-08-18,7,0-14,Female,Neurology,Migraine,Dr. Rahul Reddy,Chennai,7,81000,Government,Planned,High,No,5,26.2,Non-Smoker,No,Improved
+PT5381,2024-04-06,2024-04-11,4,0-14,Female,Pediatrics,Asthma,Dr. Anjali Kapoor,Chennai,5,28700,Private,Planned,Medium,No,3,34.7,Non-Smoker,No,Recovered
+PT5382,2025-07-03,2025-07-06,49,45-59,Female,Neurology,Migraine,Dr. Suresh Das,Bengaluru,3,58300,Private,Emergency,Low,No,5,14.7,Non-Smoker,No,Recovered
+PT5383,2024-12-03,2024-12-05,48,45-59,Female,Cardiology,Arrhythmia,Dr. Isha Reddy,Ahmedabad,2,41000,Government,Planned,Low,No,5,21.2,Non-Smoker,Yes,Recovered
+PT5384,2023-03-07,2023-03-10,81,60+,Male,Orthopedics,Arthritis,Dr. Preeti Sharma,Mumbai,3,44600,Self-Pay,Planned,Medium,Yes,5,21.5,Non-Smoker,No,Improved
+PT5385,2023-03-16,2023-03-25,58,45-59,Male,Gynecology,PCOS,Dr. Riya Pillai,Ahmedabad,9,58200,Private,Planned,Critical,Yes,5,24.9,Non-Smoker,No,Improved
+PT5386,2024-08-17,2024-08-20,45,45-59,Male,General Medicine,Dengue,Dr. Arjun Das,Ahmedabad,3,26400,Self-Pay,Emergency,Medium,No,5,23.9,Non-Smoker,No,Recovered
+PT5387,2025-11-25,2025-11-30,87,60+,Female,General Medicine,Dengue,Dr. Deepak Bose,Mumbai,5,42200,Government,Planned,Medium,No,4,21.8,Current Smoker,No,Recovered
+PT5388,2024-08-17,2024-08-20,13,0-14,Male,General Medicine,Dengue,Dr. Anjali Kapoor,Kolkata,3,31800,Self-Pay,Planned,Medium,No,2,20.2,Non-Smoker,Yes,Recovered
+PT5389,2024-09-17,2024-09-26,23,15-29,Male,General Medicine,Typhoid,Dr. Yash Agarwal,Chennai,9,59200,Government,Emergency,High,Yes,5,18.3,Non-Smoker,Yes,Referred
+PT5390,2025-10-12,2025-10-18,36,30-44,Male,Gynecology,Fibroids,Dr. Arjun Shah,Bengaluru,6,46600,Government,Emergency,Medium,No,3,27.6,Non-Smoker,No,Improved
+PT5391,2024-07-22,2024-07-25,55,45-59,Female,Cardiology,Angina,Dr. Aditya Das,Ahmedabad,3,43600,Government,Planned,Medium,Yes,3,22.0,Non-Smoker,No,Improved
+PT5392,2025-05-07,2025-05-08,44,30-44,Female,Orthopedics,Arthritis,Dr. Nisha Verma,Ahmedabad,1,25800,Private,Planned,Low,No,4,23.4,Current Smoker,No,Recovered
+PT5393,2025-11-08,2025-11-14,90,60+,Male,Gynecology,Pregnancy Care,Dr. Mohit Pillai,Chennai,6,63400,Self-Pay,Emergency,High,Yes,4,20.8,Non-Smoker,No,Recovered
+PT5394,2024-08-14,2024-08-24,45,45-59,Male,General Medicine,Typhoid,Dr. Priya Kumar,Kolkata,10,60300,Government,Planned,High,No,5,29.2,Non-Smoker,Yes,Recovered
+PT5395,2025-02-18,2025-02-22,1,0-14,Female,General Medicine,Diabetes,Dr. Mohit Banerjee,Chennai,4,39500,Private,Planned,Medium,Yes,4,32.1,Non-Smoker,No,Improved
+PT5396,2023-08-24,2023-08-29,14,0-14,Male,Pediatrics,Viral Fever,Dr. Swati Agarwal,Ahmedabad,5,33900,Private,Planned,Medium,No,3,26.1,Non-Smoker,No,Improved
+PT5397,2023-05-29,2023-06-02,68,60+,Female,Cardiology,Hypertension,Dr. Ravi Mehta,Bengaluru,4,49700,Government,Planned,Medium,No,5,20.5,Non-Smoker,No,Improved
+PT5398,2025-05-12,2025-05-20,48,45-59,Female,Oncology,Breast Cancer,Dr. Aadhya Rao,Ahmedabad,8,109200,Self-Pay,Planned,High,No,4,17.2,Former Smoker,No,Improved
+PT5399,2023-11-23,2023-11-30,42,30-44,Male,Neurology,Stroke,Dr. Ananya Bose,Bengaluru,7,66700,Private,Planned,High,No,5,27.6,Non-Smoker,No,Recovered
+PT5400,2024-12-29,2025-01-03,26,15-29,Male,Cardiology,Hypertension,Dr. Ravi Pillai,Delhi,5,55100,Government,Planned,Medium,No,3,27.4,Non-Smoker,Yes,Recovered
+PT5401,2025-11-06,2025-11-08,13,0-14,Male,Emergency,Acute Abdomen,Dr. Deepak Joshi,Ahmedabad,2,28600,Government,Emergency,Low,No,3,31.9,Current Smoker,Yes,Recovered
+PT5402,2023-03-14,2023-03-16,56,45-59,Female,Neurology,Stroke,Dr. Simran Pillai,Delhi,2,42200,Private,Emergency,Low,No,5,19.6,Non-Smoker,No,Recovered
+PT5403,2025-04-21,2025-04-24,4,0-14,Male,Pediatrics,Viral Fever,Dr. Diya Shah,Kolkata,3,16500,Private,Emergency,Low,No,5,25.8,Non-Smoker,No,Recovered
+PT5404,2023-02-01,2023-02-04,34,30-44,Male,Cardiology,Angina,Dr. Deepak Bose,Mumbai,3,45800,Private,Planned,Low,No,4,24.9,Former Smoker,Yes,Recovered
+PT5405,2025-04-29,2025-04-30,14,0-14,Male,Pediatrics,Viral Fever,Dr. Swati Nair,Delhi,1,20600,Private,Planned,Low,No,4,26.4,Non-Smoker,No,Improved
+PT5406,2025-01-18,2025-01-22,65,60+,Male,Neurology,Epilepsy,Dr. Diya Iyer,Kolkata,4,54600,Private,Planned,Medium,No,5,20.5,Non-Smoker,Yes,Improved
+PT5407,2024-09-27,2024-09-29,90,60+,Female,Cardiology,Arrhythmia,Dr. Nikhil Joshi,Kolkata,2,36200,Private,Emergency,Low,No,4,34.0,Non-Smoker,No,Recovered
+PT5408,2025-04-13,2025-04-14,65,60+,Male,General Medicine,Diabetes,Dr. Aarav Shah,Mumbai,1,19800,Self-Pay,Planned,Low,No,3,33.0,Current Smoker,No,Recovered
+PT5409,2024-08-09,2024-08-18,25,15-29,Male,Cardiology,Arrhythmia,Dr. Isha Kapoor,Mumbai,9,112400,Private,Planned,High,No,4,19.4,Non-Smoker,No,Recovered
+PT5410,2023-05-11,2023-05-18,72,60+,Female,Emergency,Poisoning,Dr. Riya Mehta,Delhi,7,88500,Self-Pay,Emergency,High,Yes,2,29.2,Non-Smoker,No,Referred
+PT5411,2024-05-31,2024-06-05,82,60+,Female,General Medicine,Typhoid,Dr. Ananya Chopra,Ahmedabad,5,48000,Government,Planned,High,No,4,25.9,Current Smoker,Yes,Recovered
+PT5412,2025-03-27,2025-04-01,76,60+,Female,Cardiology,Heart Failure,Dr. Yash Das,Bengaluru,5,75900,Government,Planned,High,No,3,22.9,Non-Smoker,No,Improved
+PT5413,2024-04-21,2024-04-24,2,0-14,Female,Pediatrics,Asthma,Dr. Harsh Kapoor,Chennai,3,25700,Private,Planned,Low,No,3,19.7,Non-Smoker,Yes,Recovered
+PT5414,2025-01-18,2025-01-28,9,0-14,Male,Pediatrics,Viral Fever,Dr. Sneha Gupta,Chennai,10,70300,Government,Planned,High,No,4,26.8,Non-Smoker,No,Improved
+PT5415,2024-11-14,2024-11-16,11,0-14,Female,Pediatrics,Viral Fever,Dr. Preeti Iyer,Chennai,2,25800,Private,Planned,Low,No,3,27.9,Non-Smoker,No,Improved
+PT5416,2024-01-09,2024-01-22,46,45-59,Male,General Medicine,Infection,Dr. Anjali Pillai,Mumbai,13,73900,Private,Planned,Critical,No,4,23.0,Non-Smoker,No,Referred
+PT5417,2023-09-13,2023-09-24,75,60+,Female,Cardiology,Hypertension,Dr. Diya Desai,Bengaluru,11,105100,Private,Emergency,Critical,No,5,21.1,Former Smoker,No,Improved
+PT5418,2023-08-05,2023-08-06,47,45-59,Male,Emergency,Poisoning,Dr. Harsh Pillai,Bengaluru,1,15600,Private,Planned,Low,No,4,24.8,Former Smoker,Yes,Recovered
+PT5419,2024-03-25,2024-03-28,61,60+,Male,General Medicine,Infection,Dr. Mohit Pillai,Delhi,3,33000,Private,Planned,Low,No,4,23.5,Non-Smoker,No,Improved
+PT5420,2024-12-23,2024-12-27,3,0-14,Male,Pediatrics,Asthma,Dr. Ananya Joshi,Bengaluru,4,41300,Self-Pay,Planned,Medium,No,2,21.7,Non-Smoker,No,Recovered
+PT5421,2025-12-10,2025-12-14,39,30-44,Female,Emergency,Trauma,Dr. Neha Iyer,Chennai,4,39200,Private,Emergency,Medium,No,5,19.5,Former Smoker,No,Recovered
+PT5422,2023-11-10,2023-11-12,8,0-14,Female,Pediatrics,Asthma,Dr. Karan Patel,Ahmedabad,2,19500,Government,Emergency,Low,Yes,3,29.9,Non-Smoker,No,Referred
+PT5423,2023-12-23,2023-12-28,60,60+,Female,General Medicine,Typhoid,Dr. Isha Kumar,Bengaluru,5,26300,Government,Planned,Medium,No,4,24.2,Non-Smoker,Yes,Improved
+PT5424,2024-08-25,2024-08-29,68,60+,Female,Oncology,Lymphoma,Dr. Tanvi Nair,Mumbai,4,69200,Government,Emergency,Medium,No,4,29.1,Non-Smoker,No,Recovered
+PT5425,2024-07-03,2024-07-06,31,30-44,Female,Orthopedics,Spinal Disorder,Dr. Karan Rao,Ahmedabad,3,50000,Private,Planned,Medium,No,3,17.4,Non-Smoker,Yes,Improved
+PT5426,2023-12-10,2023-12-12,63,60+,Female,General Medicine,Infection,Dr. Vikram Banerjee,Mumbai,2,34000,Government,Planned,Low,No,5,28.4,Current Smoker,No,Recovered
+PT5427,2025-07-27,2025-07-30,58,45-59,Female,Emergency,Trauma,Dr. Kunal Khan,Mumbai,3,29400,Government,Emergency,Medium,No,3,34.5,Non-Smoker,No,Recovered
+PT5428,2025-08-28,2025-09-02,1,0-14,Male,Gynecology,Fibroids,Dr. Diya Pillai,Bengaluru,5,43100,Private,Emergency,Medium,No,4,25.0,Former Smoker,No,Recovered
+PT5429,2023-06-19,2023-06-22,29,15-29,Male,Emergency,Trauma,Dr. Mohit Verma,Delhi,3,45100,Self-Pay,Emergency,Low,No,3,35.3,Former Smoker,No,Improved
+PT5430,2024-08-27,2024-08-30,37,30-44,Female,Oncology,Lymphoma,Dr. Deepak Reddy,Ahmedabad,3,58100,Self-Pay,Planned,Medium,Yes,4,23.1,Non-Smoker,Yes,Recovered
+PT5431,2025-07-20,2025-07-29,90,60+,Male,Emergency,Acute Abdomen,Dr. Nisha Gupta,Ahmedabad,9,105700,Self-Pay,Emergency,Critical,No,5,23.7,Non-Smoker,No,Improved
+PT5432,2025-03-30,2025-04-05,61,60+,Female,Orthopedics,Spinal Disorder,Dr. Diya Gupta,Delhi,6,67200,Government,Planned,Medium,No,5,22.2,Non-Smoker,Yes,Improved
+PT5433,2024-11-06,2024-11-09,40,30-44,Female,Cardiology,Hypertension,Dr. Priya Mehta,Bengaluru,3,46500,Self-Pay,Planned,Low,No,5,24.7,Non-Smoker,Yes,Improved
+PT5434,2024-12-06,2024-12-08,8,0-14,Female,Pediatrics,Asthma,Dr. Suresh Gupta,Delhi,2,20400,Self-Pay,Planned,Low,No,4,26.4,Non-Smoker,Yes,Recovered
+PT5435,2025-04-30,2025-05-04,23,15-29,Male,Orthopedics,Arthritis,Dr. Isha Verma,Mumbai,4,41600,Government,Planned,Medium,No,4,28.2,Former Smoker,Yes,Recovered
+PT5436,2025-08-25,2025-08-29,33,30-44,Male,Oncology,Breast Cancer,Dr. Amit Patel,Mumbai,4,71100,Private,Planned,Medium,No,4,22.1,Non-Smoker,No,Referred
+PT5437,2024-07-06,2024-07-14,48,45-59,Male,Cardiology,Angina,Dr. Aditya Verma,Kolkata,8,102800,Private,Emergency,High,No,4,32.4,Non-Smoker,No,Improved
+PT5438,2023-06-12,2023-06-18,58,45-59,Male,Oncology,Breast Cancer,Dr. Yash Nair,Mumbai,6,108800,Private,Planned,Medium,No,4,21.3,Non-Smoker,No,Improved
+PT5439,2024-03-10,2024-03-13,48,45-59,Male,Orthopedics,Fracture,Dr. Diya Gupta,Bengaluru,3,42500,Government,Planned,Low,No,5,32.7,Non-Smoker,No,Recovered
+PT5440,2023-09-02,2023-09-07,67,60+,Female,General Medicine,Diabetes,Dr. Aarav Sharma,Chennai,5,27700,Private,Planned,Medium,No,4,29.5,Current Smoker,Yes,Improved
+PT5441,2025-08-10,2025-08-12,36,30-44,Male,Neurology,Stroke,Dr. Swati Reddy,Mumbai,2,22700,Private,Planned,Low,No,5,22.1,Non-Smoker,No,Recovered
+PT5442,2025-02-09,2025-02-14,59,45-59,Male,General Medicine,Diabetes,Dr. Riya Mehta,Ahmedabad,5,45800,Private,Emergency,Medium,No,5,27.5,Non-Smoker,Yes,Referred
+PT5443,2023-03-24,2023-03-29,47,45-59,Male,Orthopedics,Spinal Disorder,Dr. Divya Singh,Kolkata,5,61800,Self-Pay,Planned,Medium,No,4,24.2,Former Smoker,No,Recovered
+PT5444,2025-10-03,2025-10-08,23,15-29,Male,Gynecology,PCOS,Dr. Divya Chopra,Mumbai,5,64500,Private,Planned,Medium,No,4,25.7,Former Smoker,No,Improved
+PT5445,2025-04-28,2025-04-30,70,60+,Male,General Medicine,Dengue,Dr. Riya Agarwal,Kolkata,2,26000,Private,Planned,Low,No,5,28.9,Former Smoker,No,Recovered
+PT5446,2025-10-12,2025-10-15,25,15-29,Female,General Medicine,Typhoid,Dr. Suresh Nair,Mumbai,3,20400,Private,Planned,Medium,Yes,5,29.3,Non-Smoker,Yes,Improved
+PT5447,2023-12-25,2023-12-28,59,45-59,Male,Gynecology,Fibroids,Dr. Vikram Verma,Delhi,3,33900,Self-Pay,Planned,Medium,No,4,29.0,Current Smoker,No,Recovered
+PT5448,2023-05-06,2023-05-11,50,45-59,Male,Gynecology,Pregnancy Care,Dr. Arjun Kapoor,Mumbai,5,53300,Government,Emergency,Medium,No,3,26.5,Non-Smoker,No,Referred
+PT5449,2024-03-30,2024-04-01,57,45-59,Female,Orthopedics,Spinal Disorder,Dr. Kavya Rao,Bengaluru,2,34500,Self-Pay,Planned,Low,No,2,26.2,Non-Smoker,No,Improved
+PT5450,2025-11-29,2025-12-02,21,15-29,Female,Orthopedics,Fracture,Dr. Priya Bose,Bengaluru,3,48000,Private,Planned,Low,No,3,28.9,Non-Smoker,Yes,Improved
+PT5451,2023-04-23,2023-04-28,25,15-29,Male,Gynecology,Fibroids,Dr. Kritika Iyer,Bengaluru,5,36800,Self-Pay,Planned,Medium,No,5,24.0,Current Smoker,No,Referred
+PT5452,2024-05-15,2024-05-30,32,30-44,Female,Orthopedics,Arthritis,Dr. Diya Kapoor,Bengaluru,15,126400,Self-Pay,Planned,Critical,No,4,28.9,Former Smoker,Yes,Recovered
+PT5453,2023-01-02,2023-01-07,58,45-59,Female,Emergency,Trauma,Dr. Tanvi Sharma,Bengaluru,5,70900,Self-Pay,Emergency,Medium,No,4,20.2,Non-Smoker,No,Improved
+PT5454,2023-12-24,2024-01-01,49,45-59,Female,Cardiology,Arrhythmia,Dr. Suresh Banerjee,Mumbai,8,82900,Private,Planned,High,No,4,18.7,Non-Smoker,Yes,Recovered
+PT5455,2023-09-24,2023-10-02,61,60+,Male,Cardiology,Arrhythmia,Dr. Anjali Sharma,Ahmedabad,8,96000,Self-Pay,Planned,High,No,4,28.8,Non-Smoker,Yes,Recovered
+PT5456,2023-05-27,2023-06-01,31,30-44,Male,Cardiology,Angina,Dr. Pooja Mehta,Delhi,5,63400,Government,Planned,Medium,No,4,19.2,Non-Smoker,No,Referred
+PT5457,2025-07-26,2025-08-03,9,0-14,Female,Pediatrics,Pneumonia,Dr. Simran Malhotra,Chennai,8,62000,Private,Emergency,Critical,No,3,29.4,Non-Smoker,Yes,Referred
+PT5458,2023-04-09,2023-04-11,74,60+,Female,Gynecology,PCOS,Dr. Kunal Gupta,Chennai,2,30000,Self-Pay,Planned,Low,No,4,29.3,Current Smoker,No,Improved
+PT5459,2025-07-18,2025-07-29,50,45-59,Female,General Medicine,Infection,Dr. Nisha Singh,Mumbai,11,77300,Private,Planned,Critical,No,4,29.2,Former Smoker,Yes,Referred
+PT5460,2025-08-01,2025-08-03,36,30-44,Female,Neurology,Epilepsy,Dr. Nisha Agarwal,Chennai,2,26800,Private,Emergency,Low,No,4,23.2,Non-Smoker,No,Recovered
+PT5461,2025-09-07,2025-09-11,56,45-59,Male,Emergency,Acute Abdomen,Dr. Amit Nair,Ahmedabad,4,55900,Self-Pay,Emergency,Medium,No,4,28.0,Non-Smoker,Yes,Recovered
+PT5462,2024-11-05,2024-11-06,50,45-59,Female,General Medicine,Infection,Dr. Isha Chopra,Delhi,1,19900,Self-Pay,Planned,Low,No,4,33.5,Non-Smoker,Yes,Recovered
+PT5463,2024-07-07,2024-07-10,15,15-29,Male,Oncology,Breast Cancer,Dr. Divya Shah,Mumbai,3,42500,Private,Planned,Low,No,5,27.4,Former Smoker,No,Recovered
+PT5464,2025-03-03,2025-03-08,34,30-44,Female,Orthopedics,Fracture,Dr. Deepak Chopra,Ahmedabad,5,44100,Private,Planned,Medium,No,3,20.3,Former Smoker,Yes,Recovered
+PT5465,2023-07-09,2023-07-15,2,0-14,Male,General Medicine,Diabetes,Dr. Nisha Malhotra,Bengaluru,6,50100,Government,Emergency,Medium,No,4,24.4,Former Smoker,No,Recovered
+PT5466,2024-01-15,2024-01-18,29,15-29,Male,Gynecology,PCOS,Dr. Amit Malhotra,Bengaluru,3,47100,Private,Planned,Low,No,3,15.0,Non-Smoker,No,Recovered
+PT5467,2024-02-06,2024-02-11,12,0-14,Male,Pediatrics,Pneumonia,Dr. Nisha Patel,Delhi,5,27100,Government,Planned,High,No,4,25.0,Non-Smoker,No,Referred
+PT5468,2024-10-13,2024-10-15,32,30-44,Female,General Medicine,Dengue,Dr. Ravi Khan,Ahmedabad,2,20000,Government,Planned,Low,No,4,25.9,Non-Smoker,No,Improved
+PT5469,2024-07-08,2024-07-10,1,0-14,Female,Pediatrics,Pneumonia,Dr. Isha Khan,Kolkata,2,29900,Private,Planned,Low,No,3,26.8,Former Smoker,No,Recovered
+PT5470,2023-06-21,2023-06-27,45,45-59,Male,General Medicine,Diabetes,Dr. Kunal Rao,Bengaluru,6,29300,Private,Planned,Medium,No,4,28.1,Non-Smoker,No,Referred
+PT5471,2024-01-29,2024-02-01,53,45-59,Female,Oncology,Lymphoma,Dr. Manish Shah,Mumbai,3,70600,Government,Planned,Medium,No,4,23.1,Non-Smoker,No,Recovered
+PT5472,2024-06-07,2024-06-14,22,15-29,Female,General Medicine,Typhoid,Dr. Sneha Sharma,Ahmedabad,7,48300,Government,Planned,High,No,5,19.4,Non-Smoker,Yes,Referred
+PT5473,2025-07-09,2025-07-11,33,30-44,Female,Orthopedics,Arthritis,Dr. Preeti Agarwal,Chennai,2,27600,Private,Planned,Low,No,5,31.5,Non-Smoker,No,Recovered
+PT5474,2023-07-14,2023-07-16,55,45-59,Male,General Medicine,Diabetes,Dr. Diya Verma,Ahmedabad,2,30900,Government,Planned,Low,No,5,23.6,Non-Smoker,Yes,Improved
+PT5475,2023-04-21,2023-04-27,38,30-44,Male,Cardiology,Heart Failure,Dr. Ananya Bose,Ahmedabad,6,70300,Self-Pay,Planned,Medium,No,4,30.3,Non-Smoker,No,Recovered
+PT5476,2024-10-08,2024-10-11,23,15-29,Male,Gynecology,Pregnancy Care,Dr. Simran Chopra,Mumbai,3,34200,Government,Planned,Low,No,5,26.1,Current Smoker,No,Recovered
+PT5477,2023-02-10,2023-02-14,41,30-44,Female,Emergency,Trauma,Dr. Riya Kumar,Delhi,4,58400,Self-Pay,Emergency,Medium,No,5,24.7,Current Smoker,Yes,Recovered
+PT5478,2023-10-14,2023-10-16,4,0-14,Male,Pediatrics,Pneumonia,Dr. Riya Desai,Delhi,2,28900,Private,Planned,Low,No,5,24.1,Non-Smoker,No,Improved
+PT5479,2024-02-27,2024-03-01,48,45-59,Female,Orthopedics,Arthritis,Dr. Isha Nair,Mumbai,3,38500,Government,Planned,Low,No,3,22.2,Non-Smoker,Yes,Recovered
+PT5480,2024-03-03,2024-03-06,4,0-14,Male,Pediatrics,Asthma,Dr. Meera Reddy,Bengaluru,3,23500,Government,Planned,Medium,No,5,32.9,Current Smoker,No,Improved
+PT5481,2025-06-30,2025-07-05,12,0-14,Female,Pediatrics,Pneumonia,Dr. Preeti Verma,Mumbai,5,45700,Private,Planned,Medium,No,4,26.1,Non-Smoker,No,Recovered
+PT5482,2025-09-03,2025-09-12,68,60+,Female,General Medicine,Infection,Dr. Nisha Iyer,Bengaluru,9,49300,Government,Planned,Critical,Yes,5,33.1,Non-Smoker,Yes,Improved
+PT5483,2025-11-04,2025-11-07,10,0-14,Male,General Medicine,Typhoid,Dr. Swati Joshi,Bengaluru,3,13700,Private,Emergency,Medium,No,4,28.5,Non-Smoker,Yes,Improved
+PT5484,2024-07-01,2024-07-09,46,45-59,Female,Oncology,Lymphoma,Dr. Simran Das,Bengaluru,8,134000,Government,Emergency,High,No,4,30.4,Current Smoker,No,Improved
+PT5485,2023-03-09,2023-03-16,4,0-14,Male,Pediatrics,Pneumonia,Dr. Nikhil Joshi,Mumbai,7,47800,Private,Planned,High,Yes,4,21.5,Non-Smoker,No,Referred
+PT5486,2024-01-14,2024-01-16,26,15-29,Male,Orthopedics,Fracture,Dr. Meera Bose,Ahmedabad,2,40800,Private,Planned,Low,No,3,29.3,Non-Smoker,No,Recovered
+PT5487,2024-01-01,2024-01-07,50,45-59,Male,Gynecology,Fibroids,Dr. Rohan Reddy,Ahmedabad,6,61700,Self-Pay,Planned,Medium,No,3,25.4,Non-Smoker,No,Improved
+PT5488,2025-09-23,2025-10-05,42,30-44,Female,Gynecology,Fibroids,Dr. Harsh Agarwal,Kolkata,12,99700,Private,Planned,Critical,No,4,27.3,Non-Smoker,No,Referred
+PT5489,2025-02-27,2025-03-05,37,30-44,Female,Oncology,Lymphoma,Dr. Manish Patel,Bengaluru,6,105300,Government,Planned,Medium,No,4,21.4,Non-Smoker,No,Improved
+PT5490,2023-12-12,2023-12-15,23,15-29,Male,Orthopedics,Fracture,Dr. Mohit Bose,Delhi,3,46000,Private,Planned,Medium,No,3,26.3,Former Smoker,No,Improved
+PT5491,2023-12-16,2023-12-20,8,0-14,Male,Pediatrics,Pneumonia,Dr. Aditya Khan,Delhi,4,47300,Government,Emergency,High,No,5,25.1,Non-Smoker,No,Improved
+PT5492,2025-02-11,2025-02-14,3,0-14,Female,Emergency,Poisoning,Dr. Divya Gupta,Delhi,3,55300,Private,Emergency,Low,No,3,28.1,Non-Smoker,No,Recovered
+PT5493,2025-05-25,2025-06-04,28,15-29,Female,Orthopedics,Spinal Disorder,Dr. Mohit Kapoor,Bengaluru,10,79900,Private,Emergency,High,No,4,20.2,Non-Smoker,Yes,Improved
+PT5494,2023-06-19,2023-07-05,51,45-59,Female,Cardiology,Angina,Dr. Swati Mehta,Kolkata,16,147900,Government,Emergency,Critical,No,3,30.2,Non-Smoker,No,Improved
+PT5495,2024-02-14,2024-02-17,33,30-44,Male,Orthopedics,Spinal Disorder,Dr. Priya Das,Mumbai,3,32500,Government,Emergency,Low,No,3,21.2,Non-Smoker,No,Recovered
+PT5496,2023-06-25,2023-07-04,26,15-29,Male,General Medicine,Typhoid,Dr. Ananya Pillai,Ahmedabad,9,58800,Government,Planned,High,No,3,24.3,Non-Smoker,No,Improved
+PT5497,2024-03-29,2024-04-02,42,30-44,Male,Cardiology,Angina,Dr. Amit Shah,Kolkata,4,40200,Self-Pay,Planned,High,No,4,30.2,Non-Smoker,Yes,Referred
+PT5498,2023-07-16,2023-07-19,13,0-14,Female,Cardiology,Hypertension,Dr. Kunal Shah,Delhi,3,30200,Private,Emergency,Medium,No,3,32.9,Non-Smoker,No,Improved
+PT5499,2023-04-18,2023-04-21,2,0-14,Female,Pediatrics,Viral Fever,Dr. Suresh Kapoor,Mumbai,3,22300,Government,Planned,Medium,No,4,31.4,Non-Smoker,No,Recovered
+PT5500,2025-08-31,2025-09-04,43,30-44,Female,Emergency,Poisoning,Dr. Isha Bose,Delhi,4,51800,Self-Pay,Emergency,Medium,No,4,30.2,Non-Smoker,No,Improved
+PT5501,2023-02-23,2023-02-24,56,45-59,Female,General Medicine,Diabetes,Dr. Manish Sharma,Ahmedabad,1,25700,Self-Pay,Planned,Low,No,5,21.7,Current Smoker,No,Recovered
+PT5502,2025-03-29,2025-04-02,59,45-59,Male,General Medicine,Infection,Dr. Sneha Patel,Ahmedabad,4,25000,Private,Planned,Medium,Yes,4,25.6,Non-Smoker,Yes,Improved
+PT5503,2024-01-04,2024-01-13,47,45-59,Male,General Medicine,Typhoid,Dr. Neha Yadav,Mumbai,9,65400,Government,Planned,Critical,No,5,22.1,Non-Smoker,No,Referred
+PT5504,2025-04-21,2025-04-23,60,60+,Male,General Medicine,Typhoid,Dr. Manish Malhotra,Chennai,2,26600,Private,Planned,Low,No,4,33.1,Current Smoker,Yes,Recovered
+PT5505,2024-08-21,2024-08-28,75,60+,Male,Neurology,Migraine,Dr. Shreya Das,Bengaluru,7,90900,Private,Planned,High,No,4,28.7,Non-Smoker,Yes,Improved
+PT5506,2024-09-26,2024-10-04,8,0-14,Female,Pediatrics,Viral Fever,Dr. Shreya Gupta,Ahmedabad,8,68900,Self-Pay,Emergency,High,No,4,33.4,Non-Smoker,No,Referred
+PT5507,2024-11-05,2024-11-09,58,45-59,Female,Cardiology,Angina,Dr. Manish Sharma,Kolkata,4,49900,Government,Planned,Medium,No,4,27.8,Non-Smoker,No,Improved
+PT5508,2024-09-01,2024-09-03,63,60+,Male,Gynecology,PCOS,Dr. Kritika Malhotra,Mumbai,2,33600,Government,Planned,Low,No,4,24.8,Non-Smoker,Yes,Recovered
+PT5509,2025-05-15,2025-05-19,22,15-29,Male,Neurology,Epilepsy,Dr. Manish Iyer,Mumbai,4,54200,Private,Emergency,Medium,No,4,32.4,Non-Smoker,Yes,Recovered
+PT5510,2023-06-20,2023-06-22,2,0-14,Female,Pediatrics,Pneumonia,Dr. Aadhya Patel,Ahmedabad,2,25900,Private,Emergency,Low,No,3,25.5,Current Smoker,No,Recovered
+PT5511,2023-04-20,2023-04-24,39,30-44,Female,General Medicine,Infection,Dr. Isha Malhotra,Chennai,4,39000,Government,Planned,Medium,No,3,34.1,Current Smoker,Yes,Recovered
+PT5512,2025-09-02,2025-09-04,62,60+,Male,General Medicine,Infection,Dr. Divya Gupta,Mumbai,2,11300,Private,Planned,Low,No,3,22.1,Current Smoker,No,Recovered
+PT5513,2025-11-15,2025-11-17,13,0-14,Male,General Medicine,Diabetes,Dr. Ankit Banerjee,Mumbai,2,32800,Government,Planned,Low,No,5,22.4,Non-Smoker,No,Recovered
+PT5514,2025-10-13,2025-10-18,80,60+,Male,General Medicine,Diabetes,Dr. Kritika Das,Mumbai,5,32200,Private,Planned,High,Yes,4,22.1,Non-Smoker,Yes,Recovered
+PT5515,2024-09-08,2024-09-18,49,45-59,Male,Gynecology,Pregnancy Care,Dr. Harsh Iyer,Bengaluru,10,94800,Private,Planned,High,No,4,29.2,Non-Smoker,No,Recovered
+PT5516,2023-05-29,2023-06-01,40,30-44,Male,Gynecology,Pregnancy Care,Dr. Ananya Bose,Ahmedabad,3,40100,Government,Planned,Medium,No,3,20.4,Former Smoker,Yes,Improved
+PT5517,2024-07-03,2024-07-11,55,45-59,Male,Neurology,Epilepsy,Dr. Isha Yadav,Mumbai,8,96500,Private,Emergency,Critical,No,5,21.1,Non-Smoker,No,Referred
+PT5518,2023-09-30,2023-10-02,63,60+,Female,Cardiology,Hypertension,Dr. Aarav Kapoor,Delhi,2,22900,Private,Emergency,Low,No,4,26.9,Former Smoker,No,Recovered
+PT5519,2024-02-11,2024-02-21,47,45-59,Male,General Medicine,Dengue,Dr. Vivaan Shah,Chennai,10,54500,Self-Pay,Planned,High,No,4,27.1,Non-Smoker,No,Referred
+PT5520,2024-09-20,2024-09-26,44,30-44,Male,General Medicine,Diabetes,Dr. Kavya Banerjee,Bengaluru,6,36300,Self-Pay,Emergency,Medium,No,4,28.3,Non-Smoker,No,Improved
+PT5521,2025-10-04,2025-10-09,55,45-59,Male,General Medicine,Typhoid,Dr. Anjali Sharma,Bengaluru,5,52200,Government,Emergency,Medium,No,4,21.5,Non-Smoker,No,Improved
+PT5522,2024-05-16,2024-05-20,41,30-44,Male,Cardiology,Angina,Dr. Yash Bose,Delhi,4,53900,Self-Pay,Planned,Medium,No,5,23.9,Current Smoker,No,Recovered
+PT5523,2025-11-18,2025-11-21,54,45-59,Female,Emergency,Trauma,Dr. Tanvi Mehta,Bengaluru,3,38300,Government,Emergency,Medium,No,4,23.0,Former Smoker,No,Improved
+PT5524,2025-03-10,2025-03-19,10,0-14,Female,Pediatrics,Pneumonia,Dr. Amit Malhotra,Ahmedabad,9,63100,Private,Planned,High,No,4,21.2,Current Smoker,No,Improved
+PT5525,2025-02-18,2025-02-22,63,60+,Female,Cardiology,Hypertension,Dr. Shreya Chopra,Ahmedabad,4,55100,Government,Planned,Medium,No,4,20.6,Non-Smoker,Yes,Recovered
+PT5526,2023-07-30,2023-08-01,72,60+,Female,Gynecology,PCOS,Dr. Nisha Nair,Delhi,2,28400,Self-Pay,Planned,Low,Yes,3,19.0,Current Smoker,No,Recovered
+PT5527,2025-05-05,2025-05-10,38,30-44,Female,Oncology,Lung Cancer,Dr. Aadhya Banerjee,Delhi,5,83600,Government,Planned,Medium,Yes,3,23.7,Current Smoker,Yes,Improved
+PT5528,2023-05-11,2023-05-21,7,0-14,Female,Pediatrics,Pneumonia,Dr. Rahul Shah,Chennai,10,62400,Private,Planned,High,No,5,21.0,Non-Smoker,No,Improved
+PT5529,2024-07-15,2024-07-20,3,0-14,Female,Pediatrics,Asthma,Dr. Isha Banerjee,Mumbai,5,32800,Private,Planned,Medium,No,3,33.7,Non-Smoker,No,Recovered
+PT5530,2024-03-29,2024-04-01,62,60+,Female,Cardiology,Hypertension,Dr. Riya Yadav,Mumbai,3,29900,Private,Planned,Medium,No,3,25.3,Non-Smoker,Yes,Recovered
+PT5531,2024-02-19,2024-03-06,14,0-14,Female,Gynecology,PCOS,Dr. Aadhya Das,Mumbai,16,121400,Self-Pay,Planned,Critical,Yes,4,22.6,Non-Smoker,No,Improved
+PT5532,2025-04-13,2025-04-16,33,30-44,Female,Gynecology,Pregnancy Care,Dr. Rohan Malhotra,Ahmedabad,3,34000,Private,Planned,Low,No,5,29.5,Non-Smoker,No,Recovered
+PT5533,2024-03-16,2024-03-22,29,15-29,Female,Orthopedics,Arthritis,Dr. Harsh Chopra,Delhi,6,59100,Government,Planned,Medium,No,4,29.9,Former Smoker,No,Recovered
+PT5534,2024-02-20,2024-02-21,62,60+,Male,Cardiology,Arrhythmia,Dr. Isha Joshi,Bengaluru,1,18200,Private,Emergency,Low,No,4,36.6,Non-Smoker,No,Improved
+PT5535,2025-09-02,2025-09-08,66,60+,Male,Cardiology,Angina,Dr. Suresh Nair,Mumbai,6,55900,Government,Emergency,Medium,No,5,31.3,Current Smoker,Yes,Recovered
+PT5536,2024-04-24,2024-05-04,48,45-59,Male,Gynecology,Fibroids,Dr. Divya Verma,Ahmedabad,10,83700,Government,Emergency,High,No,5,26.5,Current Smoker,Yes,Improved
+PT5537,2023-06-19,2023-06-25,38,30-44,Female,Orthopedics,Fracture,Dr. Ravi Pillai,Ahmedabad,6,53000,Private,Planned,Medium,No,4,26.8,Non-Smoker,Yes,Recovered
+PT5538,2023-10-28,2023-11-02,11,0-14,Female,Pediatrics,Asthma,Dr. Ananya Nair,Bengaluru,5,45200,Private,Emergency,Medium,No,5,22.3,Former Smoker,No,Recovered
+PT5539,2025-03-02,2025-03-07,48,45-59,Male,General Medicine,Dengue,Dr. Riya Reddy,Ahmedabad,5,30900,Private,Planned,Medium,No,3,24.4,Current Smoker,Yes,Improved
+PT5540,2023-02-13,2023-02-19,58,45-59,Male,Oncology,Breast Cancer,Dr. Rahul Verma,Delhi,6,88000,Government,Planned,Medium,Yes,3,25.7,Current Smoker,No,Improved
+PT5541,2025-03-22,2025-03-27,55,45-59,Female,Cardiology,Arrhythmia,Dr. Sandeep Sharma,Delhi,5,47200,Private,Planned,High,No,3,21.3,Non-Smoker,Yes,Referred
+PT5542,2025-05-17,2025-06-02,14,0-14,Female,General Medicine,Typhoid,Dr. Ravi Kapoor,Bengaluru,16,86900,Government,Emergency,Critical,No,3,28.4,Non-Smoker,No,Recovered
+PT5543,2023-09-13,2023-09-18,34,30-44,Female,General Medicine,Dengue,Dr. Arjun Patel,Ahmedabad,5,48700,Private,Planned,Medium,No,3,24.0,Non-Smoker,No,Recovered
+PT5544,2024-06-18,2024-06-22,72,60+,Female,Gynecology,Pregnancy Care,Dr. Mohit Iyer,Delhi,4,44400,Private,Planned,Medium,No,5,26.6,Non-Smoker,Yes,Improved
+PT5545,2025-09-24,2025-09-29,63,60+,Male,Gynecology,Fibroids,Dr. Priya Gupta,Mumbai,5,46500,Private,Planned,Medium,No,5,28.0,Former Smoker,Yes,Recovered
+PT5546,2024-12-16,2024-12-21,32,30-44,Male,Oncology,Lymphoma,Dr. Vikram Sharma,Delhi,5,88800,Self-Pay,Planned,Medium,No,3,21.0,Non-Smoker,No,Improved
+PT5547,2024-10-20,2024-10-23,59,45-59,Female,Gynecology,Pregnancy Care,Dr. Meera Kumar,Mumbai,3,31800,Government,Planned,Low,No,3,28.9,Non-Smoker,Yes,Improved
+PT5548,2023-12-23,2023-12-28,47,45-59,Male,General Medicine,Typhoid,Dr. Neha Iyer,Delhi,5,49600,Private,Planned,Medium,No,5,30.5,Current Smoker,Yes,Recovered
+PT5549,2024-07-19,2024-07-24,72,60+,Male,General Medicine,Dengue,Dr. Aadhya Khan,Bengaluru,5,23400,Government,Planned,High,No,4,24.4,Former Smoker,No,Recovered
+PT5550,2023-11-27,2023-12-03,47,45-59,Female,Cardiology,Hypertension,Dr. Vikram Das,Bengaluru,6,65400,Private,Planned,High,No,3,21.3,Non-Smoker,No,Referred
+PT5551,2024-02-27,2024-03-06,46,45-59,Male,Orthopedics,Fracture,Dr. Nisha Rao,Mumbai,8,60900,Government,Planned,High,No,5,24.0,Non-Smoker,No,Recovered
+PT5552,2023-03-26,2023-03-29,40,30-44,Male,Orthopedics,Spinal Disorder,Dr. Vivaan Iyer,Ahmedabad,3,50100,Private,Planned,Medium,Yes,4,27.0,Non-Smoker,No,Recovered
+PT5553,2025-06-27,2025-07-01,13,0-14,Female,Pediatrics,Pneumonia,Dr. Sandeep Singh,Mumbai,4,41200,Private,Planned,Medium,No,4,21.1,Non-Smoker,No,Recovered
+PT5554,2024-05-30,2024-06-01,46,45-59,Male,Emergency,Trauma,Dr. Pooja Desai,Chennai,2,22200,Private,Emergency,Low,No,3,23.1,Current Smoker,No,Recovered
+PT5555,2023-08-12,2023-08-15,13,0-14,Male,General Medicine,Infection,Dr. Arjun Patel,Delhi,3,25200,Private,Planned,Low,No,3,23.5,Current Smoker,Yes,Recovered
+PT5556,2023-04-06,2023-04-10,8,0-14,Female,Neurology,Stroke,Dr. Shreya Agarwal,Bengaluru,4,66900,Private,Planned,Medium,Yes,4,31.7,Current Smoker,No,Recovered
+PT5557,2023-05-12,2023-05-15,49,45-59,Female,Emergency,Trauma,Dr. Ravi Shah,Ahmedabad,3,39500,Private,Emergency,Medium,No,4,30.2,Current Smoker,No,Improved
+PT5558,2023-03-25,2023-03-30,64,60+,Male,Neurology,Migraine,Dr. Sandeep Malhotra,Chennai,5,66200,Government,Planned,Medium,No,5,32.0,Non-Smoker,No,Recovered
+PT5559,2024-06-24,2024-06-27,14,0-14,Female,Cardiology,Angina,Dr. Shreya Agarwal,Mumbai,3,45600,Government,Planned,Medium,No,4,14.2,Current Smoker,No,Referred
+PT5560,2023-03-31,2023-04-03,65,60+,Male,Emergency,Trauma,Dr. Mohit Khan,Kolkata,3,44600,Self-Pay,Emergency,Low,No,5,25.4,Non-Smoker,Yes,Recovered
+PT5561,2023-01-02,2023-01-06,29,15-29,Male,Cardiology,Hypertension,Dr. Manish Kumar,Delhi,4,34400,Government,Emergency,Medium,No,5,27.2,Former Smoker,No,Improved
+PT5562,2023-09-26,2023-10-01,82,60+,Male,Oncology,Lymphoma,Dr. Manish Desai,Ahmedabad,5,100700,Self-Pay,Emergency,Medium,No,3,24.2,Non-Smoker,No,Recovered
+PT5563,2024-04-11,2024-04-17,44,30-44,Male,Cardiology,Hypertension,Dr. Kritika Das,Delhi,6,77400,Private,Emergency,High,No,3,28.7,Non-Smoker,No,Improved
+PT5564,2024-05-11,2024-05-17,66,60+,Male,Gynecology,PCOS,Dr. Rahul Mehta,Delhi,6,67500,Self-Pay,Planned,High,No,4,31.4,Non-Smoker,No,Improved
+PT5565,2023-07-25,2023-07-28,4,0-14,Female,Pediatrics,Viral Fever,Dr. Sneha Iyer,Bengaluru,3,34800,Government,Planned,Low,No,3,35.2,Former Smoker,Yes,Recovered
+PT5566,2024-08-24,2024-09-03,47,45-59,Female,Orthopedics,Arthritis,Dr. Priya Reddy,Mumbai,10,99200,Self-Pay,Planned,Critical,No,3,26.3,Current Smoker,Yes,Improved
+PT5567,2025-05-13,2025-05-15,72,60+,Female,Emergency,Trauma,Dr. Manish Iyer,Ahmedabad,2,19800,Government,Emergency,Low,No,4,29.5,Current Smoker,No,Recovered
+PT5568,2023-12-20,2023-12-24,43,30-44,Female,Gynecology,Pregnancy Care,Dr. Vikram Sharma,Ahmedabad,4,56600,Self-Pay,Planned,Medium,No,4,30.5,Non-Smoker,No,Recovered
+PT5569,2024-10-24,2024-10-25,37,30-44,Female,General Medicine,Dengue,Dr. Pooja Bose,Kolkata,1,27600,Private,Planned,Low,No,3,20.9,Non-Smoker,No,Improved
+PT5570,2025-10-29,2025-11-07,75,60+,Female,Cardiology,Angina,Dr. Mohit Agarwal,Kolkata,9,72200,Government,Planned,High,No,4,28.9,Non-Smoker,No,Improved
+PT5571,2024-04-27,2024-05-05,34,30-44,Male,Emergency,Trauma,Dr. Simran Banerjee,Mumbai,8,101800,Private,Emergency,High,No,3,35.6,Non-Smoker,No,Referred
+PT5572,2024-09-17,2024-10-02,47,45-59,Male,Cardiology,Hypertension,Dr. Rohan Verma,Ahmedabad,15,191600,Private,Planned,Critical,Yes,3,24.5,Non-Smoker,No,Improved
+PT5573,2025-09-23,2025-09-27,10,0-14,Female,Pediatrics,Viral Fever,Dr. Riya Singh,Delhi,4,41500,Government,Planned,Medium,No,4,20.8,Former Smoker,No,Recovered
+PT5574,2023-05-11,2023-05-26,29,15-29,Male,Neurology,Migraine,Dr. Kritika Verma,Mumbai,15,121800,Private,Emergency,Critical,No,5,22.8,Former Smoker,No,Referred
+PT5575,2023-11-01,2023-11-04,86,60+,Female,Orthopedics,Arthritis,Dr. Aadhya Singh,Delhi,3,42900,Self-Pay,Emergency,Low,No,4,26.5,Former Smoker,Yes,Recovered
+PT5576,2024-09-07,2024-09-10,24,15-29,Female,Orthopedics,Fracture,Dr. Diya Singh,Delhi,3,47900,Private,Emergency,Medium,No,5,28.4,Non-Smoker,No,Referred
+PT5577,2023-07-09,2023-07-14,40,30-44,Female,Gynecology,Pregnancy Care,Dr. Kritika Das,Bengaluru,5,60500,Government,Emergency,Medium,No,4,27.6,Non-Smoker,No,Improved
+PT5578,2024-12-30,2025-01-01,70,60+,Female,Orthopedics,Spinal Disorder,Dr. Rohan Gupta,Delhi,2,28500,Self-Pay,Planned,Medium,No,3,26.5,Former Smoker,Yes,Recovered
+PT5579,2024-06-16,2024-06-19,12,0-14,Male,Pediatrics,Pneumonia,Dr. Deepak Agarwal,Mumbai,3,36000,Private,Emergency,Medium,Yes,3,17.4,Non-Smoker,Yes,Recovered
+PT5580,2024-04-04,2024-04-07,75,60+,Female,Cardiology,Arrhythmia,Dr. Harsh Kapoor,Ahmedabad,3,30900,Government,Emergency,Medium,No,2,17.3,Current Smoker,No,Improved
+PT5581,2024-06-12,2024-06-14,35,30-44,Male,Emergency,Acute Abdomen,Dr. Priya Desai,Bengaluru,2,18800,Private,Emergency,Low,No,4,24.0,Current Smoker,No,Referred
+PT5582,2023-09-25,2023-09-30,44,30-44,Male,General Medicine,Infection,Dr. Arjun Joshi,Mumbai,5,40400,Private,Planned,Medium,No,4,31.9,Non-Smoker,Yes,Recovered
+PT5583,2025-07-18,2025-07-21,17,15-29,Female,Neurology,Stroke,Dr. Pooja Kumar,Bengaluru,3,26500,Private,Emergency,Medium,No,5,22.2,Former Smoker,No,Recovered
+PT5584,2025-05-01,2025-05-04,23,15-29,Female,Gynecology,Fibroids,Dr. Rahul Das,Chennai,3,25800,Private,Emergency,Medium,No,4,26.8,Non-Smoker,No,Improved
+PT5585,2024-01-14,2024-01-21,60,60+,Female,Cardiology,Arrhythmia,Dr. Nisha Bose,Bengaluru,7,69000,Self-Pay,Planned,High,No,5,27.1,Non-Smoker,No,Referred
+PT5586,2024-04-11,2024-04-13,64,60+,Female,Cardiology,Heart Failure,Dr. Kunal Kumar,Kolkata,2,39100,Private,Planned,Low,No,4,26.6,Non-Smoker,No,Recovered
+PT5587,2024-11-03,2024-11-08,20,15-29,Female,Emergency,Trauma,Dr. Arjun Malhotra,Mumbai,5,66200,Government,Emergency,High,Yes,3,23.0,Non-Smoker,Yes,Recovered
+PT5588,2024-03-30,2024-04-05,43,30-44,Male,General Medicine,Typhoid,Dr. Manish Shah,Mumbai,6,35600,Government,Planned,High,Yes,4,23.5,Former Smoker,Yes,Recovered
+PT5589,2025-08-09,2025-08-10,51,45-59,Female,General Medicine,Diabetes,Dr. Riya Rao,Mumbai,1,8600,Self-Pay,Planned,Low,No,5,24.8,Former Smoker,Yes,Recovered
+PT5590,2024-10-22,2024-10-29,41,30-44,Male,General Medicine,Typhoid,Dr. Deepak Sharma,Bengaluru,7,48700,Self-Pay,Planned,High,No,3,25.6,Current Smoker,No,Referred
+PT5591,2024-12-13,2024-12-15,26,15-29,Male,Gynecology,PCOS,Dr. Kavya Shah,Ahmedabad,2,34700,Government,Emergency,Low,No,4,21.6,Current Smoker,No,Referred
+PT5592,2025-07-06,2025-07-09,63,60+,Female,Emergency,Trauma,Dr. Arjun Sharma,Kolkata,3,47700,Private,Emergency,Low,No,3,30.4,Former Smoker,No,Recovered
+PT5593,2024-08-09,2024-08-14,38,30-44,Female,Gynecology,Fibroids,Dr. Rohan Iyer,Ahmedabad,5,44600,Government,Planned,Medium,No,2,28.1,Former Smoker,No,Improved
+PT5594,2024-02-06,2024-02-12,42,30-44,Female,Cardiology,Arrhythmia,Dr. Vikram Chopra,Mumbai,6,82300,Private,Planned,High,No,4,27.1,Current Smoker,Yes,Improved
+PT5595,2025-03-18,2025-03-31,78,60+,Female,General Medicine,Typhoid,Dr. Suresh Nair,Chennai,13,65400,Self-Pay,Planned,Critical,No,3,38.1,Non-Smoker,Yes,Referred
+PT5596,2023-12-31,2024-01-02,52,45-59,Male,Neurology,Migraine,Dr. Kavya Kumar,Delhi,2,46000,Government,Planned,Low,No,5,31.7,Non-Smoker,No,Recovered
+PT5597,2024-09-12,2024-09-15,50,45-59,Male,Neurology,Stroke,Dr. Mohit Khan,Chennai,3,54800,Government,Planned,Low,No,5,31.3,Non-Smoker,Yes,Referred
+PT5598,2025-06-01,2025-06-05,21,15-29,Male,General Medicine,Typhoid,Dr. Swati Patel,Kolkata,4,37500,Self-Pay,Planned,Medium,Yes,3,25.7,Non-Smoker,No,Improved
+PT5599,2023-10-13,2023-10-17,73,60+,Female,Gynecology,Pregnancy Care,Dr. Isha Chopra,Delhi,4,34700,Self-Pay,Planned,Medium,No,4,18.8,Non-Smoker,Yes,Recovered
+PT5600,2023-07-25,2023-07-29,1,0-14,Female,Cardiology,Arrhythmia,Dr. Priya Joshi,Bengaluru,4,41300,Government,Planned,Medium,No,5,27.0,Former Smoker,No,Recovered

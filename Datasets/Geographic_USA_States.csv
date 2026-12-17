@@ -1,0 +1,151 @@
+State,StateCode,Region,Country,PopulationMillions,Year,SalesUSDThousands,Customers,SatisfactionIndex
+Alabama,AL,South,United States,5.1,2023,225.3,2099,87.6
+Alabama,AL,South,United States,5.1,2024,234.7,2705,66.5
+Alabama,AL,South,United States,5.1,2025,261.5,2152,85.6
+Alaska,AK,West,United States,0.7,2023,39.0,500,74.0
+Alaska,AK,West,United States,0.7,2024,42.4,479,66.2
+Alaska,AK,West,United States,0.7,2025,45.9,533,85.9
+Arizona,AZ,West,United States,7.4,2023,326.3,3616,72.7
+Arizona,AZ,West,United States,7.4,2024,339.3,3272,62.2
+Arizona,AZ,West,United States,7.4,2025,401.4,4252,62.6
+Arkansas,AR,South,United States,3.1,2023,140.4,1920,74.8
+Arkansas,AR,South,United States,3.1,2024,149.5,1447,76.7
+Arkansas,AR,South,United States,3.1,2025,163.7,1540,88.1
+California,CA,West,United States,39.0,2023,1177.3,10104,80.8
+California,CA,West,United States,39.0,2024,1307.9,12558,76.6
+California,CA,West,United States,39.0,2025,1316.2,12314,85.1
+Colorado,CO,West,United States,5.9,2023,234.7,2794,65.2
+Colorado,CO,West,United States,5.9,2024,255.1,2053,61.6
+Colorado,CO,West,United States,5.9,2025,269.4,3233,71.8
+Connecticut,CT,Northeast,United States,3.6,2023,150.2,2054,63.7
+Connecticut,CT,Northeast,United States,3.6,2024,163.0,1979,71.4
+Connecticut,CT,Northeast,United States,3.6,2025,184.6,1783,72.9
+Delaware,DE,South,United States,1.1,2023,63.1,782,85.2
+Delaware,DE,South,United States,1.1,2024,70.1,810,84.6
+Delaware,DE,South,United States,1.1,2025,74.7,849,74.0
+Florida,FL,South,United States,22.6,2023,607.2,7023,88.8
+Florida,FL,South,United States,22.6,2024,636.8,8382,92.5
+Florida,FL,South,United States,22.6,2025,731.1,7824,61.6
+Georgia,GA,South,United States,11.0,2023,422.9,4243,92.7
+Georgia,GA,South,United States,11.0,2024,446.5,5796,77.5
+Georgia,GA,South,United States,11.0,2025,504.1,7013,93.0
+Hawaii,HI,West,United States,1.4,2023,67.8,701,94.9
+Hawaii,HI,West,United States,1.4,2024,73.9,980,86.9
+Hawaii,HI,West,United States,1.4,2025,82.5,894,66.8
+Idaho,ID,West,United States,2.0,2023,88.3,958,85.9
+Idaho,ID,West,United States,2.0,2024,96.0,1245,88.4
+Idaho,ID,West,United States,2.0,2025,111.4,1433,69.7
+Illinois,IL,Midwest,United States,12.5,2023,444.0,3921,83.9
+Illinois,IL,Midwest,United States,12.5,2024,498.2,6293,69.2
+Illinois,IL,Midwest,United States,12.5,2025,515.5,4245,73.4
+Indiana,IN,Midwest,United States,6.9,2023,326.1,2952,73.9
+Indiana,IN,Midwest,United States,6.9,2024,347.0,4278,86.1
+Indiana,IN,Midwest,United States,6.9,2025,409.1,5623,83.5
+Iowa,IA,Midwest,United States,3.2,2023,128.8,1059,77.9
+Iowa,IA,Midwest,United States,3.2,2024,135.8,1422,72.4
+Iowa,IA,Midwest,United States,3.2,2025,146.2,1938,76.8
+Kansas,KS,Midwest,United States,2.9,2023,165.9,1973,72.3
+Kansas,KS,Midwest,United States,2.9,2024,186.6,2406,71.8
+Kansas,KS,Midwest,United States,2.9,2025,195.0,1947,83.7
+Kentucky,KY,South,United States,4.5,2023,248.3,2801,92.7
+Kentucky,KY,South,United States,4.5,2024,265.5,2451,60.6
+Kentucky,KY,South,United States,4.5,2025,288.9,3271,82.4
+Louisiana,LA,South,United States,4.6,2023,157.0,1839,71.9
+Louisiana,LA,South,United States,4.6,2024,176.6,1803,90.6
+Louisiana,LA,South,United States,4.6,2025,201.0,1828,89.0
+Maine,ME,Northeast,United States,1.4,2023,88.4,757,89.4
+Maine,ME,Northeast,United States,1.4,2024,95.5,1168,74.9
+Maine,ME,Northeast,United States,1.4,2025,98.3,1310,92.6
+Maryland,MD,South,United States,6.2,2023,295.0,2364,86.8
+Maryland,MD,South,United States,6.2,2024,350.5,3255,74.2
+Maryland,MD,South,United States,6.2,2025,374.4,3089,66.8
+Massachusetts,MA,Northeast,United States,7.0,2023,263.5,3360,94.0
+Massachusetts,MA,Northeast,United States,7.0,2024,299.1,3636,78.2
+Massachusetts,MA,Northeast,United States,7.0,2025,319.5,2829,72.8
+Michigan,MI,Midwest,United States,10.0,2023,348.9,4850,70.1
+Michigan,MI,Midwest,United States,10.0,2024,377.3,4310,64.1
+Michigan,MI,Midwest,United States,10.0,2025,388.7,3756,60.0
+Minnesota,MN,Midwest,United States,5.7,2023,292.9,2508,60.4
+Minnesota,MN,Midwest,United States,5.7,2024,316.4,3784,70.6
+Minnesota,MN,Midwest,United States,5.7,2025,323.2,4359,63.8
+Mississippi,MS,South,United States,2.9,2023,120.8,990,66.0
+Mississippi,MS,South,United States,2.9,2024,133.1,1301,88.9
+Mississippi,MS,South,United States,2.9,2025,144.4,1456,61.3
+Missouri,MO,Midwest,United States,6.2,2023,311.1,3958,85.1
+Missouri,MO,Midwest,United States,6.2,2024,337.8,4169,91.3
+Missouri,MO,Midwest,United States,6.2,2025,349.4,4032,64.5
+Montana,MT,West,United States,1.1,2023,75.2,1026,82.9
+Montana,MT,West,United States,1.1,2024,86.7,1012,92.5
+Montana,MT,West,United States,1.1,2025,91.7,1008,94.6
+Nebraska,NE,Midwest,United States,2.0,2023,92.7,1228,89.3
+Nebraska,NE,Midwest,United States,2.0,2024,102.7,1086,63.7
+Nebraska,NE,Midwest,United States,2.0,2025,102.1,1012,87.6
+Nevada,NV,West,United States,3.2,2023,139.5,1301,92.5
+Nevada,NV,West,United States,3.2,2024,144.6,1286,86.5
+Nevada,NV,West,United States,3.2,2025,162.7,2093,78.7
+New Hampshire,NH,Northeast,United States,1.4,2023,82.3,950,77.5
+New Hampshire,NH,Northeast,United States,1.4,2024,83.9,1150,68.9
+New Hampshire,NH,Northeast,United States,1.4,2025,90.4,1009,66.3
+New Jersey,NJ,Northeast,United States,9.3,2023,382.4,3860,90.3
+New Jersey,NJ,Northeast,United States,9.3,2024,416.1,3582,72.3
+New Jersey,NJ,Northeast,United States,9.3,2025,433.6,5009,61.7
+New Mexico,NM,West,United States,2.1,2023,113.7,936,65.0
+New Mexico,NM,West,United States,2.1,2024,123.5,1102,77.5
+New Mexico,NM,West,United States,2.1,2025,131.1,1109,85.3
+New York,NY,Northeast,United States,19.6,2023,680.5,9204,60.6
+New York,NY,Northeast,United States,19.6,2024,713.5,6632,60.9
+New York,NY,Northeast,United States,19.6,2025,808.6,6706,67.1
+North Carolina,NC,South,United States,10.8,2023,422.6,5106,78.4
+North Carolina,NC,South,United States,10.8,2024,458.8,6249,77.0
+North Carolina,NC,South,United States,10.8,2025,501.5,4943,69.9
+North Dakota,ND,Midwest,United States,0.8,2023,42.5,539,75.4
+North Dakota,ND,Midwest,United States,0.8,2024,42.3,545,72.5
+North Dakota,ND,Midwest,United States,0.8,2025,49.3,668,76.2
+Ohio,OH,Midwest,United States,11.8,2023,513.9,6283,89.4
+Ohio,OH,Midwest,United States,11.8,2024,530.4,5016,67.4
+Ohio,OH,Midwest,United States,11.8,2025,594.5,5264,65.9
+Oklahoma,OK,South,United States,4.0,2023,153.4,1486,77.1
+Oklahoma,OK,South,United States,4.0,2024,179.2,2122,67.8
+Oklahoma,OK,South,United States,4.0,2025,181.5,2245,69.3
+Oregon,OR,West,United States,4.2,2023,211.0,2941,85.7
+Oregon,OR,West,United States,4.2,2024,228.9,2454,75.5
+Oregon,OR,West,United States,4.2,2025,245.0,2251,72.3
+Pennsylvania,PA,Northeast,United States,13.0,2023,429.6,3697,91.0
+Pennsylvania,PA,Northeast,United States,13.0,2024,482.6,5313,86.1
+Pennsylvania,PA,Northeast,United States,13.0,2025,493.4,4099,75.7
+Rhode Island,RI,Northeast,United States,1.1,2023,73.5,982,75.3
+Rhode Island,RI,Northeast,United States,1.1,2024,75.4,765,81.9
+Rhode Island,RI,Northeast,United States,1.1,2025,84.2,1055,65.7
+South Carolina,SC,South,United States,5.3,2023,242.2,2818,74.7
+South Carolina,SC,South,United States,5.3,2024,260.8,2117,74.0
+South Carolina,SC,South,United States,5.3,2025,305.5,3393,76.0
+South Dakota,SD,Midwest,United States,0.9,2023,42.8,380,85.5
+South Dakota,SD,Midwest,United States,0.9,2024,49.4,534,81.0
+South Dakota,SD,Midwest,United States,0.9,2025,49.9,692,81.8
+Tennessee,TN,South,United States,7.1,2023,270.4,3046,70.0
+Tennessee,TN,South,United States,7.1,2024,281.8,2789,93.6
+Tennessee,TN,South,United States,7.1,2025,310.3,4217,90.5
+Texas,TX,South,United States,30.5,2023,943.0,8932,86.5
+Texas,TX,South,United States,30.5,2024,1043.5,11485,85.1
+Texas,TX,South,United States,30.5,2025,1131.5,14615,70.7
+Utah,UT,West,United States,3.4,2023,128.3,1472,73.7
+Utah,UT,West,United States,3.4,2024,153.3,1361,61.7
+Utah,UT,West,United States,3.4,2025,155.7,1369,94.4
+Vermont,VT,Northeast,United States,0.6,2023,34.0,465,93.8
+Vermont,VT,Northeast,United States,0.6,2024,36.9,382,78.9
+Vermont,VT,Northeast,United States,0.6,2025,39.6,521,84.3
+Virginia,VA,South,United States,8.7,2023,390.0,3517,75.0
+Virginia,VA,South,United States,8.7,2024,429.3,4459,76.8
+Virginia,VA,South,United States,8.7,2025,455.1,3870,77.6
+Washington,WA,West,United States,7.8,2023,295.8,2375,69.8
+Washington,WA,West,United States,7.8,2024,343.8,3215,87.3
+Washington,WA,West,United States,7.8,2025,362.7,3268,73.3
+West Virginia,WV,South,United States,1.8,2023,93.9,848,83.3
+West Virginia,WV,South,United States,1.8,2024,97.7,1042,82.3
+West Virginia,WV,South,United States,1.8,2025,113.1,1469,65.0
+Wisconsin,WI,Midwest,United States,5.9,2023,218.2,1769,71.4
+Wisconsin,WI,Midwest,United States,5.9,2024,246.0,2862,63.3
+Wisconsin,WI,Midwest,United States,5.9,2025,252.8,2768,65.3
+Wyoming,WY,West,United States,0.6,2023,47.1,456,77.8
+Wyoming,WY,West,United States,0.6,2024,50.2,542,92.1
+Wyoming,WY,West,United States,0.6,2025,54.4,501,86.1

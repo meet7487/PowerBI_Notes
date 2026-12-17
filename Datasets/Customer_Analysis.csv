@@ -1,0 +1,601 @@
+CustomerID,CustomerName,Gender,Age,AgeGroup,City,State,LoyaltyTier,SubscriptionType,JoinDate,TenureMonths,TotalOrders,TotalSpend,AvgOrderValue,DaysSinceLastPurchase,LastPurchaseDate,IncomeBand,PreferredChannel,SupportTickets,SatisfactionScore,NPS_Category,Churned
+CU3001,Divya Verma,Female,32,25-34,Delhi,Delhi,Silver,Free,2021-05-04,56,12,28685,2390,40,2025-11-21,Low,Mobile App,4,5,Detractor,Yes
+CU3002,Divya Rao,Female,32,25-34,Pune,Maharashtra,Gold,Monthly,2023-09-02,28,12,34009,2834,46,2025-11-15,High,Mobile App,2,7,Passive,No
+CU3003,Harsh Shah,Male,41,35-44,Bengaluru,Karnataka,Bronze,Annual,2021-01-02,60,3,2469,823,67,2025-10-25,Low,Store,3,9,Promoter,No
+CU3004,Diya Sharma,Female,41,35-44,Kolkata,West Bengal,Bronze,Annual,2020-10-03,63,2,3148,1574,124,2025-08-29,High,Website,3,10,Promoter,No
+CU3005,Tanvi Khan,Female,43,35-44,Jaipur,Rajasthan,Bronze,Free,2025-05-02,8,2,1491,746,82,2025-10-10,Low,Store,2,8,Passive,Yes
+CU3006,Amit Yadav,Male,39,35-44,Mumbai,Maharashtra,Platinum,Monthly,2025-10-01,3,8,13244,1656,77,2025-10-15,High,Website,5,9,Promoter,Yes
+CU3007,Diya Khan,Female,39,35-44,Jaipur,Rajasthan,Gold,Monthly,2025-01-01,12,6,17219,2870,67,2025-10-25,Low,Website,4,6,Detractor,Yes
+CU3008,Sneha Kapoor,Female,36,35-44,Bengaluru,Karnataka,Platinum,Monthly,2025-11-01,2,13,31321,2409,125,2025-08-28,High,Website,1,6,Detractor,Yes
+CU3009,Suresh Singh,Male,45,45-54,Lucknow,Uttar Pradesh,Silver,Free,2021-06-03,55,12,15998,1333,49,2025-11-12,Low,Mobile App,3,7,Passive,No
+CU3010,Nikhil Pillai,Male,35,35-44,Lucknow,Uttar Pradesh,Platinum,Monthly,2020-08-03,65,9,21164,2352,116,2025-09-06,Medium,Website,3,9,Promoter,No
+CU3011,Harsh Yadav,Male,27,25-34,Chennai,Tamil Nadu,Platinum,Monthly,2022-12-03,37,6,20615,3436,43,2025-11-18,Medium,Mobile App,3,5,Detractor,No
+CU3012,Deepak Das,Male,46,45-54,Jaipur,Rajasthan,Bronze,Annual,2023-05-04,32,1,1367,1367,92,2025-09-30,High,Mobile App,1,7,Passive,No
+CU3013,Ankit Chopra,Male,57,55+,Jaipur,Rajasthan,Bronze,Monthly,2022-08-03,41,4,6172,1543,102,2025-09-20,Medium,Mobile App,1,5,Detractor,No
+CU3014,Shreya Rao,Female,49,45-54,Kolkata,West Bengal,Gold,Annual,2023-06-03,31,8,14245,1781,110,2025-09-12,Medium,Mobile App,1,5,Detractor,No
+CU3015,Kunal Reddy,Male,28,25-34,Ahmedabad,Gujarat,Bronze,Free,2025-04-02,9,3,4721,1574,116,2025-09-06,Low,Website,3,7,Passive,No
+CU3016,Mohit Banerjee,Male,30,25-34,Jaipur,Rajasthan,Platinum,Monthly,2023-03-04,34,11,30690,2790,168,2025-07-16,High,Mobile App,0,4,Detractor,Yes
+CU3017,Tanvi Khan,Female,31,25-34,Chennai,Tamil Nadu,Silver,Annual,2025-12-01,1,16,15282,955,75,2025-10-17,Medium,Mobile App,1,6,Detractor,Yes
+CU3018,Nikhil Kumar,Male,34,25-34,Kolkata,West Bengal,Platinum,Annual,2024-09-01,16,5,13704,2741,10,2025-12-21,Medium,Website,4,8,Passive,No
+CU3019,Simran Yadav,Female,32,25-34,Pune,Maharashtra,Silver,Free,2024-03-03,22,12,10415,868,49,2025-11-12,Medium,Mobile App,4,6,Detractor,Yes
+CU3020,Anjali Agarwal,Female,46,45-54,Bengaluru,Karnataka,Platinum,Annual,2024-03-03,22,13,36846,2834,38,2025-11-23,Medium,Mobile App,2,7,Passive,No
+CU3021,Shreya Sharma,Female,34,25-34,Pune,Maharashtra,Silver,Monthly,2022-05-04,44,16,35337,2209,142,2025-08-11,High,Store,3,7,Passive,Yes
+CU3022,Isha Banerjee,Female,35,35-44,Lucknow,Uttar Pradesh,Gold,Monthly,2020-11-03,62,12,17110,1426,90,2025-10-02,High,Store,2,10,Promoter,No
+CU3023,Nikhil Banerjee,Male,37,35-44,Mumbai,Maharashtra,Bronze,Monthly,2024-12-01,13,4,2335,584,161,2025-07-23,Medium,Mobile App,1,6,Detractor,Yes
+CU3024,Mohit Singh,Male,27,25-34,Pune,Maharashtra,Bronze,Free,2022-03-04,46,4,3600,900,109,2025-09-13,Medium,Website,1,6,Detractor,No
+CU3025,Deepak Kapoor,Male,50,45-54,Delhi,Delhi,Bronze,Free,2024-06-02,19,5,4746,949,36,2025-11-25,Medium,Mobile App,3,8,Passive,Yes
+CU3026,Isha Kapoor,Female,42,35-44,Chennai,Tamil Nadu,Silver,Annual,2020-02-03,71,14,11681,834,95,2025-09-27,Medium,Website,2,9,Promoter,No
+CU3027,Yash Singh,Male,34,25-34,Pune,Maharashtra,Bronze,Free,2024-02-01,23,3,1766,589,6,2025-12-25,Medium,Website,2,3,Detractor,Yes
+CU3028,Aadhya Mehta,Female,29,25-34,Mumbai,Maharashtra,Gold,Free,2025-01-01,12,8,17276,2160,114,2025-09-08,High,Mobile App,3,7,Passive,No
+CU3029,Deepak Nair,Male,28,25-34,Jaipur,Rajasthan,Bronze,Monthly,2025-05-02,8,3,2449,816,67,2025-10-25,Low,Website,0,7,Passive,No
+CU3030,Amit Mehta,Male,24,18-24,Mumbai,Maharashtra,Gold,Monthly,2022-11-02,38,20,56639,2832,48,2025-11-13,Medium,Mobile App,2,8,Passive,No
+CU3031,Manish Das,Male,38,35-44,Pune,Maharashtra,Bronze,Monthly,2023-06-03,31,1,1372,1372,30,2025-12-01,Medium,Mobile App,5,5,Detractor,Yes
+CU3032,Mohit Chopra,Male,44,35-44,Ahmedabad,Gujarat,Gold,Monthly,2022-09-02,40,12,13787,1149,15,2025-12-16,Medium,Mobile App,2,7,Passive,No
+CU3033,Ananya Rao,Female,39,35-44,Kolkata,West Bengal,Bronze,Monthly,2022-01-02,48,2,2814,1407,37,2025-11-24,Low,Mobile App,0,8,Passive,No
+CU3034,Riya Das,Female,45,45-54,Chennai,Tamil Nadu,Silver,Free,2024-06-02,19,8,8193,1024,58,2025-11-03,High,Mobile App,0,9,Promoter,No
+CU3035,Nisha Patel,Female,35,35-44,Bengaluru,Karnataka,Bronze,Monthly,2022-08-03,41,3,2370,790,23,2025-12-08,Medium,Mobile App,2,5,Detractor,Yes
+CU3036,Riya Yadav,Female,23,18-24,Ahmedabad,Gujarat,Gold,Monthly,2025-10-01,3,11,12770,1161,76,2025-10-16,Low,Website,2,8,Passive,Yes
+CU3037,Meera Bose,Female,39,35-44,Kolkata,West Bengal,Bronze,Annual,2024-12-01,13,3,4247,1416,89,2025-10-03,Low,Website,0,9,Promoter,No
+CU3038,Harsh Iyer,Male,42,35-44,Mumbai,Maharashtra,Gold,Annual,2020-09-03,64,11,26754,2432,80,2025-10-12,Medium,Mobile App,2,7,Passive,No
+CU3039,Pooja Verma,Female,19,18-24,Mumbai,Maharashtra,Silver,Monthly,2025-08-01,5,6,10692,1782,252,2025-04-23,Medium,Website,3,9,Promoter,Yes
+CU3040,Manish Gupta,Male,24,18-24,Jaipur,Rajasthan,Gold,Monthly,2021-06-03,55,8,13102,1638,107,2025-09-15,High,Website,5,3,Detractor,Yes
+CU3041,Shreya Rao,Female,38,35-44,Mumbai,Maharashtra,Bronze,Free,2022-10-03,39,1,1134,1134,40,2025-11-21,Medium,Mobile App,5,7,Passive,Yes
+CU3042,Harsh Sharma,Male,25,25-34,Chennai,Tamil Nadu,Silver,Monthly,2022-10-03,39,16,12266,767,41,2025-11-20,Low,Store,4,4,Detractor,No
+CU3043,Sneha Desai,Female,33,25-34,Ahmedabad,Gujarat,Gold,Monthly,2021-06-03,55,10,19928,1993,195,2025-06-19,Low,Mobile App,4,6,Detractor,No
+CU3044,Mohit Yadav,Male,31,25-34,Delhi,Delhi,Silver,Annual,2025-06-02,7,12,20812,1734,103,2025-09-19,Low,Website,2,6,Detractor,No
+CU3045,Yash Iyer,Male,33,25-34,Kolkata,West Bengal,Platinum,Annual,2021-05-04,56,7,13082,1869,95,2025-09-27,Low,Mobile App,1,6,Detractor,No
+CU3046,Arjun Verma,Male,49,45-54,Lucknow,Uttar Pradesh,Bronze,Annual,2025-08-01,5,3,1971,657,149,2025-08-04,Low,Mobile App,3,10,Promoter,No
+CU3047,Vikram Verma,Male,34,25-34,Bengaluru,Karnataka,Bronze,Annual,2021-05-04,56,2,1535,768,12,2025-12-19,Medium,Store,6,9,Promoter,No
+CU3048,Rahul Verma,Male,46,45-54,Delhi,Delhi,Silver,Monthly,2024-10-01,15,12,21374,1781,91,2025-10-01,Medium,Website,0,6,Detractor,No
+CU3049,Vikram Chopra,Male,30,25-34,Lucknow,Uttar Pradesh,Bronze,Annual,2023-10-03,27,2,3085,1542,12,2025-12-19,Medium,Website,3,10,Promoter,No
+CU3050,Swati Kumar,Female,22,18-24,Delhi,Delhi,Silver,Monthly,2021-09-03,52,11,15972,1452,38,2025-11-23,Low,Store,2,7,Passive,No
+CU3051,Anjali Sharma,Female,38,35-44,Mumbai,Maharashtra,Gold,Free,2025-01-01,12,12,16294,1358,111,2025-09-11,Low,Mobile App,3,7,Passive,No
+CU3052,Sneha Iyer,Female,64,55+,Bengaluru,Karnataka,Gold,Free,2021-06-03,55,11,12889,1172,61,2025-10-31,Medium,Mobile App,3,6,Detractor,Yes
+CU3053,Diya Chopra,Female,30,25-34,Delhi,Delhi,Bronze,Free,2020-10-03,63,5,9073,1815,93,2025-09-29,High,Website,2,8,Passive,Yes
+CU3054,Karan Kumar,Male,18,18-24,Lucknow,Uttar Pradesh,Bronze,Annual,2020-05-04,68,1,1857,1857,91,2025-10-01,Low,Website,3,7,Passive,No
+CU3055,Sneha Khan,Female,33,25-34,Ahmedabad,Gujarat,Bronze,Monthly,2022-09-02,40,2,2198,1099,50,2025-11-11,High,Mobile App,3,6,Detractor,Yes
+CU3056,Priya Agarwal,Female,38,35-44,Kolkata,West Bengal,Silver,Free,2021-02-02,59,8,18082,2260,75,2025-10-17,Low,Website,3,6,Detractor,Yes
+CU3057,Aditya Verma,Male,47,45-54,Mumbai,Maharashtra,Bronze,Annual,2025-05-02,8,1,1459,1459,134,2025-08-19,Medium,Mobile App,2,7,Passive,Yes
+CU3058,Sneha Patel,Female,23,18-24,Delhi,Delhi,Gold,Monthly,2022-01-02,48,11,18290,1663,61,2025-10-31,Medium,Store,3,8,Passive,Yes
+CU3059,Tanvi Joshi,Female,39,35-44,Hyderabad,Telangana,Silver,Free,2020-04-04,69,8,5990,749,65,2025-10-27,High,Mobile App,2,8,Passive,No
+CU3060,Vikram Singh,Male,39,35-44,Mumbai,Maharashtra,Bronze,Free,2023-09-02,28,8,14424,1803,111,2025-09-11,Low,Website,3,7,Passive,Yes
+CU3061,Ankit Gupta,Male,53,45-54,Chennai,Tamil Nadu,Bronze,Monthly,2022-07-04,42,1,1038,1038,42,2025-11-19,Medium,Mobile App,3,6,Detractor,Yes
+CU3062,Vikram Shah,Male,38,35-44,Jaipur,Rajasthan,Silver,Free,2023-08-03,29,7,16759,2394,226,2025-05-19,Medium,Website,1,8,Passive,No
+CU3063,Nisha Khan,Female,41,35-44,Kolkata,West Bengal,Bronze,Free,2023-08-03,29,1,803,803,71,2025-10-21,Low,Website,1,5,Detractor,Yes
+CU3064,Sneha Shah,Female,48,45-54,Mumbai,Maharashtra,Bronze,Free,2023-07-03,30,2,2362,1181,83,2025-10-09,Low,Website,1,5,Detractor,Yes
+CU3065,Karan Singh,Male,37,35-44,Delhi,Delhi,Gold,Annual,2024-11-01,14,8,10039,1255,17,2025-12-14,Medium,Mobile App,2,5,Detractor,No
+CU3066,Swati Patel,Female,40,35-44,Delhi,Delhi,Bronze,Monthly,2022-07-04,42,2,3068,1534,54,2025-11-07,Low,Mobile App,1,5,Detractor,Yes
+CU3067,Rohan Chopra,Male,21,18-24,Delhi,Delhi,Gold,Monthly,2022-10-03,39,7,21382,3055,58,2025-11-03,Medium,Mobile App,3,9,Promoter,No
+CU3068,Karan Iyer,Male,24,18-24,Lucknow,Uttar Pradesh,Bronze,Annual,2021-01-02,60,6,9785,1631,50,2025-11-11,High,Website,1,3,Detractor,No
+CU3069,Aditya Joshi,Male,42,35-44,Jaipur,Rajasthan,Bronze,Annual,2022-12-03,37,4,7290,1822,49,2025-11-12,Medium,Mobile App,1,9,Promoter,No
+CU3070,Tanvi Gupta,Female,30,25-34,Pune,Maharashtra,Gold,Annual,2021-01-02,60,9,9522,1058,87,2025-10-05,Medium,Store,4,6,Detractor,No
+CU3071,Shreya Banerjee,Female,50,45-54,Delhi,Delhi,Gold,Free,2020-06-04,67,10,13210,1321,161,2025-07-23,Medium,Website,0,5,Detractor,No
+CU3072,Pooja Chopra,Female,39,35-44,Kolkata,West Bengal,Silver,Free,2021-07-04,54,21,22596,1076,73,2025-10-19,Medium,Website,1,7,Passive,No
+CU3073,Kritika Yadav,Female,33,25-34,Pune,Maharashtra,Silver,Monthly,2022-08-03,41,7,15872,2267,68,2025-10-24,Low,Mobile App,3,1,Detractor,Yes
+CU3074,Meera Khan,Female,18,18-24,Chennai,Tamil Nadu,Gold,Free,2021-01-02,60,11,16262,1478,108,2025-09-14,Medium,Mobile App,2,9,Promoter,No
+CU3075,Aadhya Sharma,Female,32,25-34,Chennai,Tamil Nadu,Bronze,Free,2023-05-04,32,4,3082,770,57,2025-11-04,Medium,Store,1,8,Passive,Yes
+CU3076,Divya Mehta,Female,23,18-24,Chennai,Tamil Nadu,Bronze,Free,2023-12-02,25,5,7820,1564,73,2025-10-19,Low,Website,5,8,Passive,Yes
+CU3077,Ankit Sharma,Male,24,18-24,Bengaluru,Karnataka,Bronze,Annual,2022-11-02,38,2,1774,887,206,2025-06-08,Medium,Mobile App,3,5,Detractor,No
+CU3078,Simran Rao,Female,19,18-24,Jaipur,Rajasthan,Platinum,Monthly,2025-07-02,6,13,23811,1832,39,2025-11-22,High,Mobile App,4,8,Passive,No
+CU3079,Yash Gupta,Male,32,25-34,Bengaluru,Karnataka,Silver,Annual,2025-01-01,12,15,34257,2284,67,2025-10-25,Medium,Mobile App,3,8,Passive,No
+CU3080,Vivaan Kumar,Male,33,25-34,Jaipur,Rajasthan,Bronze,Monthly,2024-07-02,18,3,3766,1255,40,2025-11-21,Low,Website,4,7,Passive,Yes
+CU3081,Shreya Reddy,Female,34,25-34,Pune,Maharashtra,Bronze,Monthly,2022-01-02,48,2,1352,676,127,2025-08-26,High,Store,2,8,Passive,Yes
+CU3082,Priya Reddy,Female,24,18-24,Lucknow,Uttar Pradesh,Platinum,Annual,2020-11-03,62,10,37555,3756,36,2025-11-25,High,Mobile App,4,9,Promoter,No
+CU3083,Priya Chopra,Female,46,45-54,Delhi,Delhi,Gold,Free,2020-04-04,69,8,17405,2176,61,2025-10-31,Low,Website,1,9,Promoter,No
+CU3084,Priya Kapoor,Female,35,35-44,Mumbai,Maharashtra,Bronze,Free,2020-08-03,65,2,1761,880,18,2025-12-13,Medium,Mobile App,2,10,Promoter,Yes
+CU3085,Arjun Yadav,Male,29,25-34,Bengaluru,Karnataka,Silver,Monthly,2024-04-02,21,14,26912,1922,69,2025-10-23,Medium,Mobile App,3,8,Passive,No
+CU3086,Kritika Reddy,Female,34,25-34,Delhi,Delhi,Silver,Monthly,2025-07-02,6,12,26320,2193,44,2025-11-17,High,Website,0,7,Passive,Yes
+CU3087,Pooja Agarwal,Female,35,35-44,Lucknow,Uttar Pradesh,Silver,Annual,2024-11-01,14,7,13616,1945,193,2025-06-21,Medium,Mobile App,4,8,Passive,No
+CU3088,Preeti Chopra,Female,30,25-34,Bengaluru,Karnataka,Bronze,Monthly,2024-05-02,20,5,4040,808,73,2025-10-19,Medium,Mobile App,0,6,Detractor,No
+CU3089,Kavya Shah,Female,34,25-34,Jaipur,Rajasthan,Bronze,Free,2025-01-01,12,3,4020,1340,174,2025-07-10,Medium,Mobile App,1,8,Passive,Yes
+CU3090,Aarav Sharma,Male,39,35-44,Delhi,Delhi,Silver,Monthly,2023-02-01,35,9,12792,1421,65,2025-10-27,Low,Website,3,7,Passive,No
+CU3091,Nikhil Kumar,Male,63,55+,Kolkata,West Bengal,Bronze,Free,2023-11-02,26,6,5043,840,174,2025-07-10,Medium,Website,2,8,Passive,No
+CU3092,Harsh Verma,Male,47,45-54,Hyderabad,Telangana,Silver,Monthly,2024-09-01,16,11,14244,1295,118,2025-09-04,Low,Mobile App,0,5,Detractor,No
+CU3093,Simran Iyer,Female,22,18-24,Delhi,Delhi,Gold,Monthly,2025-12-01,1,16,24004,1500,157,2025-07-27,High,Website,2,7,Passive,Yes
+CU3094,Riya Chopra,Female,33,25-34,Chennai,Tamil Nadu,Silver,Free,2021-10-03,51,11,25558,2323,121,2025-09-01,High,Store,0,6,Detractor,No
+CU3095,Pooja Gupta,Female,47,45-54,Jaipur,Rajasthan,Bronze,Monthly,2021-12-03,49,2,1575,788,22,2025-12-09,Medium,Mobile App,2,8,Passive,No
+CU3096,Deepak Yadav,Male,50,45-54,Jaipur,Rajasthan,Silver,Monthly,2023-12-02,25,15,35655,2377,81,2025-10-11,Low,Mobile App,3,8,Passive,No
+CU3097,Vivaan Iyer,Male,36,35-44,Bengaluru,Karnataka,Platinum,Free,2023-11-02,26,8,33847,4231,111,2025-09-11,Medium,Website,2,7,Passive,Yes
+CU3098,Ankit Banerjee,Male,19,18-24,Pune,Maharashtra,Silver,Annual,2024-04-02,21,12,26179,2182,45,2025-11-16,Medium,Mobile App,3,9,Promoter,No
+CU3099,Amit Gupta,Male,37,35-44,Pune,Maharashtra,Bronze,Monthly,2020-07-04,66,4,2330,582,57,2025-11-04,Low,Website,3,5,Detractor,No
+CU3100,Neha Desai,Female,31,25-34,Mumbai,Maharashtra,Silver,Free,2020-11-03,62,12,11693,974,120,2025-09-02,High,Store,2,7,Passive,Yes
+CU3101,Anjali Chopra,Female,41,35-44,Delhi,Delhi,Silver,Monthly,2023-10-03,27,10,14699,1470,138,2025-08-15,Medium,Mobile App,4,8,Passive,No
+CU3102,Sandeep Kapoor,Male,21,18-24,Ahmedabad,Gujarat,Bronze,Free,2024-03-03,22,2,3043,1522,90,2025-10-02,Low,Mobile App,2,7,Passive,Yes
+CU3103,Riya Iyer,Female,54,45-54,Delhi,Delhi,Bronze,Monthly,2025-09-01,4,3,4146,1382,124,2025-08-29,Low,Mobile App,2,6,Detractor,No
+CU3104,Nikhil Shah,Male,37,35-44,Mumbai,Maharashtra,Silver,Monthly,2025-03-02,10,11,21352,1941,79,2025-10-13,Medium,Store,0,4,Detractor,No
+CU3105,Shreya Das,Female,34,25-34,Delhi,Delhi,Bronze,Monthly,2024-08-02,17,1,1869,1869,29,2025-12-02,Medium,Website,3,5,Detractor,Yes
+CU3106,Diya Singh,Female,41,35-44,Bengaluru,Karnataka,Gold,Free,2025-10-01,3,8,21882,2735,156,2025-07-28,Medium,Store,3,9,Promoter,Yes
+CU3107,Swati Joshi,Female,19,18-24,Mumbai,Maharashtra,Silver,Free,2023-05-04,32,3,4247,1416,81,2025-10-11,Medium,Store,3,7,Passive,No
+CU3108,Simran Malhotra,Female,45,45-54,Kolkata,West Bengal,Bronze,Free,2022-09-02,40,1,735,735,135,2025-08-18,Medium,Website,1,8,Passive,No
+CU3109,Anjali Verma,Female,29,25-34,Ahmedabad,Gujarat,Silver,Free,2022-11-02,38,10,19602,1960,22,2025-12-09,Medium,Mobile App,2,9,Promoter,No
+CU3110,Simran Khan,Female,27,25-34,Mumbai,Maharashtra,Silver,Annual,2023-11-02,26,7,12666,1809,43,2025-11-18,Medium,Mobile App,3,4,Detractor,No
+CU3111,Priya Kapoor,Female,46,45-54,Bengaluru,Karnataka,Silver,Annual,2021-06-03,55,14,30881,2206,215,2025-05-30,Medium,Mobile App,0,5,Detractor,No
+CU3112,Kavya Nair,Female,26,25-34,Bengaluru,Karnataka,Silver,Monthly,2025-11-01,2,13,17803,1369,31,2025-11-30,High,Website,0,9,Promoter,No
+CU3113,Aarav Verma,Male,33,25-34,Jaipur,Rajasthan,Silver,Free,2020-06-04,67,10,20313,2031,68,2025-10-24,Low,Mobile App,2,5,Detractor,Yes
+CU3114,Kunal Iyer,Male,41,35-44,Kolkata,West Bengal,Bronze,Annual,2024-07-02,18,1,1370,1370,26,2025-12-05,High,Mobile App,6,9,Promoter,No
+CU3115,Isha Khan,Female,32,25-34,Kolkata,West Bengal,Bronze,Free,2022-07-04,42,1,1189,1189,78,2025-10-14,Low,Website,1,7,Passive,No
+CU3116,Diya Iyer,Female,24,18-24,Jaipur,Rajasthan,Gold,Free,2022-10-03,39,12,20283,1690,69,2025-10-23,Medium,Mobile App,1,8,Passive,No
+CU3117,Ananya Iyer,Female,48,45-54,Bengaluru,Karnataka,Silver,Free,2022-01-02,48,7,9430,1347,57,2025-11-04,Medium,Mobile App,2,10,Promoter,No
+CU3118,Meera Chopra,Female,33,25-34,Pune,Maharashtra,Silver,Monthly,2022-05-04,44,17,32371,1904,145,2025-08-08,Medium,Store,7,9,Promoter,Yes
+CU3119,Harsh Shah,Male,32,25-34,Delhi,Delhi,Platinum,Monthly,2025-04-02,9,11,27271,2479,68,2025-10-24,High,Website,3,7,Passive,No
+CU3120,Kritika Desai,Female,37,35-44,Bengaluru,Karnataka,Gold,Monthly,2021-05-04,56,9,11543,1283,40,2025-11-21,Medium,Mobile App,1,8,Passive,No
+CU3121,Amit Nair,Male,40,35-44,Ahmedabad,Gujarat,Silver,Annual,2021-05-04,56,10,15633,1563,38,2025-11-23,Medium,Website,4,7,Passive,No
+CU3122,Vikram Joshi,Male,24,18-24,Bengaluru,Karnataka,Gold,Free,2024-11-01,14,10,21317,2132,46,2025-11-15,Low,Store,1,10,Promoter,No
+CU3123,Arjun Agarwal,Male,21,18-24,Mumbai,Maharashtra,Gold,Annual,2022-12-03,37,15,41616,2774,110,2025-09-12,Medium,Store,1,8,Passive,No
+CU3124,Kritika Agarwal,Female,54,45-54,Chennai,Tamil Nadu,Silver,Free,2022-07-04,42,9,16569,1841,22,2025-12-09,Low,Website,1,6,Detractor,No
+CU3125,Ravi Das,Male,28,25-34,Ahmedabad,Gujarat,Bronze,Annual,2025-09-01,4,1,980,980,97,2025-09-25,Low,Store,5,5,Detractor,Yes
+CU3126,Tanvi Khan,Female,38,35-44,Ahmedabad,Gujarat,Gold,Monthly,2025-05-02,8,11,27654,2514,100,2025-09-22,Low,Mobile App,0,7,Passive,Yes
+CU3127,Nikhil Pillai,Male,31,25-34,Kolkata,West Bengal,Silver,Monthly,2022-09-02,40,10,18929,1893,8,2025-12-23,Medium,Website,3,6,Detractor,No
+CU3128,Manish Desai,Male,35,35-44,Hyderabad,Telangana,Silver,Monthly,2022-10-03,39,15,10966,731,93,2025-09-29,Medium,Mobile App,3,3,Detractor,Yes
+CU3129,Mohit Singh,Male,20,18-24,Bengaluru,Karnataka,Silver,Free,2020-02-03,71,16,20382,1274,40,2025-11-21,Low,Mobile App,2,8,Passive,No
+CU3130,Riya Mehta,Female,25,25-34,Hyderabad,Telangana,Bronze,Monthly,2022-05-04,44,3,2997,999,214,2025-05-31,Medium,Mobile App,2,7,Passive,No
+CU3131,Pooja Nair,Female,45,45-54,Pune,Maharashtra,Platinum,Free,2021-11-02,50,14,35825,2559,76,2025-10-16,High,Website,3,7,Passive,Yes
+CU3132,Isha Bose,Female,29,25-34,Bengaluru,Karnataka,Bronze,Monthly,2024-01-02,24,1,1002,1002,32,2025-11-29,Medium,Website,2,4,Detractor,No
+CU3133,Sneha Yadav,Female,45,45-54,Lucknow,Uttar Pradesh,Bronze,Monthly,2024-09-01,16,2,3167,1584,86,2025-10-06,High,Store,4,6,Detractor,Yes
+CU3134,Amit Singh,Male,54,45-54,Pune,Maharashtra,Bronze,Free,2021-06-03,55,3,2958,986,8,2025-12-23,Medium,Mobile App,1,8,Passive,No
+CU3135,Divya Pillai,Female,43,35-44,Jaipur,Rajasthan,Gold,Monthly,2022-01-02,48,8,23646,2956,45,2025-11-16,Low,Mobile App,1,4,Detractor,Yes
+CU3136,Arjun Singh,Male,49,45-54,Lucknow,Uttar Pradesh,Bronze,Free,2021-10-03,51,1,916,916,82,2025-10-10,Medium,Mobile App,3,10,Promoter,No
+CU3137,Nikhil Nair,Male,47,45-54,Pune,Maharashtra,Gold,Free,2023-10-03,27,11,15892,1445,107,2025-09-15,Medium,Website,4,7,Passive,No
+CU3138,Isha Joshi,Female,26,25-34,Delhi,Delhi,Bronze,Free,2022-03-04,46,7,9794,1399,47,2025-11-14,Medium,Website,1,9,Promoter,No
+CU3139,Tanvi Pillai,Female,22,18-24,Pune,Maharashtra,Silver,Free,2025-05-02,8,8,18054,2257,111,2025-09-11,Low,Website,2,8,Passive,Yes
+CU3140,Karan Agarwal,Male,50,45-54,Mumbai,Maharashtra,Bronze,Annual,2025-11-01,2,4,5174,1294,70,2025-10-22,High,Mobile App,2,7,Passive,Yes
+CU3141,Aadhya Shah,Female,40,35-44,Ahmedabad,Gujarat,Silver,Free,2023-01-02,36,7,13763,1966,273,2025-04-02,Low,Store,5,5,Detractor,No
+CU3142,Pooja Khan,Female,45,45-54,Mumbai,Maharashtra,Platinum,Monthly,2025-07-02,6,7,14948,2135,90,2025-10-02,Low,Mobile App,0,7,Passive,No
+CU3143,Simran Desai,Female,35,35-44,Mumbai,Maharashtra,Silver,Free,2024-09-01,16,15,27105,1807,58,2025-11-03,Low,Mobile App,2,7,Passive,Yes
+CU3144,Sandeep Kumar,Male,38,35-44,Chennai,Tamil Nadu,Silver,Free,2023-10-03,27,9,9193,1021,132,2025-08-21,High,Website,3,8,Passive,Yes
+CU3145,Karan Agarwal,Male,37,35-44,Kolkata,West Bengal,Bronze,Annual,2022-09-02,40,4,4180,1045,111,2025-09-11,Medium,Mobile App,2,6,Detractor,No
+CU3146,Sneha Bose,Female,40,35-44,Hyderabad,Telangana,Bronze,Monthly,2023-04-03,33,1,1784,1784,62,2025-10-30,Medium,Store,3,8,Passive,No
+CU3147,Vikram Reddy,Male,25,25-34,Kolkata,West Bengal,Silver,Monthly,2020-06-04,67,10,10722,1072,36,2025-11-25,Low,Website,2,7,Passive,No
+CU3148,Mohit Malhotra,Male,30,25-34,Bengaluru,Karnataka,Silver,Free,2020-06-04,67,7,12482,1783,244,2025-05-01,Medium,Mobile App,3,8,Passive,No
+CU3149,Meera Kapoor,Female,39,35-44,Mumbai,Maharashtra,Gold,Monthly,2022-01-02,48,10,10236,1024,158,2025-07-26,Low,Store,0,6,Detractor,Yes
+CU3150,Swati Mehta,Female,47,45-54,Jaipur,Rajasthan,Bronze,Monthly,2023-04-03,33,1,1095,1095,33,2025-11-28,Low,Store,1,8,Passive,Yes
+CU3151,Ananya Patel,Female,41,35-44,Kolkata,West Bengal,Gold,Monthly,2024-09-01,16,7,12581,1797,52,2025-11-09,Medium,Website,0,5,Detractor,No
+CU3152,Nisha Pillai,Female,35,35-44,Mumbai,Maharashtra,Silver,Free,2022-06-03,43,11,16885,1535,72,2025-10-20,High,Store,1,8,Passive,No
+CU3153,Nikhil Pillai,Male,45,45-54,Kolkata,West Bengal,Platinum,Monthly,2022-05-04,44,9,22388,2488,168,2025-07-16,Low,Website,4,4,Detractor,Yes
+CU3154,Rahul Khan,Male,37,35-44,Chennai,Tamil Nadu,Silver,Annual,2022-02-02,47,17,37908,2230,71,2025-10-21,Low,Website,1,6,Detractor,No
+CU3155,Harsh Shah,Male,39,35-44,Pune,Maharashtra,Bronze,Annual,2025-10-01,3,5,4877,975,30,2025-12-01,Low,Mobile App,3,9,Promoter,No
+CU3156,Nikhil Desai,Male,21,18-24,Mumbai,Maharashtra,Bronze,Free,2021-03-04,58,2,3811,1906,118,2025-09-04,Medium,Mobile App,2,5,Detractor,Yes
+CU3157,Sandeep Joshi,Male,53,45-54,Chennai,Tamil Nadu,Bronze,Free,2021-11-02,50,2,1250,625,252,2025-04-23,Low,Website,1,5,Detractor,Yes
+CU3158,Isha Banerjee,Female,27,25-34,Pune,Maharashtra,Platinum,Annual,2021-02-02,59,5,8091,1618,10,2025-12-21,High,Website,4,5,Detractor,No
+CU3159,Isha Verma,Female,21,18-24,Kolkata,West Bengal,Bronze,Annual,2020-04-04,69,6,4051,675,62,2025-10-30,Low,Website,0,8,Passive,No
+CU3160,Arjun Shah,Male,31,25-34,Mumbai,Maharashtra,Silver,Free,2021-12-03,49,11,25533,2321,14,2025-12-17,Medium,Mobile App,1,5,Detractor,No
+CU3161,Swati Bose,Female,31,25-34,Hyderabad,Telangana,Silver,Free,2021-11-02,50,9,7569,841,71,2025-10-21,High,Website,0,4,Detractor,Yes
+CU3162,Amit Joshi,Male,27,25-34,Kolkata,West Bengal,Platinum,Monthly,2024-02-01,23,8,31412,3926,71,2025-10-21,Medium,Mobile App,3,6,Detractor,No
+CU3163,Nikhil Shah,Male,43,35-44,Bengaluru,Karnataka,Bronze,Annual,2024-11-01,14,2,1590,795,275,2025-03-31,Low,Store,5,7,Passive,Yes
+CU3164,Shreya Sharma,Female,40,35-44,Ahmedabad,Gujarat,Gold,Free,2022-06-03,43,12,30929,2577,71,2025-10-21,Medium,Website,2,5,Detractor,Yes
+CU3165,Aarav Desai,Male,39,35-44,Ahmedabad,Gujarat,Gold,Free,2024-02-01,23,15,39915,2661,34,2025-11-27,Low,Mobile App,1,2,Detractor,Yes
+CU3166,Kritika Nair,Female,35,35-44,Chennai,Tamil Nadu,Bronze,Annual,2025-05-02,8,2,3547,1774,129,2025-08-24,Medium,Mobile App,1,7,Passive,No
+CU3167,Mohit Joshi,Male,30,25-34,Kolkata,West Bengal,Silver,Free,2022-02-02,47,14,11056,790,42,2025-11-19,Low,Store,4,8,Passive,Yes
+CU3168,Aadhya Reddy,Female,42,35-44,Mumbai,Maharashtra,Bronze,Annual,2022-09-02,40,3,4922,1641,260,2025-04-15,Medium,Website,1,9,Promoter,No
+CU3169,Pooja Khan,Female,21,18-24,Lucknow,Uttar Pradesh,Gold,Monthly,2024-08-02,17,14,26615,1901,149,2025-08-04,Medium,Mobile App,2,8,Passive,No
+CU3170,Aadhya Joshi,Female,40,35-44,Lucknow,Uttar Pradesh,Gold,Free,2024-02-01,23,9,11067,1230,45,2025-11-16,Low,Mobile App,3,8,Passive,Yes
+CU3171,Rohan Desai,Male,35,35-44,Jaipur,Rajasthan,Silver,Annual,2024-10-01,15,10,13387,1339,50,2025-11-11,Medium,Website,0,9,Promoter,No
+CU3172,Vivaan Mehta,Male,20,18-24,Jaipur,Rajasthan,Silver,Annual,2020-08-03,65,7,7081,1012,59,2025-11-02,Medium,Website,3,9,Promoter,No
+CU3173,Pooja Gupta,Female,35,35-44,Ahmedabad,Gujarat,Bronze,Annual,2021-06-03,55,1,1157,1157,58,2025-11-03,Medium,Website,0,7,Passive,No
+CU3174,Deepak Sharma,Male,53,45-54,Jaipur,Rajasthan,Gold,Monthly,2022-09-02,40,13,34553,2658,68,2025-10-24,Medium,Store,2,8,Passive,No
+CU3175,Amit Malhotra,Male,22,18-24,Chennai,Tamil Nadu,Silver,Free,2025-10-01,3,9,7511,835,166,2025-07-18,Medium,Website,2,5,Detractor,Yes
+CU3176,Ankit Kapoor,Male,38,35-44,Ahmedabad,Gujarat,Bronze,Annual,2024-03-03,22,2,1953,976,35,2025-11-26,Medium,Store,1,7,Passive,No
+CU3177,Kunal Joshi,Male,38,35-44,Bengaluru,Karnataka,Silver,Monthly,2025-01-01,12,9,14724,1636,94,2025-09-28,High,Mobile App,2,10,Promoter,Yes
+CU3178,Harsh Das,Male,34,25-34,Delhi,Delhi,Bronze,Monthly,2023-06-03,31,4,2640,660,32,2025-11-29,Medium,Store,2,8,Passive,Yes
+CU3179,Rohan Banerjee,Male,31,25-34,Mumbai,Maharashtra,Silver,Monthly,2021-03-04,58,9,18145,2016,53,2025-11-08,Low,Website,2,7,Passive,No
+CU3180,Nikhil Kapoor,Male,48,45-54,Jaipur,Rajasthan,Silver,Free,2020-12-03,61,10,20502,2050,54,2025-11-07,Medium,Website,1,3,Detractor,No
+CU3181,Deepak Malhotra,Male,45,45-54,Jaipur,Rajasthan,Silver,Annual,2021-11-02,50,15,14550,970,59,2025-11-02,Medium,Mobile App,3,9,Promoter,No
+CU3182,Pooja Das,Female,40,35-44,Hyderabad,Telangana,Gold,Free,2025-03-02,10,8,14836,1854,100,2025-09-22,Medium,Website,1,10,Promoter,Yes
+CU3183,Kunal Pillai,Male,48,45-54,Bengaluru,Karnataka,Silver,Annual,2025-11-01,2,18,15974,887,30,2025-12-01,Medium,Mobile App,3,8,Passive,No
+CU3184,Rahul Verma,Male,29,25-34,Delhi,Delhi,Silver,Free,2023-09-02,28,15,20929,1395,29,2025-12-02,High,Store,1,9,Promoter,Yes
+CU3185,Anjali Agarwal,Female,28,25-34,Ahmedabad,Gujarat,Silver,Annual,2023-06-03,31,16,30803,1925,104,2025-09-18,Low,Mobile App,3,10,Promoter,No
+CU3186,Mohit Kapoor,Male,42,35-44,Jaipur,Rajasthan,Silver,Free,2021-02-02,59,17,40142,2361,77,2025-10-15,Medium,Store,3,8,Passive,No
+CU3187,Diya Desai,Female,27,25-34,Chennai,Tamil Nadu,Bronze,Free,2025-04-02,9,2,1412,706,82,2025-10-10,Medium,Mobile App,5,6,Detractor,Yes
+CU3188,Sandeep Malhotra,Male,35,35-44,Delhi,Delhi,Bronze,Annual,2020-04-04,69,1,813,813,11,2025-12-20,High,Mobile App,4,8,Passive,No
+CU3189,Divya Desai,Female,20,18-24,Chennai,Tamil Nadu,Silver,Annual,2025-12-01,1,4,6366,1592,116,2025-09-06,Medium,Mobile App,1,5,Detractor,Yes
+CU3190,Deepak Agarwal,Male,49,45-54,Pune,Maharashtra,Silver,Free,2023-06-03,31,13,12964,997,89,2025-10-03,Medium,Mobile App,0,8,Passive,No
+CU3191,Harsh Kumar,Male,25,25-34,Bengaluru,Karnataka,Bronze,Monthly,2020-08-03,65,2,2968,1484,25,2025-12-06,Low,Website,1,6,Detractor,No
+CU3192,Vivaan Chopra,Male,43,35-44,Hyderabad,Telangana,Gold,Monthly,2021-02-02,59,12,35801,2983,61,2025-10-31,Medium,Mobile App,4,10,Promoter,No
+CU3193,Sneha Agarwal,Female,43,35-44,Delhi,Delhi,Bronze,Monthly,2021-11-02,50,7,10091,1442,197,2025-06-17,Low,Mobile App,2,4,Detractor,No
+CU3194,Kavya Agarwal,Female,29,25-34,Pune,Maharashtra,Bronze,Free,2024-10-01,15,3,1895,632,107,2025-09-15,Medium,Website,0,8,Passive,No
+CU3195,Kavya Nair,Female,28,25-34,Chennai,Tamil Nadu,Bronze,Annual,2021-03-04,58,1,835,835,179,2025-07-05,Medium,Mobile App,3,9,Promoter,No
+CU3196,Suresh Iyer,Male,26,25-34,Delhi,Delhi,Bronze,Annual,2022-04-03,45,2,2925,1462,45,2025-11-16,Medium,Mobile App,3,5,Detractor,No
+CU3197,Diya Desai,Female,28,25-34,Delhi,Delhi,Bronze,Monthly,2022-03-04,46,2,2932,1466,101,2025-09-21,Low,Store,2,8,Passive,No
+CU3198,Ravi Singh,Male,30,25-34,Kolkata,West Bengal,Bronze,Monthly,2022-06-03,43,3,1788,596,215,2025-05-30,Low,Store,1,9,Promoter,No
+CU3199,Arjun Desai,Male,34,25-34,Jaipur,Rajasthan,Silver,Annual,2020-08-03,65,9,17497,1944,71,2025-10-21,High,Mobile App,3,8,Passive,Yes
+CU3200,Anjali Yadav,Female,36,35-44,Mumbai,Maharashtra,Bronze,Free,2021-07-04,54,1,1034,1034,80,2025-10-12,Medium,Mobile App,2,7,Passive,No
+CU3201,Priya Bose,Female,23,18-24,Chennai,Tamil Nadu,Bronze,Free,2023-06-03,31,3,3895,1298,89,2025-10-03,Medium,Mobile App,2,8,Passive,No
+CU3202,Aarav Yadav,Male,30,25-34,Bengaluru,Karnataka,Bronze,Annual,2025-01-01,12,7,10562,1509,64,2025-10-28,High,Mobile App,3,5,Detractor,No
+CU3203,Nisha Iyer,Female,27,25-34,Bengaluru,Karnataka,Bronze,Monthly,2022-05-04,44,2,3190,1595,152,2025-08-01,Low,Website,3,6,Detractor,No
+CU3204,Mohit Sharma,Male,32,25-34,Lucknow,Uttar Pradesh,Bronze,Annual,2020-06-04,67,1,1386,1386,57,2025-11-04,Medium,Mobile App,4,7,Passive,No
+CU3205,Pooja Kumar,Female,35,35-44,Chennai,Tamil Nadu,Gold,Free,2024-01-02,24,10,29033,2903,20,2025-12-11,Medium,Mobile App,4,7,Passive,Yes
+CU3206,Ananya Nair,Female,31,25-34,Chennai,Tamil Nadu,Gold,Monthly,2025-12-01,1,12,32288,2691,173,2025-07-11,Low,Store,2,10,Promoter,No
+CU3207,Nisha Khan,Female,42,35-44,Delhi,Delhi,Gold,Annual,2023-08-03,29,11,25954,2359,175,2025-07-09,Low,Website,3,9,Promoter,No
+CU3208,Harsh Bose,Male,38,35-44,Ahmedabad,Gujarat,Bronze,Free,2020-02-03,71,4,4006,1002,42,2025-11-19,Medium,Mobile App,0,8,Passive,No
+CU3209,Manish Gupta,Male,28,25-34,Delhi,Delhi,Gold,Annual,2024-06-02,19,17,47498,2794,143,2025-08-10,High,Store,1,8,Passive,No
+CU3210,Nikhil Desai,Male,25,25-34,Ahmedabad,Gujarat,Silver,Annual,2023-01-02,36,10,12998,1300,146,2025-08-07,High,Website,2,10,Promoter,No
+CU3211,Anjali Reddy,Female,35,35-44,Lucknow,Uttar Pradesh,Silver,Free,2025-10-01,3,9,14437,1604,99,2025-09-23,High,Store,2,7,Passive,Yes
+CU3212,Meera Khan,Female,26,25-34,Bengaluru,Karnataka,Silver,Annual,2022-09-02,40,10,20045,2004,27,2025-12-04,Low,Website,0,7,Passive,No
+CU3213,Riya Shah,Female,38,35-44,Kolkata,West Bengal,Silver,Annual,2025-06-02,7,4,3019,755,283,2025-03-23,Medium,Mobile App,4,7,Passive,No
+CU3214,Swati Patel,Female,43,35-44,Chennai,Tamil Nadu,Gold,Monthly,2021-04-04,57,13,18215,1401,83,2025-10-09,Medium,Mobile App,4,4,Detractor,Yes
+CU3215,Aadhya Khan,Female,37,35-44,Delhi,Delhi,Bronze,Annual,2025-01-01,12,2,2377,1188,95,2025-09-27,Medium,Mobile App,0,7,Passive,No
+CU3216,Divya Gupta,Female,23,18-24,Lucknow,Uttar Pradesh,Bronze,Free,2024-04-02,21,2,2563,1282,29,2025-12-02,Medium,Website,3,7,Passive,No
+CU3217,Kunal Khan,Male,45,45-54,Hyderabad,Telangana,Bronze,Monthly,2022-04-03,45,3,5716,1905,43,2025-11-18,Medium,Website,1,4,Detractor,Yes
+CU3218,Nisha Gupta,Female,24,18-24,Kolkata,West Bengal,Gold,Free,2022-03-04,46,8,20200,2525,19,2025-12-12,Low,Website,2,9,Promoter,No
+CU3219,Shreya Kumar,Female,52,45-54,Lucknow,Uttar Pradesh,Silver,Monthly,2023-11-02,26,3,7165,2388,41,2025-11-20,Low,Website,2,8,Passive,No
+CU3220,Priya Malhotra,Female,32,25-34,Chennai,Tamil Nadu,Silver,Monthly,2020-09-03,64,12,19764,1647,101,2025-09-21,High,Mobile App,2,7,Passive,No
+CU3221,Vivaan Sharma,Male,40,35-44,Jaipur,Rajasthan,Silver,Monthly,2025-06-02,7,9,14814,1646,50,2025-11-11,Medium,Mobile App,0,8,Passive,No
+CU3222,Amit Das,Male,34,25-34,Jaipur,Rajasthan,Gold,Annual,2022-02-02,47,13,20923,1609,46,2025-11-15,Low,Website,4,9,Promoter,No
+CU3223,Nikhil Shah,Male,28,25-34,Bengaluru,Karnataka,Silver,Free,2023-01-02,36,12,15358,1280,70,2025-10-22,Medium,Mobile App,1,8,Passive,No
+CU3224,Arjun Mehta,Male,27,25-34,Delhi,Delhi,Silver,Monthly,2025-01-31,11,8,8346,1043,45,2025-11-16,High,Mobile App,3,5,Detractor,Yes
+CU3225,Nikhil Gupta,Male,28,25-34,Kolkata,West Bengal,Bronze,Monthly,2024-02-01,23,4,3464,866,149,2025-08-04,High,Mobile App,4,9,Promoter,Yes
+CU3226,Shreya Reddy,Female,20,18-24,Jaipur,Rajasthan,Bronze,Free,2020-08-03,65,8,13125,1641,143,2025-08-10,High,Website,1,7,Passive,Yes
+CU3227,Nisha Malhotra,Female,31,25-34,Pune,Maharashtra,Silver,Free,2025-03-02,10,12,20193,1683,96,2025-09-26,Medium,Mobile App,2,7,Passive,Yes
+CU3228,Divya Desai,Female,19,18-24,Lucknow,Uttar Pradesh,Silver,Free,2024-04-02,21,10,7531,753,74,2025-10-18,Medium,Mobile App,1,10,Promoter,No
+CU3229,Meera Gupta,Female,27,25-34,Hyderabad,Telangana,Silver,Free,2024-06-02,19,12,15556,1296,302,2025-03-04,Medium,Mobile App,5,6,Detractor,Yes
+CU3230,Preeti Verma,Female,34,25-34,Lucknow,Uttar Pradesh,Gold,Annual,2024-09-01,16,9,10683,1187,20,2025-12-11,High,Website,2,8,Passive,No
+CU3231,Neha Reddy,Female,45,45-54,Ahmedabad,Gujarat,Bronze,Annual,2024-03-03,22,1,1081,1081,62,2025-10-30,Low,Website,1,7,Passive,No
+CU3232,Priya Mehta,Female,44,35-44,Lucknow,Uttar Pradesh,Bronze,Monthly,2020-11-03,62,2,1661,830,21,2025-12-10,Medium,Mobile App,3,4,Detractor,No
+CU3233,Karan Bose,Male,20,18-24,Mumbai,Maharashtra,Gold,Free,2024-03-03,22,13,39215,3017,91,2025-10-01,Low,Website,4,8,Passive,Yes
+CU3234,Simran Gupta,Female,29,25-34,Delhi,Delhi,Gold,Free,2020-07-04,66,10,25897,2590,65,2025-10-27,Low,Website,1,6,Detractor,Yes
+CU3235,Simran Kumar,Female,62,55+,Ahmedabad,Gujarat,Bronze,Annual,2024-02-01,23,7,12186,1741,77,2025-10-15,High,Mobile App,2,8,Passive,No
+CU3236,Karan Bose,Male,27,25-34,Ahmedabad,Gujarat,Silver,Annual,2023-03-04,34,16,37747,2359,58,2025-11-03,High,Store,0,10,Promoter,No
+CU3237,Sneha Bose,Female,49,45-54,Jaipur,Rajasthan,Silver,Annual,2023-05-04,32,13,20569,1582,40,2025-11-21,High,Store,2,5,Detractor,Yes
+CU3238,Anjali Khan,Female,42,35-44,Pune,Maharashtra,Silver,Free,2021-06-03,55,10,22317,2232,46,2025-11-15,Medium,Mobile App,3,8,Passive,Yes
+CU3239,Riya Bose,Female,42,35-44,Jaipur,Rajasthan,Bronze,Free,2022-05-04,44,3,4597,1532,53,2025-11-08,High,Website,3,7,Passive,No
+CU3240,Kritika Patel,Female,49,45-54,Pune,Maharashtra,Silver,Annual,2021-09-03,52,9,17990,1999,69,2025-10-23,Low,Store,1,7,Passive,No
+CU3241,Ankit Malhotra,Male,39,35-44,Ahmedabad,Gujarat,Bronze,Monthly,2022-10-03,39,4,5135,1284,76,2025-10-16,Low,Website,2,4,Detractor,Yes
+CU3242,Deepak Banerjee,Male,39,35-44,Hyderabad,Telangana,Platinum,Monthly,2024-04-02,21,11,38961,3542,20,2025-12-11,Low,Mobile App,3,5,Detractor,Yes
+CU3243,Anjali Nair,Female,22,18-24,Delhi,Delhi,Bronze,Annual,2022-03-04,46,3,4981,1660,28,2025-12-03,Low,Mobile App,2,6,Detractor,No
+CU3244,Aditya Joshi,Male,41,35-44,Jaipur,Rajasthan,Platinum,Annual,2024-09-01,16,21,82165,3913,67,2025-10-25,Medium,Mobile App,2,3,Detractor,Yes
+CU3245,Nikhil Gupta,Male,35,35-44,Delhi,Delhi,Bronze,Annual,2025-08-01,5,3,1701,567,45,2025-11-16,Low,Store,2,6,Detractor,Yes
+CU3246,Ravi Gupta,Male,27,25-34,Bengaluru,Karnataka,Silver,Monthly,2024-08-02,17,13,18691,1438,30,2025-12-01,High,Mobile App,1,7,Passive,No
+CU3247,Neha Verma,Female,29,25-34,Hyderabad,Telangana,Gold,Monthly,2022-03-04,46,14,29435,2102,75,2025-10-17,Low,Store,1,4,Detractor,Yes
+CU3248,Diya Reddy,Female,61,55+,Delhi,Delhi,Silver,Monthly,2024-05-02,20,13,17694,1361,171,2025-07-13,Medium,Store,0,5,Detractor,Yes
+CU3249,Pooja Malhotra,Female,49,45-54,Pune,Maharashtra,Bronze,Annual,2025-06-02,7,1,1013,1013,130,2025-08-23,Medium,Mobile App,6,5,Detractor,No
+CU3250,Tanvi Yadav,Female,44,35-44,Lucknow,Uttar Pradesh,Platinum,Free,2023-08-03,29,11,38893,3536,87,2025-10-05,Low,Store,3,8,Passive,Yes
+CU3251,Kritika Desai,Female,31,25-34,Bengaluru,Karnataka,Bronze,Free,2025-01-31,11,1,1398,1398,86,2025-10-06,High,Website,4,5,Detractor,No
+CU3252,Vivaan Das,Male,18,18-24,Kolkata,West Bengal,Bronze,Monthly,2024-02-01,23,1,1466,1466,44,2025-11-17,High,Website,1,8,Passive,No
+CU3253,Isha Kapoor,Female,32,25-34,Ahmedabad,Gujarat,Silver,Monthly,2020-03-04,70,15,29305,1954,36,2025-11-25,Medium,Store,2,7,Passive,No
+CU3254,Deepak Joshi,Male,32,25-34,Jaipur,Rajasthan,Gold,Annual,2022-09-02,40,9,13195,1466,93,2025-09-29,High,Store,3,9,Promoter,No
+CU3255,Kunal Shah,Male,33,25-34,Bengaluru,Karnataka,Silver,Annual,2021-08-03,53,14,24820,1773,30,2025-12-01,Medium,Mobile App,2,9,Promoter,No
+CU3256,Sneha Chopra,Female,33,25-34,Ahmedabad,Gujarat,Silver,Monthly,2024-04-02,21,8,6449,806,67,2025-10-25,Medium,Mobile App,5,6,Detractor,Yes
+CU3257,Swati Kumar,Female,38,35-44,Lucknow,Uttar Pradesh,Gold,Free,2021-01-02,60,16,17822,1114,97,2025-09-25,High,Store,1,6,Detractor,No
+CU3258,Isha Singh,Female,39,35-44,Kolkata,West Bengal,Bronze,Annual,2024-11-01,14,3,3577,1192,98,2025-09-24,Low,Website,2,8,Passive,No
+CU3259,Ankit Banerjee,Male,37,35-44,Kolkata,West Bengal,Silver,Annual,2022-08-03,41,6,6073,1012,64,2025-10-28,High,Store,4,8,Passive,No
+CU3260,Aadhya Shah,Female,18,18-24,Ahmedabad,Gujarat,Gold,Annual,2021-09-03,52,10,17860,1786,70,2025-10-22,Medium,Store,3,8,Passive,No
+CU3261,Pooja Bose,Female,41,35-44,Jaipur,Rajasthan,Silver,Monthly,2020-04-04,69,8,8718,1090,72,2025-10-20,Low,Mobile App,4,5,Detractor,No
+CU3262,Aditya Khan,Male,40,35-44,Lucknow,Uttar Pradesh,Gold,Free,2021-09-03,52,14,21955,1568,143,2025-08-10,Medium,Mobile App,3,8,Passive,Yes
+CU3263,Nikhil Sharma,Male,37,35-44,Chennai,Tamil Nadu,Silver,Monthly,2020-05-04,68,8,13061,1633,388,2024-12-08,High,Mobile App,2,10,Promoter,No
+CU3264,Preeti Chopra,Female,37,35-44,Hyderabad,Telangana,Gold,Free,2025-04-02,9,16,38614,2413,28,2025-12-03,Medium,Store,1,9,Promoter,No
+CU3265,Kritika Yadav,Female,43,35-44,Kolkata,West Bengal,Bronze,Free,2023-05-04,32,4,4961,1240,95,2025-09-27,Low,Store,3,7,Passive,Yes
+CU3266,Deepak Patel,Male,29,25-34,Lucknow,Uttar Pradesh,Platinum,Free,2023-11-02,26,11,43930,3994,31,2025-11-30,High,Mobile App,1,10,Promoter,No
+CU3267,Aditya Malhotra,Male,31,25-34,Hyderabad,Telangana,Bronze,Annual,2022-06-03,43,5,2965,593,22,2025-12-09,Medium,Website,0,7,Passive,Yes
+CU3268,Aarav Joshi,Male,49,45-54,Jaipur,Rajasthan,Bronze,Monthly,2024-01-02,24,3,3102,1034,7,2025-12-24,Low,Mobile App,3,7,Passive,No
+CU3269,Diya Banerjee,Female,41,35-44,Hyderabad,Telangana,Silver,Monthly,2025-12-01,1,10,8400,840,73,2025-10-19,Medium,Mobile App,3,6,Detractor,Yes
+CU3270,Rohan Kapoor,Male,54,45-54,Chennai,Tamil Nadu,Silver,Free,2025-11-01,2,13,17477,1344,45,2025-11-16,Low,Store,3,10,Promoter,No
+CU3271,Mohit Bose,Male,31,25-34,Hyderabad,Telangana,Gold,Annual,2022-03-04,46,16,31110,1944,54,2025-11-07,Low,Store,2,7,Passive,No
+CU3272,Kritika Banerjee,Female,44,35-44,Delhi,Delhi,Silver,Annual,2020-12-03,61,10,19845,1984,54,2025-11-07,Low,Store,1,7,Passive,No
+CU3273,Tanvi Das,Female,38,35-44,Delhi,Delhi,Bronze,Free,2020-02-03,71,1,954,954,104,2025-09-18,High,Mobile App,2,6,Detractor,No
+CU3274,Preeti Reddy,Female,48,45-54,Jaipur,Rajasthan,Bronze,Free,2023-04-03,33,2,1643,822,133,2025-08-20,Low,Website,1,9,Promoter,No
+CU3275,Preeti Chopra,Female,45,45-54,Jaipur,Rajasthan,Gold,Monthly,2022-08-03,41,12,36186,3016,197,2025-06-17,High,Website,6,4,Detractor,Yes
+CU3276,Suresh Sharma,Male,18,18-24,Delhi,Delhi,Bronze,Annual,2024-09-01,16,4,2752,688,31,2025-11-30,Medium,Website,2,10,Promoter,Yes
+CU3277,Rohan Mehta,Male,22,18-24,Pune,Maharashtra,Silver,Monthly,2024-04-02,21,11,11226,1021,37,2025-11-24,Low,Mobile App,1,4,Detractor,No
+CU3278,Amit Kapoor,Male,46,45-54,Pune,Maharashtra,Silver,Monthly,2025-06-02,7,9,18915,2102,145,2025-08-08,High,Mobile App,1,10,Promoter,No
+CU3279,Nikhil Khan,Male,20,18-24,Bengaluru,Karnataka,Gold,Monthly,2020-02-03,71,14,17862,1276,89,2025-10-03,Low,Mobile App,2,10,Promoter,No
+CU3280,Kritika Rao,Female,36,35-44,Kolkata,West Bengal,Bronze,Monthly,2024-12-01,13,4,3328,832,89,2025-10-03,Low,Mobile App,4,8,Passive,Yes
+CU3281,Nikhil Reddy,Male,32,25-34,Kolkata,West Bengal,Bronze,Annual,2021-06-03,55,3,4930,1643,48,2025-11-13,Medium,Store,2,5,Detractor,No
+CU3282,Amit Das,Male,31,25-34,Chennai,Tamil Nadu,Bronze,Monthly,2023-02-01,35,1,1690,1690,103,2025-09-19,Medium,Mobile App,1,7,Passive,No
+CU3283,Aadhya Agarwal,Female,43,35-44,Delhi,Delhi,Platinum,Annual,2021-12-03,49,11,30348,2759,157,2025-07-27,Low,Website,1,7,Passive,No
+CU3284,Pooja Sharma,Female,41,35-44,Mumbai,Maharashtra,Gold,Free,2020-07-04,66,16,45348,2834,72,2025-10-20,High,Store,2,6,Detractor,Yes
+CU3285,Swati Nair,Female,23,18-24,Ahmedabad,Gujarat,Gold,Monthly,2020-06-04,67,9,14372,1597,36,2025-11-25,Medium,Mobile App,2,6,Detractor,No
+CU3286,Nikhil Das,Male,41,35-44,Ahmedabad,Gujarat,Bronze,Monthly,2025-11-01,2,4,6124,1531,266,2025-04-09,High,Mobile App,3,8,Passive,Yes
+CU3287,Isha Desai,Female,29,25-34,Kolkata,West Bengal,Bronze,Monthly,2023-07-03,30,2,3678,1839,57,2025-11-04,Medium,Website,2,5,Detractor,Yes
+CU3288,Divya Sharma,Female,48,45-54,Hyderabad,Telangana,Gold,Monthly,2020-02-03,71,6,17463,2910,102,2025-09-20,Medium,Store,3,9,Promoter,No
+CU3289,Vivaan Kumar,Male,33,25-34,Chennai,Tamil Nadu,Bronze,Free,2025-10-01,3,3,5383,1794,196,2025-06-18,Low,Mobile App,2,6,Detractor,Yes
+CU3290,Swati Reddy,Female,20,18-24,Chennai,Tamil Nadu,Silver,Annual,2022-01-02,48,13,19727,1517,126,2025-08-27,Low,Mobile App,3,5,Detractor,No
+CU3291,Divya Reddy,Female,35,35-44,Delhi,Delhi,Bronze,Annual,2023-07-03,30,1,1100,1100,71,2025-10-21,High,Mobile App,1,10,Promoter,No
+CU3292,Kritika Kapoor,Female,34,25-34,Pune,Maharashtra,Bronze,Monthly,2022-03-04,46,2,1206,603,37,2025-11-24,Medium,Mobile App,5,10,Promoter,No
+CU3293,Nisha Shah,Female,39,35-44,Lucknow,Uttar Pradesh,Silver,Free,2025-09-01,4,11,9909,901,59,2025-11-02,Medium,Website,1,6,Detractor,Yes
+CU3294,Sneha Banerjee,Female,42,35-44,Lucknow,Uttar Pradesh,Silver,Free,2020-02-03,71,12,12096,1008,16,2025-12-15,Medium,Mobile App,3,6,Detractor,Yes
+CU3295,Sneha Yadav,Female,39,35-44,Jaipur,Rajasthan,Silver,Free,2022-08-03,41,3,5542,1847,189,2025-06-25,Low,Website,4,4,Detractor,Yes
+CU3296,Nisha Patel,Female,44,35-44,Chennai,Tamil Nadu,Bronze,Annual,2023-08-03,29,4,4887,1222,44,2025-11-17,Medium,Website,3,4,Detractor,Yes
+CU3297,Rahul Agarwal,Male,24,18-24,Mumbai,Maharashtra,Bronze,Monthly,2020-04-04,69,3,2787,929,156,2025-07-28,Medium,Website,2,8,Passive,No
+CU3298,Ankit Yadav,Male,47,45-54,Delhi,Delhi,Gold,Annual,2024-05-02,20,14,22332,1595,66,2025-10-26,Low,Mobile App,2,7,Passive,No
+CU3299,Shreya Mehta,Female,32,25-34,Jaipur,Rajasthan,Bronze,Annual,2023-08-03,29,2,3108,1554,55,2025-11-06,Low,Store,0,4,Detractor,No
+CU3300,Isha Chopra,Female,33,25-34,Bengaluru,Karnataka,Gold,Monthly,2023-05-04,32,9,21250,2361,70,2025-10-22,Low,Website,0,6,Detractor,No
+CU3301,Ankit Agarwal,Male,39,35-44,Kolkata,West Bengal,Bronze,Monthly,2021-10-03,51,2,2712,1356,51,2025-11-10,Low,Store,4,6,Detractor,Yes
+CU3302,Ananya Joshi,Female,27,25-34,Pune,Maharashtra,Bronze,Annual,2025-12-01,1,3,4488,1496,104,2025-09-18,Medium,Store,0,8,Passive,No
+CU3303,Kritika Nair,Female,49,45-54,Kolkata,West Bengal,Bronze,Free,2025-04-02,9,4,3157,789,88,2025-10-04,Medium,Store,0,7,Passive,Yes
+CU3304,Shreya Patel,Female,37,35-44,Bengaluru,Karnataka,Silver,Monthly,2021-03-04,58,8,17222,2153,55,2025-11-06,Medium,Mobile App,1,10,Promoter,No
+CU3305,Nikhil Verma,Male,28,25-34,Mumbai,Maharashtra,Silver,Free,2021-10-03,51,13,26627,2048,68,2025-10-24,Low,Mobile App,0,6,Detractor,No
+CU3306,Preeti Das,Female,35,35-44,Ahmedabad,Gujarat,Bronze,Free,2024-06-02,19,3,5753,1918,319,2025-02-15,Low,Website,1,6,Detractor,Yes
+CU3307,Swati Kumar,Female,49,45-54,Ahmedabad,Gujarat,Silver,Free,2024-06-02,19,9,17594,1955,70,2025-10-22,High,Mobile App,4,9,Promoter,Yes
+CU3308,Kritika Agarwal,Female,38,35-44,Ahmedabad,Gujarat,Bronze,Free,2021-12-03,49,3,4964,1655,37,2025-11-24,Low,Mobile App,1,4,Detractor,Yes
+CU3309,Shreya Rao,Female,41,35-44,Lucknow,Uttar Pradesh,Bronze,Free,2021-03-04,58,4,4672,1168,41,2025-11-20,Medium,Mobile App,0,4,Detractor,Yes
+CU3310,Karan Rao,Male,45,45-54,Hyderabad,Telangana,Gold,Monthly,2025-12-01,1,11,27624,2511,92,2025-09-30,Low,Store,0,4,Detractor,No
+CU3311,Kunal Khan,Male,38,35-44,Kolkata,West Bengal,Platinum,Free,2021-03-04,58,12,42458,3538,93,2025-09-29,Medium,Website,1,7,Passive,Yes
+CU3312,Aditya Reddy,Male,36,35-44,Delhi,Delhi,Bronze,Free,2022-11-02,38,4,6870,1718,67,2025-10-25,Medium,Website,4,10,Promoter,No
+CU3313,Karan Kumar,Male,35,35-44,Hyderabad,Telangana,Platinum,Monthly,2024-09-01,16,13,28488,2191,75,2025-10-17,Low,Store,2,7,Passive,Yes
+CU3314,Suresh Das,Male,44,35-44,Jaipur,Rajasthan,Bronze,Annual,2024-04-02,21,5,8353,1671,30,2025-12-01,High,Mobile App,2,6,Detractor,No
+CU3315,Preeti Sharma,Female,30,25-34,Pune,Maharashtra,Bronze,Monthly,2021-05-04,56,3,3019,1006,54,2025-11-07,Medium,Website,0,5,Detractor,Yes
+CU3316,Nisha Agarwal,Female,32,25-34,Lucknow,Uttar Pradesh,Bronze,Annual,2022-10-03,39,2,3731,1866,56,2025-11-05,Low,Mobile App,2,8,Passive,No
+CU3317,Ankit Yadav,Male,43,35-44,Bengaluru,Karnataka,Silver,Annual,2022-07-04,42,6,5812,969,127,2025-08-26,Medium,Store,1,5,Detractor,Yes
+CU3318,Vivaan Kumar,Male,48,45-54,Hyderabad,Telangana,Bronze,Monthly,2024-11-01,14,2,3054,1527,36,2025-11-25,Low,Mobile App,3,7,Passive,No
+CU3319,Yash Agarwal,Male,38,35-44,Bengaluru,Karnataka,Silver,Annual,2024-05-02,20,6,5942,990,52,2025-11-09,Medium,Mobile App,2,5,Detractor,No
+CU3320,Karan Reddy,Male,18,18-24,Mumbai,Maharashtra,Silver,Monthly,2021-06-03,55,9,6672,741,84,2025-10-08,Medium,Mobile App,1,7,Passive,Yes
+CU3321,Vivaan Agarwal,Male,28,25-34,Lucknow,Uttar Pradesh,Silver,Monthly,2025-10-01,3,11,18811,1710,99,2025-09-23,Medium,Website,1,8,Passive,Yes
+CU3322,Kunal Kumar,Male,46,45-54,Kolkata,West Bengal,Silver,Free,2021-03-04,58,18,19153,1064,52,2025-11-09,Medium,Website,1,6,Detractor,Yes
+CU3323,Diya Khan,Female,50,45-54,Chennai,Tamil Nadu,Platinum,Monthly,2023-07-03,30,16,64316,4020,194,2025-06-20,Medium,Store,2,4,Detractor,Yes
+CU3324,Sandeep Shah,Male,34,25-34,Delhi,Delhi,Bronze,Monthly,2024-12-01,13,5,5413,1083,94,2025-09-28,High,Website,3,4,Detractor,Yes
+CU3325,Nisha Joshi,Female,18,18-24,Delhi,Delhi,Gold,Monthly,2020-07-04,66,12,36326,3027,79,2025-10-13,Medium,Website,6,6,Detractor,No
+CU3326,Yash Sharma,Male,30,25-34,Hyderabad,Telangana,Bronze,Monthly,2024-02-01,23,5,4621,924,82,2025-10-10,Medium,Mobile App,1,9,Promoter,No
+CU3327,Vivaan Chopra,Male,37,35-44,Hyderabad,Telangana,Silver,Annual,2025-03-02,10,13,23014,1770,113,2025-09-09,High,Mobile App,2,5,Detractor,No
+CU3328,Meera Kumar,Female,18,18-24,Chennai,Tamil Nadu,Bronze,Free,2025-04-02,9,2,2400,1200,24,2025-12-07,High,Website,1,5,Detractor,Yes
+CU3329,Mohit Reddy,Male,23,18-24,Mumbai,Maharashtra,Silver,Free,2021-10-03,51,15,23631,1575,19,2025-12-12,High,Website,2,5,Detractor,No
+CU3330,Sneha Mehta,Female,36,35-44,Delhi,Delhi,Bronze,Free,2025-04-02,9,1,1806,1806,80,2025-10-12,High,Website,2,5,Detractor,Yes
+CU3331,Preeti Gupta,Female,36,35-44,Lucknow,Uttar Pradesh,Silver,Annual,2024-09-01,16,14,23022,1644,4,2025-12-27,High,Website,0,6,Detractor,No
+CU3332,Aditya Das,Male,37,35-44,Lucknow,Uttar Pradesh,Bronze,Free,2023-12-02,25,3,4225,1408,63,2025-10-29,Low,Mobile App,0,7,Passive,Yes
+CU3333,Diya Gupta,Female,55,55+,Delhi,Delhi,Bronze,Monthly,2024-06-02,19,7,13197,1885,79,2025-10-13,Medium,Mobile App,5,5,Detractor,Yes
+CU3334,Sandeep Shah,Male,43,35-44,Ahmedabad,Gujarat,Platinum,Free,2022-06-03,43,12,18509,1542,190,2025-06-24,High,Website,2,6,Detractor,No
+CU3335,Vivaan Yadav,Male,48,45-54,Delhi,Delhi,Silver,Monthly,2025-04-02,9,10,13606,1361,132,2025-08-21,Medium,Store,2,4,Detractor,No
+CU3336,Aarav Malhotra,Male,19,18-24,Chennai,Tamil Nadu,Silver,Monthly,2025-10-01,3,13,15839,1218,129,2025-08-24,Medium,Mobile App,8,7,Passive,Yes
+CU3337,Kavya Reddy,Female,34,25-34,Delhi,Delhi,Gold,Annual,2020-07-04,66,10,12372,1237,88,2025-10-04,Low,Store,4,5,Detractor,No
+CU3338,Priya Desai,Female,32,25-34,Chennai,Tamil Nadu,Gold,Monthly,2025-01-01,12,6,7504,1251,131,2025-08-22,High,Mobile App,2,7,Passive,Yes
+CU3339,Ravi Banerjee,Male,19,18-24,Hyderabad,Telangana,Gold,Annual,2024-07-02,18,16,20285,1268,19,2025-12-12,Medium,Mobile App,6,6,Detractor,No
+CU3340,Tanvi Kapoor,Female,33,25-34,Hyderabad,Telangana,Bronze,Monthly,2024-06-02,19,4,5960,1490,41,2025-11-20,Low,Mobile App,3,10,Promoter,No
+CU3341,Shreya Verma,Female,34,25-34,Lucknow,Uttar Pradesh,Silver,Monthly,2025-01-01,12,9,11717,1302,155,2025-07-29,Medium,Website,2,5,Detractor,Yes
+CU3342,Kunal Rao,Male,53,45-54,Kolkata,West Bengal,Silver,Monthly,2024-12-01,13,12,21665,1805,153,2025-07-31,Low,Website,2,7,Passive,Yes
+CU3343,Amit Nair,Male,51,45-54,Hyderabad,Telangana,Bronze,Free,2022-09-02,40,3,5430,1810,63,2025-10-29,Medium,Mobile App,1,10,Promoter,No
+CU3344,Simran Khan,Female,32,25-34,Delhi,Delhi,Platinum,Annual,2025-11-01,2,10,31767,3177,193,2025-06-21,Medium,Store,0,6,Detractor,Yes
+CU3345,Kritika Bose,Female,50,45-54,Bengaluru,Karnataka,Silver,Monthly,2024-07-02,18,5,9380,1876,60,2025-11-01,Medium,Mobile App,0,8,Passive,No
+CU3346,Yash Sharma,Male,46,45-54,Delhi,Delhi,Bronze,Free,2020-09-03,64,1,921,921,43,2025-11-18,Medium,Mobile App,2,9,Promoter,Yes
+CU3347,Yash Gupta,Male,31,25-34,Chennai,Tamil Nadu,Bronze,Annual,2021-01-02,60,3,4684,1561,34,2025-11-27,Low,Mobile App,2,5,Detractor,No
+CU3348,Suresh Agarwal,Male,56,55+,Mumbai,Maharashtra,Bronze,Monthly,2022-04-03,45,7,4069,581,97,2025-09-25,Low,Store,1,9,Promoter,No
+CU3349,Kavya Desai,Female,41,35-44,Kolkata,West Bengal,Platinum,Annual,2023-09-02,28,11,19058,1733,50,2025-11-11,Low,Website,2,7,Passive,No
+CU3350,Neha Iyer,Female,30,25-34,Kolkata,West Bengal,Gold,Monthly,2024-02-01,23,10,15838,1584,31,2025-11-30,Medium,Mobile App,1,7,Passive,No
+CU3351,Nikhil Chopra,Male,51,45-54,Chennai,Tamil Nadu,Bronze,Monthly,2021-02-02,59,3,2200,733,33,2025-11-28,Medium,Mobile App,5,8,Passive,Yes
+CU3352,Pooja Iyer,Female,54,45-54,Pune,Maharashtra,Platinum,Monthly,2023-04-03,33,14,47815,3415,221,2025-05-24,High,Mobile App,2,8,Passive,Yes
+CU3353,Rahul Yadav,Male,32,25-34,Kolkata,West Bengal,Gold,Annual,2024-08-02,17,11,32355,2941,61,2025-10-31,High,Mobile App,1,8,Passive,No
+CU3354,Pooja Khan,Female,39,35-44,Mumbai,Maharashtra,Bronze,Monthly,2025-10-01,3,2,2298,1149,7,2025-12-24,Low,Store,2,8,Passive,No
+CU3355,Karan Chopra,Male,52,45-54,Pune,Maharashtra,Silver,Free,2024-09-01,16,13,18625,1433,76,2025-10-16,Medium,Mobile App,4,8,Passive,No
+CU3356,Simran Malhotra,Female,37,35-44,Hyderabad,Telangana,Silver,Annual,2021-01-02,60,10,21605,2160,56,2025-11-05,High,Website,3,7,Passive,No
+CU3357,Suresh Reddy,Male,52,45-54,Lucknow,Uttar Pradesh,Silver,Free,2023-03-04,34,13,26567,2044,96,2025-09-26,High,Website,4,8,Passive,Yes
+CU3358,Kunal Joshi,Male,38,35-44,Jaipur,Rajasthan,Silver,Annual,2021-12-03,49,8,9632,1204,20,2025-12-11,Medium,Store,2,2,Detractor,No
+CU3359,Vivaan Bose,Male,49,45-54,Chennai,Tamil Nadu,Gold,Monthly,2020-10-03,63,14,32145,2296,178,2025-07-06,Medium,Mobile App,2,7,Passive,No
+CU3360,Neha Bose,Female,36,35-44,Pune,Maharashtra,Gold,Annual,2024-01-02,24,14,24142,1724,203,2025-06-11,High,Mobile App,2,9,Promoter,No
+CU3361,Mohit Patel,Male,54,45-54,Pune,Maharashtra,Gold,Monthly,2023-02-01,35,7,9239,1320,19,2025-12-12,Low,Mobile App,3,5,Detractor,No
+CU3362,Aditya Sharma,Male,43,35-44,Chennai,Tamil Nadu,Bronze,Free,2024-06-02,19,3,3761,1254,255,2025-04-20,High,Mobile App,2,6,Detractor,Yes
+CU3363,Priya Verma,Female,37,35-44,Pune,Maharashtra,Bronze,Monthly,2023-02-01,35,5,3280,656,60,2025-11-01,Low,Store,5,8,Passive,Yes
+CU3364,Sandeep Iyer,Male,31,25-34,Delhi,Delhi,Silver,Free,2024-03-03,22,7,15885,2269,183,2025-07-01,Low,Store,4,7,Passive,Yes
+CU3365,Vikram Banerjee,Male,41,35-44,Hyderabad,Telangana,Bronze,Monthly,2021-03-04,58,1,1544,1544,179,2025-07-05,Medium,Mobile App,2,6,Detractor,No
+CU3366,Priya Shah,Female,27,25-34,Bengaluru,Karnataka,Bronze,Monthly,2023-04-03,33,2,3262,1631,97,2025-09-25,High,Mobile App,1,7,Passive,No
+CU3367,Rahul Iyer,Male,26,25-34,Mumbai,Maharashtra,Bronze,Free,2024-09-01,16,1,1832,1832,51,2025-11-10,Low,Store,3,9,Promoter,Yes
+CU3368,Preeti Nair,Female,18,18-24,Ahmedabad,Gujarat,Bronze,Monthly,2021-10-03,51,5,5326,1065,155,2025-07-29,High,Mobile App,2,8,Passive,No
+CU3369,Karan Verma,Male,37,35-44,Bengaluru,Karnataka,Bronze,Free,2023-02-01,35,1,1678,1678,55,2025-11-06,High,Store,4,7,Passive,No
+CU3370,Ravi Gupta,Male,40,35-44,Chennai,Tamil Nadu,Bronze,Free,2024-11-01,14,3,3856,1285,78,2025-10-14,Medium,Mobile App,1,4,Detractor,Yes
+CU3371,Pooja Khan,Female,27,25-34,Jaipur,Rajasthan,Silver,Free,2020-03-04,70,12,27667,2306,28,2025-12-03,Low,Website,2,7,Passive,No
+CU3372,Ravi Sharma,Male,48,45-54,Bengaluru,Karnataka,Gold,Annual,2021-12-03,49,12,11509,959,49,2025-11-12,Medium,Store,2,6,Detractor,No
+CU3373,Rahul Banerjee,Male,51,45-54,Lucknow,Uttar Pradesh,Silver,Annual,2022-04-03,45,14,31143,2224,173,2025-07-11,Low,Website,3,10,Promoter,No
+CU3374,Swati Malhotra,Female,41,35-44,Mumbai,Maharashtra,Gold,Free,2025-09-01,4,13,35270,2713,172,2025-07-12,High,Store,4,9,Promoter,Yes
+CU3375,Priya Yadav,Female,39,35-44,Pune,Maharashtra,Silver,Monthly,2023-01-02,36,12,25775,2148,61,2025-10-31,Low,Mobile App,2,7,Passive,No
+CU3376,Priya Iyer,Female,30,25-34,Bengaluru,Karnataka,Bronze,Monthly,2025-09-01,4,4,2971,743,15,2025-12-16,Medium,Mobile App,1,6,Detractor,Yes
+CU3377,Sneha Malhotra,Female,28,25-34,Pune,Maharashtra,Bronze,Monthly,2025-11-01,2,7,10115,1445,15,2025-12-16,Medium,Store,4,6,Detractor,No
+CU3378,Riya Banerjee,Female,24,18-24,Mumbai,Maharashtra,Silver,Monthly,2024-08-02,17,16,31328,1958,146,2025-08-07,Medium,Website,2,7,Passive,No
+CU3379,Yash Iyer,Male,41,35-44,Chennai,Tamil Nadu,Silver,Free,2024-06-02,19,7,9467,1352,45,2025-11-16,Medium,Mobile App,1,7,Passive,No
+CU3380,Nikhil Patel,Male,48,45-54,Ahmedabad,Gujarat,Gold,Monthly,2023-07-03,30,14,17014,1215,107,2025-09-15,High,Website,5,5,Detractor,Yes
+CU3381,Aditya Joshi,Male,37,35-44,Kolkata,West Bengal,Platinum,Free,2023-09-02,28,11,42689,3881,43,2025-11-18,Low,Mobile App,1,6,Detractor,Yes
+CU3382,Shreya Das,Female,48,45-54,Jaipur,Rajasthan,Gold,Annual,2024-06-02,19,10,10236,1024,206,2025-06-08,High,Website,1,10,Promoter,No
+CU3383,Divya Agarwal,Female,24,18-24,Bengaluru,Karnataka,Bronze,Monthly,2025-06-02,7,2,2656,1328,59,2025-11-02,Low,Website,2,8,Passive,Yes
+CU3384,Aadhya Desai,Female,20,18-24,Delhi,Delhi,Silver,Monthly,2024-12-01,13,8,9720,1215,79,2025-10-13,Medium,Store,4,7,Passive,Yes
+CU3385,Vikram Bose,Male,39,35-44,Jaipur,Rajasthan,Bronze,Free,2023-08-03,29,5,6701,1340,29,2025-12-02,Medium,Mobile App,2,7,Passive,Yes
+CU3386,Priya Joshi,Female,41,35-44,Hyderabad,Telangana,Bronze,Free,2020-12-03,61,1,900,900,11,2025-12-20,Medium,Store,3,8,Passive,No
+CU3387,Isha Pillai,Female,57,55+,Lucknow,Uttar Pradesh,Gold,Free,2025-10-01,3,7,11130,1590,69,2025-10-23,High,Website,4,5,Detractor,Yes
+CU3388,Sandeep Mehta,Male,34,25-34,Chennai,Tamil Nadu,Bronze,Annual,2025-10-01,3,1,1737,1737,103,2025-09-19,Medium,Mobile App,2,7,Passive,No
+CU3389,Sandeep Rao,Male,36,35-44,Lucknow,Uttar Pradesh,Platinum,Monthly,2021-02-02,59,14,45592,3257,65,2025-10-27,Medium,Website,0,9,Promoter,No
+CU3390,Ravi Sharma,Male,27,25-34,Chennai,Tamil Nadu,Silver,Monthly,2025-07-02,6,9,10105,1123,95,2025-09-27,High,Mobile App,2,9,Promoter,Yes
+CU3391,Karan Yadav,Male,29,25-34,Chennai,Tamil Nadu,Silver,Free,2025-12-01,1,11,21345,1940,63,2025-10-29,High,Mobile App,4,8,Passive,No
+CU3392,Suresh Reddy,Male,38,35-44,Lucknow,Uttar Pradesh,Gold,Annual,2022-10-03,39,11,26882,2444,128,2025-08-25,Medium,Mobile App,2,4,Detractor,Yes
+CU3393,Sneha Sharma,Female,18,18-24,Pune,Maharashtra,Gold,Free,2025-04-02,9,6,10392,1732,74,2025-10-18,Medium,Website,0,7,Passive,No
+CU3394,Simran Bose,Female,29,25-34,Ahmedabad,Gujarat,Silver,Annual,2021-04-04,57,9,8341,927,75,2025-10-17,Medium,Mobile App,1,9,Promoter,No
+CU3395,Aadhya Singh,Female,30,25-34,Ahmedabad,Gujarat,Bronze,Free,2022-04-03,45,4,7113,1778,121,2025-09-01,Medium,Store,0,4,Detractor,Yes
+CU3396,Diya Bose,Female,24,18-24,Chennai,Tamil Nadu,Silver,Free,2022-01-02,48,5,11858,2372,78,2025-10-14,Medium,Store,1,8,Passive,No
+CU3397,Shreya Joshi,Female,23,18-24,Kolkata,West Bengal,Gold,Free,2021-10-03,51,9,14562,1618,36,2025-11-25,High,Website,3,6,Detractor,Yes
+CU3398,Ankit Sharma,Male,31,25-34,Ahmedabad,Gujarat,Silver,Free,2023-07-03,30,18,22254,1236,126,2025-08-27,Medium,Website,1,10,Promoter,Yes
+CU3399,Kunal Verma,Male,29,25-34,Lucknow,Uttar Pradesh,Bronze,Free,2025-12-01,1,3,4005,1335,87,2025-10-05,Medium,Website,1,5,Detractor,Yes
+CU3400,Harsh Kapoor,Male,58,55+,Pune,Maharashtra,Silver,Free,2022-01-02,48,14,21070,1505,150,2025-08-03,High,Store,1,6,Detractor,Yes
+CU3401,Arjun Bose,Male,37,35-44,Hyderabad,Telangana,Gold,Annual,2024-09-01,16,10,28382,2838,72,2025-10-20,Low,Mobile App,3,5,Detractor,No
+CU3402,Preeti Chopra,Female,47,45-54,Bengaluru,Karnataka,Platinum,Monthly,2023-11-02,26,11,18135,1649,79,2025-10-13,Low,Website,3,7,Passive,Yes
+CU3403,Riya Sharma,Female,39,35-44,Kolkata,West Bengal,Silver,Monthly,2020-12-03,61,13,15464,1190,167,2025-07-17,Medium,Store,3,9,Promoter,No
+CU3404,Kritika Desai,Female,35,35-44,Ahmedabad,Gujarat,Bronze,Free,2022-04-03,45,5,8114,1623,58,2025-11-03,Medium,Store,1,7,Passive,Yes
+CU3405,Ananya Banerjee,Female,27,25-34,Bengaluru,Karnataka,Silver,Free,2020-09-03,64,10,19641,1964,185,2025-06-29,Low,Website,3,6,Detractor,Yes
+CU3406,Anjali Kapoor,Female,28,25-34,Lucknow,Uttar Pradesh,Platinum,Monthly,2022-08-03,41,16,50932,3183,31,2025-11-30,Medium,Mobile App,3,8,Passive,No
+CU3407,Preeti Yadav,Female,33,25-34,Chennai,Tamil Nadu,Silver,Free,2022-07-04,42,13,22521,1732,192,2025-06-22,Medium,Store,2,5,Detractor,Yes
+CU3408,Ankit Malhotra,Male,35,35-44,Lucknow,Uttar Pradesh,Bronze,Monthly,2025-12-01,1,3,5715,1905,102,2025-09-20,High,Store,0,7,Passive,Yes
+CU3409,Nikhil Gupta,Male,45,45-54,Ahmedabad,Gujarat,Silver,Monthly,2025-05-02,8,9,21233,2359,222,2025-05-23,High,Store,2,6,Detractor,No
+CU3410,Harsh Shah,Male,33,25-34,Ahmedabad,Gujarat,Bronze,Monthly,2020-12-03,61,3,1682,561,83,2025-10-09,Low,Website,2,4,Detractor,Yes
+CU3411,Riya Iyer,Female,42,35-44,Kolkata,West Bengal,Gold,Monthly,2022-12-03,37,12,16185,1349,77,2025-10-15,Medium,Mobile App,2,6,Detractor,No
+CU3412,Deepak Iyer,Male,23,18-24,Mumbai,Maharashtra,Gold,Annual,2023-02-01,35,12,15152,1263,66,2025-10-26,High,Website,1,5,Detractor,Yes
+CU3413,Ankit Bose,Male,32,25-34,Delhi,Delhi,Bronze,Annual,2025-05-02,8,4,6127,1532,69,2025-10-23,Medium,Mobile App,5,8,Passive,No
+CU3414,Pooja Singh,Female,21,18-24,Chennai,Tamil Nadu,Silver,Monthly,2025-04-02,9,11,8713,792,97,2025-09-25,Low,Mobile App,1,5,Detractor,No
+CU3415,Manish Kumar,Male,40,35-44,Delhi,Delhi,Platinum,Monthly,2022-08-03,41,8,11199,1400,36,2025-11-25,Medium,Website,3,6,Detractor,No
+CU3416,Vikram Patel,Male,36,35-44,Ahmedabad,Gujarat,Bronze,Annual,2025-09-01,4,4,4339,1085,52,2025-11-09,High,Store,3,7,Passive,No
+CU3417,Diya Bose,Female,34,25-34,Lucknow,Uttar Pradesh,Bronze,Annual,2025-07-02,6,3,3523,1174,149,2025-08-04,Low,Website,5,9,Promoter,No
+CU3418,Aarav Kapoor,Male,39,35-44,Lucknow,Uttar Pradesh,Gold,Free,2025-04-02,9,6,7820,1303,91,2025-10-01,Medium,Mobile App,4,9,Promoter,No
+CU3419,Anjali Sharma,Female,38,35-44,Jaipur,Rajasthan,Bronze,Monthly,2023-10-03,27,1,1318,1318,70,2025-10-22,Low,Store,1,9,Promoter,No
+CU3420,Suresh Pillai,Male,28,25-34,Bengaluru,Karnataka,Platinum,Monthly,2022-01-02,48,11,14057,1278,22,2025-12-09,Low,Website,0,9,Promoter,No
+CU3421,Rohan Gupta,Male,19,18-24,Mumbai,Maharashtra,Bronze,Free,2025-12-01,1,2,1161,580,95,2025-09-27,Medium,Mobile App,1,3,Detractor,Yes
+CU3422,Ananya Das,Female,25,25-34,Delhi,Delhi,Bronze,Free,2025-01-31,11,4,6505,1626,36,2025-11-25,Medium,Mobile App,4,7,Passive,No
+CU3423,Riya Kumar,Female,31,25-34,Hyderabad,Telangana,Bronze,Monthly,2020-08-03,65,2,2132,1066,151,2025-08-02,High,Website,3,7,Passive,Yes
+CU3424,Rahul Rao,Male,32,25-34,Hyderabad,Telangana,Bronze,Monthly,2024-07-02,18,3,2262,754,44,2025-11-17,Medium,Website,2,8,Passive,No
+CU3425,Anjali Sharma,Female,41,35-44,Mumbai,Maharashtra,Bronze,Free,2020-07-04,66,2,1307,654,87,2025-10-05,Low,Mobile App,3,6,Detractor,No
+CU3426,Divya Desai,Female,47,45-54,Kolkata,West Bengal,Bronze,Monthly,2021-10-03,51,1,835,835,54,2025-11-07,High,Website,2,9,Promoter,No
+CU3427,Vivaan Singh,Male,36,35-44,Lucknow,Uttar Pradesh,Bronze,Free,2020-12-03,61,2,1746,873,105,2025-09-17,Low,Store,2,4,Detractor,Yes
+CU3428,Diya Gupta,Female,35,35-44,Lucknow,Uttar Pradesh,Bronze,Annual,2021-10-03,51,5,5523,1105,100,2025-09-22,High,Mobile App,2,8,Passive,No
+CU3429,Preeti Kumar,Female,43,35-44,Delhi,Delhi,Gold,Annual,2024-01-02,24,12,37215,3101,93,2025-09-29,Medium,Mobile App,4,8,Passive,Yes
+CU3430,Pooja Das,Female,41,35-44,Bengaluru,Karnataka,Gold,Annual,2024-08-02,17,11,27007,2455,54,2025-11-07,Medium,Store,5,10,Promoter,No
+CU3431,Shreya Rao,Female,18,18-24,Ahmedabad,Gujarat,Gold,Annual,2022-06-03,43,7,17404,2486,57,2025-11-04,Medium,Store,4,8,Passive,Yes
+CU3432,Karan Joshi,Male,18,18-24,Kolkata,West Bengal,Bronze,Monthly,2021-05-04,56,2,3417,1708,40,2025-11-21,Medium,Website,2,8,Passive,No
+CU3433,Diya Mehta,Female,29,25-34,Delhi,Delhi,Bronze,Free,2024-07-02,18,3,4059,1353,95,2025-09-27,Medium,Website,1,8,Passive,No
+CU3434,Shreya Khan,Female,27,25-34,Bengaluru,Karnataka,Silver,Annual,2023-03-04,34,11,23988,2181,37,2025-11-24,High,Mobile App,1,10,Promoter,Yes
+CU3435,Amit Joshi,Male,18,18-24,Ahmedabad,Gujarat,Silver,Annual,2022-02-02,47,8,6003,750,127,2025-08-26,Low,Website,6,8,Passive,Yes
+CU3436,Rohan Banerjee,Male,26,25-34,Delhi,Delhi,Silver,Free,2021-10-03,51,9,9827,1092,52,2025-11-09,Medium,Mobile App,4,8,Passive,Yes
+CU3437,Deepak Banerjee,Male,35,35-44,Chennai,Tamil Nadu,Silver,Monthly,2025-01-31,11,8,6168,771,115,2025-09-07,Low,Website,3,9,Promoter,Yes
+CU3438,Ankit Gupta,Male,38,35-44,Bengaluru,Karnataka,Silver,Annual,2024-12-01,13,20,29868,1493,69,2025-10-23,Medium,Store,2,7,Passive,No
+CU3439,Kritika Iyer,Female,39,35-44,Ahmedabad,Gujarat,Silver,Free,2023-08-03,29,18,31684,1760,26,2025-12-05,Medium,Website,1,9,Promoter,No
+CU3440,Deepak Gupta,Male,57,55+,Pune,Maharashtra,Bronze,Free,2020-02-03,71,1,830,830,304,2025-03-02,Low,Website,5,7,Passive,Yes
+CU3441,Pooja Khan,Female,34,25-34,Hyderabad,Telangana,Silver,Free,2025-07-02,6,14,26642,1903,33,2025-11-28,Low,Mobile App,1,6,Detractor,No
+CU3442,Yash Khan,Male,39,35-44,Delhi,Delhi,Bronze,Free,2021-10-03,51,5,4642,928,147,2025-08-06,High,Store,0,9,Promoter,Yes
+CU3443,Tanvi Chopra,Female,24,18-24,Kolkata,West Bengal,Silver,Free,2023-09-02,28,11,10322,938,99,2025-09-23,Low,Website,3,5,Detractor,Yes
+CU3444,Deepak Das,Male,52,45-54,Kolkata,West Bengal,Bronze,Monthly,2023-05-04,32,5,7040,1408,92,2025-09-30,High,Mobile App,3,9,Promoter,No
+CU3445,Ravi Mehta,Male,47,45-54,Hyderabad,Telangana,Bronze,Free,2024-06-02,19,1,1696,1696,105,2025-09-17,High,Store,1,8,Passive,Yes
+CU3446,Pooja Rao,Female,35,35-44,Mumbai,Maharashtra,Platinum,Free,2024-05-02,20,8,11125,1391,11,2025-12-20,Medium,Website,2,6,Detractor,Yes
+CU3447,Vivaan Pillai,Male,34,25-34,Bengaluru,Karnataka,Bronze,Free,2024-01-02,24,4,2354,588,46,2025-11-15,High,Website,1,5,Detractor,No
+CU3448,Ankit Verma,Male,36,35-44,Lucknow,Uttar Pradesh,Gold,Annual,2023-02-01,35,23,54442,2367,289,2025-03-17,High,Store,0,8,Passive,No
+CU3449,Ananya Gupta,Female,39,35-44,Delhi,Delhi,Silver,Monthly,2025-03-02,10,9,8802,978,84,2025-10-08,High,Website,2,6,Detractor,No
+CU3450,Pooja Chopra,Female,32,25-34,Pune,Maharashtra,Silver,Free,2021-05-04,56,13,23479,1806,14,2025-12-17,Medium,Mobile App,5,6,Detractor,Yes
+CU3451,Suresh Khan,Male,31,25-34,Jaipur,Rajasthan,Silver,Annual,2020-08-03,65,11,13492,1227,102,2025-09-20,Low,Store,1,8,Passive,No
+CU3452,Meera Malhotra,Female,43,35-44,Delhi,Delhi,Gold,Annual,2024-10-01,15,7,8788,1255,114,2025-09-08,Medium,Mobile App,0,9,Promoter,No
+CU3453,Nisha Kapoor,Female,48,45-54,Hyderabad,Telangana,Bronze,Free,2025-11-01,2,3,3318,1106,48,2025-11-13,Medium,Mobile App,0,10,Promoter,No
+CU3454,Ananya Kumar,Female,28,25-34,Delhi,Delhi,Silver,Monthly,2024-09-01,16,13,20167,1551,147,2025-08-06,Medium,Website,5,7,Passive,No
+CU3455,Priya Patel,Female,46,45-54,Lucknow,Uttar Pradesh,Silver,Annual,2023-10-03,27,15,30806,2054,108,2025-09-14,Low,Mobile App,0,6,Detractor,No
+CU3456,Tanvi Pillai,Female,42,35-44,Mumbai,Maharashtra,Bronze,Annual,2022-12-03,37,4,3957,989,93,2025-09-29,High,Store,2,6,Detractor,No
+CU3457,Manish Shah,Male,33,25-34,Ahmedabad,Gujarat,Gold,Monthly,2021-09-03,52,8,7530,941,81,2025-10-11,Medium,Mobile App,2,8,Passive,No
+CU3458,Yash Iyer,Male,42,35-44,Kolkata,West Bengal,Bronze,Annual,2021-01-02,60,2,3339,1670,151,2025-08-02,High,Mobile App,3,8,Passive,No
+CU3459,Swati Agarwal,Female,40,35-44,Mumbai,Maharashtra,Silver,Monthly,2025-12-01,1,9,10235,1137,124,2025-08-29,Low,Mobile App,2,10,Promoter,No
+CU3460,Amit Mehta,Male,22,18-24,Chennai,Tamil Nadu,Bronze,Annual,2020-03-04,70,1,736,736,62,2025-10-30,Low,Website,4,6,Detractor,No
+CU3461,Riya Desai,Female,33,25-34,Chennai,Tamil Nadu,Platinum,Annual,2024-03-03,22,9,14969,1663,48,2025-11-13,Low,Website,0,6,Detractor,No
+CU3462,Isha Desai,Female,36,35-44,Lucknow,Uttar Pradesh,Silver,Annual,2022-02-02,47,11,23413,2128,99,2025-09-23,Medium,Website,5,5,Detractor,Yes
+CU3463,Sandeep Malhotra,Male,30,25-34,Bengaluru,Karnataka,Platinum,Monthly,2023-09-02,28,17,28266,1663,77,2025-10-15,Medium,Mobile App,0,3,Detractor,Yes
+CU3464,Manish Das,Male,47,45-54,Bengaluru,Karnataka,Gold,Free,2020-08-03,65,12,26594,2216,228,2025-05-17,Medium,Website,2,8,Passive,No
+CU3465,Swati Verma,Female,27,25-34,Pune,Maharashtra,Bronze,Monthly,2023-08-03,29,4,6171,1543,69,2025-10-23,Low,Website,2,3,Detractor,Yes
+CU3466,Rohan Bose,Male,27,25-34,Bengaluru,Karnataka,Bronze,Free,2025-12-01,1,1,762,762,25,2025-12-06,Medium,Website,3,7,Passive,Yes
+CU3467,Pooja Agarwal,Female,47,45-54,Jaipur,Rajasthan,Gold,Monthly,2022-07-04,42,11,27039,2458,49,2025-11-12,High,Website,2,10,Promoter,No
+CU3468,Kritika Reddy,Female,44,35-44,Hyderabad,Telangana,Bronze,Free,2024-11-01,14,2,1526,763,75,2025-10-17,High,Mobile App,1,7,Passive,Yes
+CU3469,Divya Sharma,Female,27,25-34,Chennai,Tamil Nadu,Bronze,Annual,2021-10-03,51,3,3828,1276,349,2025-01-16,Medium,Mobile App,1,7,Passive,Yes
+CU3470,Neha Singh,Female,32,25-34,Chennai,Tamil Nadu,Gold,Free,2024-01-02,24,17,21186,1246,179,2025-07-05,High,Store,3,7,Passive,Yes
+CU3471,Ankit Agarwal,Male,36,35-44,Delhi,Delhi,Silver,Monthly,2023-07-03,30,11,22591,2054,65,2025-10-27,Medium,Website,2,6,Detractor,No
+CU3472,Nisha Patel,Female,19,18-24,Jaipur,Rajasthan,Silver,Monthly,2023-03-04,34,8,18526,2316,60,2025-11-01,Low,Store,1,8,Passive,No
+CU3473,Manish Gupta,Male,32,25-34,Kolkata,West Bengal,Platinum,Monthly,2020-05-04,68,10,25299,2530,114,2025-09-08,Medium,Mobile App,3,7,Passive,No
+CU3474,Manish Banerjee,Male,37,35-44,Mumbai,Maharashtra,Bronze,Monthly,2020-06-04,67,5,4186,837,46,2025-11-15,Medium,Mobile App,0,7,Passive,No
+CU3475,Pooja Bose,Female,25,25-34,Pune,Maharashtra,Gold,Free,2020-11-03,62,14,27823,1987,17,2025-12-14,Low,Website,1,7,Passive,No
+CU3476,Manish Nair,Male,47,45-54,Hyderabad,Telangana,Gold,Monthly,2022-02-02,47,11,26987,2453,93,2025-09-29,Medium,Website,3,6,Detractor,Yes
+CU3477,Ananya Khan,Female,37,35-44,Mumbai,Maharashtra,Gold,Annual,2025-06-02,7,7,9771,1396,74,2025-10-18,Medium,Website,3,7,Passive,Yes
+CU3478,Amit Rao,Male,48,45-54,Kolkata,West Bengal,Bronze,Free,2025-07-02,6,3,4833,1611,39,2025-11-22,Low,Mobile App,3,9,Promoter,Yes
+CU3479,Kritika Kumar,Female,30,25-34,Lucknow,Uttar Pradesh,Bronze,Annual,2021-06-03,55,3,3588,1196,144,2025-08-09,Low,Mobile App,2,10,Promoter,No
+CU3480,Diya Das,Female,43,35-44,Bengaluru,Karnataka,Silver,Annual,2022-01-02,48,11,21554,1959,74,2025-10-18,Medium,Mobile App,4,10,Promoter,No
+CU3481,Kunal Das,Male,31,25-34,Lucknow,Uttar Pradesh,Gold,Monthly,2020-02-03,71,10,25434,2543,215,2025-05-30,Medium,Website,3,3,Detractor,Yes
+CU3482,Ananya Rao,Female,29,25-34,Chennai,Tamil Nadu,Silver,Monthly,2022-09-02,40,9,7359,818,226,2025-05-19,Medium,Store,3,6,Detractor,Yes
+CU3483,Suresh Malhotra,Male,43,35-44,Pune,Maharashtra,Bronze,Free,2021-11-02,50,1,1861,1861,63,2025-10-29,Medium,Mobile App,1,6,Detractor,Yes
+CU3484,Sneha Nair,Female,22,18-24,Pune,Maharashtra,Bronze,Monthly,2024-11-01,14,3,3636,1212,61,2025-10-31,Medium,Website,3,9,Promoter,No
+CU3485,Kunal Khan,Male,35,35-44,Chennai,Tamil Nadu,Bronze,Monthly,2025-11-01,2,3,1861,620,254,2025-04-21,High,Website,1,8,Passive,No
+CU3486,Anjali Patel,Female,26,25-34,Chennai,Tamil Nadu,Gold,Annual,2020-11-03,62,15,38967,2598,132,2025-08-21,Medium,Store,1,5,Detractor,Yes
+CU3487,Manish Patel,Male,41,35-44,Hyderabad,Telangana,Gold,Monthly,2020-02-03,71,12,26088,2174,219,2025-05-26,Medium,Mobile App,4,4,Detractor,Yes
+CU3488,Neha Iyer,Female,22,18-24,Jaipur,Rajasthan,Bronze,Monthly,2025-07-02,6,4,6992,1748,62,2025-10-30,Low,Mobile App,3,9,Promoter,No
+CU3489,Aadhya Kapoor,Female,38,35-44,Kolkata,West Bengal,Silver,Free,2021-06-03,55,11,8955,814,71,2025-10-21,Medium,Mobile App,1,7,Passive,No
+CU3490,Ravi Malhotra,Male,36,35-44,Jaipur,Rajasthan,Bronze,Monthly,2022-10-03,39,1,980,980,35,2025-11-26,Medium,Mobile App,0,9,Promoter,No
+CU3491,Ankit Desai,Male,33,25-34,Mumbai,Maharashtra,Bronze,Monthly,2020-10-03,63,2,1662,831,66,2025-10-26,Medium,Website,3,4,Detractor,No
+CU3492,Isha Bose,Female,52,45-54,Lucknow,Uttar Pradesh,Bronze,Monthly,2025-08-01,5,6,7717,1286,36,2025-11-25,High,Website,3,7,Passive,No
+CU3493,Vikram Singh,Male,18,18-24,Mumbai,Maharashtra,Silver,Monthly,2025-01-31,11,10,10556,1056,103,2025-09-19,Medium,Website,3,10,Promoter,No
+CU3494,Nisha Iyer,Female,25,25-34,Hyderabad,Telangana,Platinum,Free,2024-11-01,14,8,27773,3472,18,2025-12-13,Medium,Mobile App,1,7,Passive,No
+CU3495,Aditya Yadav,Male,30,25-34,Bengaluru,Karnataka,Bronze,Monthly,2025-10-01,3,3,4978,1659,199,2025-06-15,Low,Store,2,9,Promoter,Yes
+CU3496,Anjali Reddy,Female,43,35-44,Delhi,Delhi,Silver,Monthly,2023-05-04,32,5,6322,1264,47,2025-11-14,Medium,Store,3,6,Detractor,No
+CU3497,Preeti Reddy,Female,43,35-44,Mumbai,Maharashtra,Bronze,Free,2022-10-03,39,1,1058,1058,112,2025-09-10,Medium,Website,1,6,Detractor,Yes
+CU3498,Meera Mehta,Female,45,45-54,Hyderabad,Telangana,Bronze,Annual,2022-01-02,48,1,785,785,162,2025-07-22,Low,Website,3,8,Passive,No
+CU3499,Preeti Verma,Female,30,25-34,Ahmedabad,Gujarat,Bronze,Monthly,2025-07-02,6,3,3395,1132,128,2025-08-25,Medium,Mobile App,2,7,Passive,No
+CU3500,Manish Singh,Male,35,35-44,Kolkata,West Bengal,Bronze,Free,2022-09-02,40,2,2472,1236,9,2025-12-22,Medium,Store,1,6,Detractor,Yes
+CU3501,Arjun Reddy,Male,26,25-34,Bengaluru,Karnataka,Silver,Monthly,2023-11-02,26,13,18010,1385,72,2025-10-20,Medium,Website,5,6,Detractor,No
+CU3502,Meera Iyer,Female,22,18-24,Mumbai,Maharashtra,Bronze,Annual,2022-03-04,46,2,2108,1054,14,2025-12-17,Medium,Mobile App,0,7,Passive,No
+CU3503,Harsh Patel,Male,59,55+,Lucknow,Uttar Pradesh,Bronze,Annual,2022-03-04,46,3,5016,1672,39,2025-11-22,Medium,Store,5,9,Promoter,No
+CU3504,Sandeep Banerjee,Male,42,35-44,Lucknow,Uttar Pradesh,Bronze,Monthly,2024-11-01,14,8,9384,1173,30,2025-12-01,Medium,Store,1,7,Passive,No
+CU3505,Vikram Sharma,Male,38,35-44,Mumbai,Maharashtra,Bronze,Monthly,2024-03-03,22,4,3172,793,89,2025-10-03,High,Mobile App,2,7,Passive,No
+CU3506,Deepak Pillai,Male,35,35-44,Kolkata,West Bengal,Bronze,Annual,2020-02-03,71,8,6722,840,61,2025-10-31,Low,Mobile App,1,7,Passive,No
+CU3507,Swati Gupta,Female,25,25-34,Jaipur,Rajasthan,Silver,Monthly,2023-10-03,27,10,19504,1950,123,2025-08-30,Medium,Store,1,6,Detractor,No
+CU3508,Yash Pillai,Male,20,18-24,Kolkata,West Bengal,Bronze,Monthly,2023-04-03,33,1,1777,1777,2,2025-12-29,Medium,Website,3,7,Passive,No
+CU3509,Nikhil Chopra,Male,23,18-24,Lucknow,Uttar Pradesh,Silver,Free,2023-10-03,27,12,13530,1128,49,2025-11-12,Medium,Mobile App,3,7,Passive,No
+CU3510,Ananya Verma,Female,50,45-54,Hyderabad,Telangana,Silver,Monthly,2023-07-03,30,14,18899,1350,93,2025-09-29,High,Mobile App,2,6,Detractor,No
+CU3511,Shreya Gupta,Female,21,18-24,Jaipur,Rajasthan,Gold,Free,2022-03-04,46,17,23316,1372,72,2025-10-20,Medium,Mobile App,4,9,Promoter,No
+CU3512,Kavya Gupta,Female,41,35-44,Delhi,Delhi,Silver,Monthly,2020-03-04,70,9,20059,2229,28,2025-12-03,Medium,Mobile App,1,9,Promoter,No
+CU3513,Nikhil Sharma,Male,29,25-34,Mumbai,Maharashtra,Silver,Annual,2023-12-02,25,11,20651,1877,83,2025-10-09,High,Store,0,6,Detractor,Yes
+CU3514,Isha Bose,Female,31,25-34,Kolkata,West Bengal,Bronze,Monthly,2023-10-03,27,6,7668,1278,24,2025-12-07,Medium,Mobile App,2,5,Detractor,Yes
+CU3515,Suresh Iyer,Male,30,25-34,Delhi,Delhi,Silver,Monthly,2023-05-04,32,14,20287,1449,44,2025-11-17,Medium,Mobile App,0,10,Promoter,No
+CU3516,Aadhya Malhotra,Female,41,35-44,Jaipur,Rajasthan,Bronze,Free,2020-09-03,64,6,7241,1207,120,2025-09-02,Low,Website,2,6,Detractor,No
+CU3517,Harsh Reddy,Male,40,35-44,Pune,Maharashtra,Gold,Free,2023-10-03,27,11,13479,1225,52,2025-11-09,Medium,Mobile App,3,7,Passive,Yes
+CU3518,Sandeep Yadav,Male,32,25-34,Ahmedabad,Gujarat,Silver,Free,2022-01-02,48,13,17074,1313,37,2025-11-24,Low,Website,1,6,Detractor,Yes
+CU3519,Mohit Desai,Male,28,25-34,Ahmedabad,Gujarat,Silver,Annual,2021-02-02,59,20,23578,1179,13,2025-12-18,Low,Website,3,8,Passive,No
+CU3520,Aditya Desai,Male,54,45-54,Kolkata,West Bengal,Silver,Annual,2025-07-02,6,14,17005,1215,111,2025-09-11,Low,Store,3,5,Detractor,No
+CU3521,Priya Agarwal,Female,42,35-44,Ahmedabad,Gujarat,Silver,Monthly,2025-04-02,9,15,20810,1387,98,2025-09-24,Medium,Mobile App,4,5,Detractor,Yes
+CU3522,Vikram Das,Male,18,18-24,Mumbai,Maharashtra,Bronze,Free,2024-10-01,15,6,3936,656,45,2025-11-16,High,Mobile App,1,6,Detractor,Yes
+CU3523,Rohan Verma,Male,54,45-54,Lucknow,Uttar Pradesh,Bronze,Monthly,2022-11-02,38,1,1599,1599,46,2025-11-15,Medium,Mobile App,4,7,Passive,No
+CU3524,Nikhil Chopra,Male,46,45-54,Chennai,Tamil Nadu,Gold,Monthly,2024-03-03,22,13,14279,1098,53,2025-11-08,Low,Mobile App,2,7,Passive,No
+CU3525,Pooja Mehta,Female,40,35-44,Lucknow,Uttar Pradesh,Gold,Free,2025-08-01,5,18,27360,1520,110,2025-09-12,High,Mobile App,3,9,Promoter,No
+CU3526,Sandeep Kumar,Male,38,35-44,Delhi,Delhi,Silver,Free,2021-07-04,54,9,15544,1727,105,2025-09-17,Medium,Website,2,6,Detractor,Yes
+CU3527,Ravi Yadav,Male,18,18-24,Ahmedabad,Gujarat,Gold,Free,2020-09-03,64,16,45422,2839,75,2025-10-17,Low,Mobile App,3,6,Detractor,Yes
+CU3528,Harsh Bose,Male,41,35-44,Bengaluru,Karnataka,Silver,Annual,2021-01-02,60,8,16311,2039,87,2025-10-05,Medium,Website,4,5,Detractor,Yes
+CU3529,Arjun Desai,Male,37,35-44,Lucknow,Uttar Pradesh,Bronze,Free,2024-12-01,13,4,5238,1310,28,2025-12-03,Medium,Mobile App,4,7,Passive,Yes
+CU3530,Anjali Reddy,Female,38,35-44,Delhi,Delhi,Platinum,Free,2021-02-02,59,12,37352,3113,29,2025-12-02,Medium,Website,3,7,Passive,Yes
+CU3531,Mohit Iyer,Male,30,25-34,Delhi,Delhi,Silver,Monthly,2024-09-01,16,6,10945,1824,79,2025-10-13,Low,Mobile App,1,7,Passive,No
+CU3532,Ankit Sharma,Male,30,25-34,Delhi,Delhi,Bronze,Free,2020-05-04,68,4,2839,710,50,2025-11-11,High,Website,1,7,Passive,Yes
+CU3533,Meera Reddy,Female,27,25-34,Bengaluru,Karnataka,Bronze,Free,2025-01-31,11,3,2680,893,62,2025-10-30,Medium,Website,3,9,Promoter,No
+CU3534,Pooja Mehta,Female,27,25-34,Jaipur,Rajasthan,Platinum,Annual,2022-05-04,44,10,16137,1614,46,2025-11-15,Low,Mobile App,3,10,Promoter,No
+CU3535,Divya Das,Female,42,35-44,Hyderabad,Telangana,Silver,Monthly,2024-09-01,16,15,22972,1531,103,2025-09-19,Medium,Mobile App,1,10,Promoter,No
+CU3536,Manish Yadav,Male,22,18-24,Jaipur,Rajasthan,Platinum,Monthly,2025-01-31,11,11,40226,3657,100,2025-09-22,Medium,Mobile App,2,6,Detractor,No
+CU3537,Aarav Yadav,Male,42,35-44,Hyderabad,Telangana,Silver,Monthly,2024-08-02,17,16,14831,927,111,2025-09-11,Low,Website,3,7,Passive,Yes
+CU3538,Meera Patel,Female,22,18-24,Ahmedabad,Gujarat,Silver,Monthly,2021-10-03,51,13,19412,1493,275,2025-03-31,Low,Mobile App,3,10,Promoter,No
+CU3539,Kritika Patel,Female,34,25-34,Hyderabad,Telangana,Silver,Free,2020-10-03,63,16,31348,1959,166,2025-07-18,Medium,Mobile App,1,6,Detractor,Yes
+CU3540,Nikhil Verma,Male,38,35-44,Kolkata,West Bengal,Platinum,Monthly,2020-06-04,67,9,37570,4174,69,2025-10-23,Low,Mobile App,2,7,Passive,No
+CU3541,Kritika Kumar,Female,49,45-54,Ahmedabad,Gujarat,Gold,Monthly,2020-12-03,61,12,33930,2828,128,2025-08-25,Medium,Website,0,8,Passive,No
+CU3542,Kunal Bose,Male,52,45-54,Chennai,Tamil Nadu,Silver,Annual,2020-06-04,67,21,31555,1503,51,2025-11-10,Medium,Mobile App,4,7,Passive,No
+CU3543,Swati Kapoor,Female,31,25-34,Jaipur,Rajasthan,Gold,Monthly,2020-06-04,67,11,12567,1142,124,2025-08-29,Low,Mobile App,1,5,Detractor,Yes
+CU3544,Aarav Pillai,Male,18,18-24,Lucknow,Uttar Pradesh,Bronze,Free,2023-11-02,26,3,3773,1258,6,2025-12-25,Medium,Website,3,8,Passive,Yes
+CU3545,Arjun Gupta,Male,37,35-44,Ahmedabad,Gujarat,Gold,Free,2022-11-02,38,17,24871,1463,52,2025-11-09,Low,Mobile App,0,7,Passive,Yes
+CU3546,Kunal Bose,Male,41,35-44,Delhi,Delhi,Gold,Monthly,2023-01-02,36,12,18781,1565,36,2025-11-25,Medium,Mobile App,3,5,Detractor,Yes
+CU3547,Anjali Desai,Female,31,25-34,Mumbai,Maharashtra,Silver,Monthly,2025-11-01,2,15,23529,1569,74,2025-10-18,High,Mobile App,2,8,Passive,No
+CU3548,Sneha Mehta,Female,36,35-44,Hyderabad,Telangana,Bronze,Free,2025-03-02,10,5,5779,1156,110,2025-09-12,High,Store,1,8,Passive,No
+CU3549,Simran Iyer,Female,28,25-34,Hyderabad,Telangana,Silver,Monthly,2021-06-03,55,13,20584,1583,103,2025-09-19,Medium,Website,2,8,Passive,Yes
+CU3550,Ananya Khan,Female,39,35-44,Chennai,Tamil Nadu,Bronze,Free,2025-01-01,12,2,1134,567,84,2025-10-08,High,Mobile App,1,7,Passive,Yes
+CU3551,Ravi Malhotra,Male,26,25-34,Pune,Maharashtra,Silver,Annual,2024-02-01,23,12,12533,1044,78,2025-10-14,Medium,Mobile App,2,8,Passive,No
+CU3552,Aarav Khan,Male,26,25-34,Mumbai,Maharashtra,Bronze,Annual,2023-03-04,34,4,3650,912,34,2025-11-27,Low,Mobile App,2,10,Promoter,No
+CU3553,Vikram Kapoor,Male,33,25-34,Kolkata,West Bengal,Bronze,Monthly,2025-04-02,9,5,9292,1858,108,2025-09-14,Medium,Website,3,6,Detractor,No
+CU3554,Priya Nair,Female,30,25-34,Lucknow,Uttar Pradesh,Silver,Annual,2022-05-04,44,16,38325,2395,62,2025-10-30,Medium,Website,3,3,Detractor,Yes
+CU3555,Arjun Shah,Male,37,35-44,Ahmedabad,Gujarat,Gold,Monthly,2021-11-02,50,9,20474,2275,86,2025-10-06,High,Mobile App,2,6,Detractor,Yes
+CU3556,Amit Verma,Male,51,45-54,Delhi,Delhi,Bronze,Monthly,2022-06-03,43,3,5137,1712,58,2025-11-03,Medium,Mobile App,0,7,Passive,No
+CU3557,Shreya Verma,Female,21,18-24,Pune,Maharashtra,Silver,Annual,2025-10-01,3,13,12111,932,139,2025-08-14,Low,Website,0,7,Passive,No
+CU3558,Swati Verma,Female,42,35-44,Delhi,Delhi,Silver,Annual,2025-07-02,6,13,21467,1651,101,2025-09-21,Medium,Mobile App,1,7,Passive,No
+CU3559,Divya Malhotra,Female,22,18-24,Chennai,Tamil Nadu,Silver,Monthly,2025-08-01,5,14,27816,1987,92,2025-09-30,Low,Mobile App,3,5,Detractor,No
+CU3560,Sandeep Chopra,Male,18,18-24,Bengaluru,Karnataka,Bronze,Annual,2023-02-01,35,1,1800,1800,135,2025-08-18,Low,Mobile App,2,6,Detractor,Yes
+CU3561,Diya Das,Female,34,25-34,Hyderabad,Telangana,Gold,Monthly,2025-10-01,3,13,12736,980,68,2025-10-24,Low,Website,3,6,Detractor,No
+CU3562,Aarav Iyer,Male,30,25-34,Jaipur,Rajasthan,Silver,Monthly,2025-05-02,8,16,13994,875,134,2025-08-19,Low,Website,1,7,Passive,No
+CU3563,Meera Nair,Female,19,18-24,Lucknow,Uttar Pradesh,Platinum,Annual,2021-05-04,56,9,19184,2132,250,2025-04-25,Medium,Store,2,10,Promoter,No
+CU3564,Nisha Mehta,Female,45,45-54,Lucknow,Uttar Pradesh,Gold,Monthly,2023-10-03,27,14,25358,1811,13,2025-12-18,Medium,Mobile App,0,4,Detractor,No
+CU3565,Rahul Gupta,Male,38,35-44,Kolkata,West Bengal,Bronze,Monthly,2025-08-01,5,3,5011,1670,56,2025-11-05,Medium,Mobile App,3,6,Detractor,Yes
+CU3566,Vivaan Joshi,Male,44,35-44,Hyderabad,Telangana,Silver,Monthly,2025-03-02,10,15,25417,1694,169,2025-07-15,High,Mobile App,3,6,Detractor,Yes
+CU3567,Aarav Mehta,Male,39,35-44,Hyderabad,Telangana,Silver,Monthly,2023-10-03,27,7,16503,2358,203,2025-06-11,Low,Website,3,10,Promoter,Yes
+CU3568,Kritika Iyer,Female,60,55+,Mumbai,Maharashtra,Bronze,Annual,2021-06-03,55,2,1772,886,202,2025-06-12,Low,Mobile App,1,5,Detractor,No
+CU3569,Meera Das,Female,46,45-54,Jaipur,Rajasthan,Bronze,Monthly,2025-06-02,7,1,810,810,17,2025-12-14,High,Store,4,8,Passive,Yes
+CU3570,Preeti Nair,Female,34,25-34,Ahmedabad,Gujarat,Platinum,Annual,2020-03-04,70,11,24910,2265,26,2025-12-05,Medium,Store,3,5,Detractor,Yes
+CU3571,Kritika Sharma,Female,22,18-24,Chennai,Tamil Nadu,Bronze,Annual,2024-04-02,21,1,983,983,45,2025-11-16,Medium,Mobile App,1,4,Detractor,No
+CU3572,Priya Das,Female,31,25-34,Hyderabad,Telangana,Silver,Annual,2025-09-01,4,20,47587,2379,226,2025-05-19,High,Mobile App,1,9,Promoter,No
+CU3573,Meera Das,Female,22,18-24,Lucknow,Uttar Pradesh,Bronze,Annual,2023-08-03,29,4,6796,1699,65,2025-10-27,Low,Store,0,9,Promoter,No
+CU3574,Isha Rao,Female,26,25-34,Chennai,Tamil Nadu,Silver,Monthly,2025-07-02,6,6,7863,1310,186,2025-06-28,Medium,Mobile App,2,6,Detractor,No
+CU3575,Aadhya Kumar,Female,36,35-44,Ahmedabad,Gujarat,Gold,Monthly,2024-06-02,19,12,21993,1833,35,2025-11-26,Medium,Website,3,4,Detractor,Yes
+CU3576,Nisha Joshi,Female,32,25-34,Mumbai,Maharashtra,Bronze,Free,2022-04-03,45,4,3880,970,49,2025-11-12,Low,Mobile App,4,8,Passive,No
+CU3577,Riya Bose,Female,24,18-24,Lucknow,Uttar Pradesh,Silver,Annual,2024-01-02,24,8,11118,1390,42,2025-11-19,Low,Mobile App,3,9,Promoter,No
+CU3578,Harsh Joshi,Male,25,25-34,Jaipur,Rajasthan,Bronze,Monthly,2023-05-04,32,5,8353,1671,85,2025-10-07,Medium,Store,3,7,Passive,Yes
+CU3579,Kunal Kapoor,Male,34,25-34,Pune,Maharashtra,Silver,Free,2025-07-02,6,17,12231,719,175,2025-07-09,Low,Mobile App,1,7,Passive,Yes
+CU3580,Preeti Singh,Female,44,35-44,Hyderabad,Telangana,Gold,Monthly,2022-10-03,39,8,11343,1418,129,2025-08-24,Medium,Store,3,7,Passive,No
+CU3581,Diya Pillai,Female,45,45-54,Mumbai,Maharashtra,Gold,Free,2022-06-03,43,14,20298,1450,25,2025-12-06,High,Website,2,8,Passive,No
+CU3582,Karan Nair,Male,35,35-44,Chennai,Tamil Nadu,Silver,Monthly,2022-11-02,38,8,6800,850,169,2025-07-15,Low,Mobile App,1,7,Passive,No
+CU3583,Preeti Iyer,Female,37,35-44,Kolkata,West Bengal,Platinum,Free,2023-01-02,36,10,20961,2096,86,2025-10-06,Medium,Store,3,7,Passive,Yes
+CU3584,Isha Rao,Female,22,18-24,Ahmedabad,Gujarat,Silver,Annual,2024-09-01,16,10,18385,1838,53,2025-11-08,Low,Website,1,6,Detractor,No
+CU3585,Ananya Sharma,Female,38,35-44,Ahmedabad,Gujarat,Bronze,Free,2021-07-04,54,2,1428,714,172,2025-07-12,High,Mobile App,2,7,Passive,Yes
+CU3586,Mohit Patel,Male,45,45-54,Lucknow,Uttar Pradesh,Bronze,Annual,2022-05-04,44,2,2070,1035,73,2025-10-19,Medium,Mobile App,0,7,Passive,No
+CU3587,Kritika Malhotra,Female,24,18-24,Delhi,Delhi,Silver,Monthly,2023-12-02,25,10,10301,1030,63,2025-10-29,Medium,Mobile App,2,8,Passive,No
+CU3588,Rahul Verma,Male,40,35-44,Hyderabad,Telangana,Gold,Annual,2025-04-02,9,13,31801,2446,60,2025-11-01,Medium,Website,6,5,Detractor,No
+CU3589,Deepak Chopra,Male,41,35-44,Hyderabad,Telangana,Bronze,Free,2024-05-02,20,3,3906,1302,11,2025-12-20,Low,Website,0,4,Detractor,Yes
+CU3590,Vivaan Bose,Male,26,25-34,Chennai,Tamil Nadu,Gold,Free,2022-12-03,37,9,10775,1197,16,2025-12-15,Low,Website,3,6,Detractor,Yes
+CU3591,Rahul Banerjee,Male,20,18-24,Kolkata,West Bengal,Silver,Free,2024-04-02,21,11,18535,1685,39,2025-11-22,Low,Mobile App,2,9,Promoter,No
+CU3592,Tanvi Nair,Female,50,45-54,Ahmedabad,Gujarat,Silver,Annual,2021-03-04,58,12,12755,1063,163,2025-07-21,Low,Store,2,9,Promoter,Yes
+CU3593,Karan Mehta,Male,49,45-54,Pune,Maharashtra,Bronze,Free,2024-08-02,17,1,748,748,19,2025-12-12,Low,Mobile App,1,5,Detractor,Yes
+CU3594,Preeti Kapoor,Female,21,18-24,Jaipur,Rajasthan,Silver,Free,2024-01-02,24,14,23108,1651,94,2025-09-28,Medium,Website,0,6,Detractor,No
+CU3595,Riya Joshi,Female,21,18-24,Chennai,Tamil Nadu,Silver,Monthly,2024-01-02,24,12,20450,1704,26,2025-12-05,Low,Mobile App,1,7,Passive,No
+CU3596,Kavya Singh,Female,47,45-54,Hyderabad,Telangana,Silver,Annual,2025-07-02,6,9,13401,1489,6,2025-12-25,Medium,Store,2,5,Detractor,No
+CU3597,Karan Nair,Male,50,45-54,Mumbai,Maharashtra,Gold,Monthly,2023-05-04,32,10,14237,1424,42,2025-11-19,Medium,Mobile App,1,7,Passive,No
+CU3598,Diya Mehta,Female,55,55+,Mumbai,Maharashtra,Silver,Monthly,2022-08-03,41,13,22534,1733,48,2025-11-13,Medium,Mobile App,0,9,Promoter,No
+CU3599,Ankit Chopra,Male,52,45-54,Kolkata,West Bengal,Silver,Monthly,2022-05-04,44,3,6921,2307,121,2025-09-01,Medium,Mobile App,1,6,Detractor,No
+CU3600,Vikram Patel,Male,41,35-44,Kolkata,West Bengal,Platinum,Annual,2023-09-02,28,14,41653,2975,65,2025-10-27,Medium,Website,2,6,Detractor,No

@@ -1,0 +1,109 @@
+Year,Quarter,Item,ItemType,ItemOrder,Amount
+2023,Q1,Opening Cash,Opening,0,250.0
+2023,Q1,Sales Receipts,Increase,1,616.94
+2023,Q1,Other Income,Increase,2,29.65
+2023,Q1,Supplier Payments,Decrease,3,-388.09
+2023,Q1,Salaries,Decrease,4,-109.49
+2023,Q1,Rent & Utilities,Decrease,5,-23.56
+2023,Q1,Marketing Spend,Decrease,6,-35.74
+2023,Q1,Loan Repayment,Decrease,7,-27.75
+2023,Q1,Taxes Paid,Decrease,8,-31.34
+2023,Q2,Opening Cash,Opening,0,280.62
+2023,Q2,Sales Receipts,Increase,1,596.18
+2023,Q2,Other Income,Increase,2,17.44
+2023,Q2,Supplier Payments,Decrease,3,-353.35
+2023,Q2,Salaries,Decrease,4,-124.2
+2023,Q2,Rent & Utilities,Decrease,5,-23.47
+2023,Q2,Marketing Spend,Decrease,6,-46.5
+2023,Q2,Loan Repayment,Decrease,7,-32.84
+2023,Q2,Taxes Paid,Decrease,8,-20.34
+2023,Q3,Opening Cash,Opening,0,293.54
+2023,Q3,Sales Receipts,Increase,1,611.59
+2023,Q3,Other Income,Increase,2,32.96
+2023,Q3,Supplier Payments,Decrease,3,-367.5
+2023,Q3,Salaries,Decrease,4,-95.49
+2023,Q3,Rent & Utilities,Decrease,5,-31.4
+2023,Q3,Marketing Spend,Decrease,6,-40.61
+2023,Q3,Loan Repayment,Decrease,7,-36.7
+2023,Q3,Taxes Paid,Decrease,8,-18.11
+2023,Q4,Opening Cash,Opening,0,348.28
+2023,Q4,Sales Receipts,Increase,1,553.65
+2023,Q4,Other Income,Increase,2,15.73
+2023,Q4,Supplier Payments,Decrease,3,-383.7
+2023,Q4,Salaries,Decrease,4,-117.09
+2023,Q4,Rent & Utilities,Decrease,5,-24.38
+2023,Q4,Marketing Spend,Decrease,6,-53.32
+2023,Q4,Loan Repayment,Decrease,7,-26.05
+2023,Q4,Taxes Paid,Decrease,8,-23.48
+2024,Q1,Opening Cash,Opening,0,289.64
+2024,Q1,Sales Receipts,Increase,1,658.21
+2024,Q1,Other Income,Increase,2,26.02
+2024,Q1,Supplier Payments,Decrease,3,-377.12
+2024,Q1,Salaries,Decrease,4,-109.14
+2024,Q1,Rent & Utilities,Decrease,5,-35.91
+2024,Q1,Marketing Spend,Decrease,6,-47.6
+2024,Q1,Loan Repayment,Decrease,7,-30.77
+2024,Q1,Taxes Paid,Decrease,8,-34.94
+2024,Q2,Opening Cash,Opening,0,338.39
+2024,Q2,Sales Receipts,Increase,1,620.91
+2024,Q2,Other Income,Increase,2,17.38
+2024,Q2,Supplier Payments,Decrease,3,-364.59
+2024,Q2,Salaries,Decrease,4,-131.58
+2024,Q2,Rent & Utilities,Decrease,5,-36.95
+2024,Q2,Marketing Spend,Decrease,6,-57.15
+2024,Q2,Loan Repayment,Decrease,7,-42.31
+2024,Q2,Taxes Paid,Decrease,8,-37.55
+2024,Q3,Opening Cash,Opening,0,306.55
+2024,Q3,Sales Receipts,Increase,1,581.73
+2024,Q3,Other Income,Increase,2,18.28
+2024,Q3,Supplier Payments,Decrease,3,-391.11
+2024,Q3,Salaries,Decrease,4,-119.63
+2024,Q3,Rent & Utilities,Decrease,5,-32.87
+2024,Q3,Marketing Spend,Decrease,6,-54.31
+2024,Q3,Loan Repayment,Decrease,7,-32.8
+2024,Q3,Taxes Paid,Decrease,8,-25.09
+2024,Q4,Opening Cash,Opening,0,250.75
+2024,Q4,Sales Receipts,Increase,1,602.64
+2024,Q4,Other Income,Increase,2,36.08
+2024,Q4,Supplier Payments,Decrease,3,-423.2
+2024,Q4,Salaries,Decrease,4,-132.67
+2024,Q4,Rent & Utilities,Decrease,5,-30.01
+2024,Q4,Marketing Spend,Decrease,6,-34.25
+2024,Q4,Loan Repayment,Decrease,7,-28.54
+2024,Q4,Taxes Paid,Decrease,8,-23.91
+2025,Q1,Opening Cash,Opening,0,216.89
+2025,Q1,Sales Receipts,Increase,1,722.85
+2025,Q1,Other Income,Increase,2,33.23
+2025,Q1,Supplier Payments,Decrease,3,-430.71
+2025,Q1,Salaries,Decrease,4,-121.34
+2025,Q1,Rent & Utilities,Decrease,5,-39.57
+2025,Q1,Marketing Spend,Decrease,6,-42.78
+2025,Q1,Loan Repayment,Decrease,7,-33.67
+2025,Q1,Taxes Paid,Decrease,8,-32.9
+2025,Q2,Opening Cash,Opening,0,272.0
+2025,Q2,Sales Receipts,Increase,1,733.27
+2025,Q2,Other Income,Increase,2,43.91
+2025,Q2,Supplier Payments,Decrease,3,-398.7
+2025,Q2,Salaries,Decrease,4,-135.89
+2025,Q2,Rent & Utilities,Decrease,5,-32.18
+2025,Q2,Marketing Spend,Decrease,6,-55.05
+2025,Q2,Loan Repayment,Decrease,7,-45.54
+2025,Q2,Taxes Paid,Decrease,8,-39.45
+2025,Q3,Opening Cash,Opening,0,342.37
+2025,Q3,Sales Receipts,Increase,1,739.04
+2025,Q3,Other Income,Increase,2,37.2
+2025,Q3,Supplier Payments,Decrease,3,-456.47
+2025,Q3,Salaries,Decrease,4,-139.56
+2025,Q3,Rent & Utilities,Decrease,5,-30.83
+2025,Q3,Marketing Spend,Decrease,6,-33.39
+2025,Q3,Loan Repayment,Decrease,7,-37.25
+2025,Q3,Taxes Paid,Decrease,8,-33.48
+2025,Q4,Opening Cash,Opening,0,387.63
+2025,Q4,Sales Receipts,Increase,1,713.27
+2025,Q4,Other Income,Increase,2,26.4
+2025,Q4,Supplier Payments,Decrease,3,-400.25
+2025,Q4,Salaries,Decrease,4,-114.22
+2025,Q4,Rent & Utilities,Decrease,5,-29.58
+2025,Q4,Marketing Spend,Decrease,6,-41.3
+2025,Q4,Loan Repayment,Decrease,7,-37.63
+2025,Q4,Taxes Paid,Decrease,8,-30.06

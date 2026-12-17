@@ -1,0 +1,121 @@
+State,Region,Country,Year,SalesLakhs,Customers,SalesPerCapitaIndex,SatisfactionIndex
+Andhra Pradesh,South,India,2022,214.03,14488,40.38,59.8
+Andhra Pradesh,South,India,2023,251.08,18643,47.37,79.1
+Andhra Pradesh,South,India,2024,250.16,15117,47.2,77.9
+Andhra Pradesh,South,India,2025,280.37,22765,52.9,90.4
+Arunachal Pradesh,East,India,2022,23.37,1881,137.47,93.4
+Arunachal Pradesh,East,India,2023,25.81,2174,151.82,60.7
+Arunachal Pradesh,East,India,2024,29.95,2144,176.18,80.0
+Arunachal Pradesh,East,India,2025,29.54,2584,173.76,62.6
+Assam,East,India,2022,189.19,11470,54.05,72.1
+Assam,East,India,2023,195.54,14760,55.87,59.6
+Assam,East,India,2024,212.08,17720,60.59,65.5
+Assam,East,India,2025,232.46,16181,66.42,61.0
+Bihar,East,India,2022,418.26,30542,33.73,67.3
+Bihar,East,India,2023,455.15,40489,36.71,80.5
+Bihar,East,India,2024,475.65,32735,38.36,71.1
+Bihar,East,India,2025,554.14,33332,44.69,71.1
+Chhattisgarh,Central,India,2022,162.78,12800,56.13,58.9
+Chhattisgarh,Central,India,2023,184.08,14871,63.48,73.7
+Chhattisgarh,Central,India,2024,201.45,12620,69.47,91.0
+Chhattisgarh,Central,India,2025,210.33,15502,72.53,77.1
+Goa,West,India,2022,21.24,1504,132.75,72.7
+Goa,West,India,2023,23.28,1711,145.5,73.3
+Goa,West,India,2024,24.06,1754,150.37,77.7
+Goa,West,India,2025,25.53,1997,159.56,89.9
+Gujarat,West,India,2022,298.56,22542,42.65,87.0
+Gujarat,West,India,2023,363.85,30801,51.98,79.3
+Gujarat,West,India,2024,373.32,29354,53.33,88.2
+Gujarat,West,India,2025,441.27,39158,63.04,60.9
+Haryana,North,India,2022,163.72,12468,56.46,66.8
+Haryana,North,India,2023,191.09,16456,65.89,89.5
+Haryana,North,India,2024,216.12,19237,74.52,78.3
+Haryana,North,India,2025,239.29,20223,82.51,59.9
+Himachal Pradesh,North,India,2022,62.39,4976,83.19,61.7
+Himachal Pradesh,North,India,2023,72.65,6202,96.87,81.1
+Himachal Pradesh,North,India,2024,83.29,6572,111.05,84.6
+Himachal Pradesh,North,India,2025,88.89,5650,118.52,94.0
+Jharkhand,East,India,2022,169.72,13249,44.66,66.7
+Jharkhand,East,India,2023,191.8,16465,50.47,75.5
+Jharkhand,East,India,2024,203.95,17733,53.67,82.5
+Jharkhand,East,India,2025,224.4,18707,59.05,88.1
+Karnataka,South,India,2022,228.59,16770,34.12,68.9
+Karnataka,South,India,2023,248.99,21799,37.16,63.2
+Karnataka,South,India,2024,276.47,23313,41.26,62.1
+Karnataka,South,India,2025,301.51,24225,45.0,74.5
+Kerala,South,India,2022,154.99,12260,44.28,74.6
+Kerala,South,India,2023,164.03,10748,46.87,63.6
+Kerala,South,India,2024,174.65,12300,49.9,63.5
+Kerala,South,India,2025,193.2,14547,55.2,60.7
+Madhya Pradesh,Central,India,2022,344.36,29683,40.51,66.5
+Madhya Pradesh,Central,India,2023,381.21,28452,44.85,84.8
+Madhya Pradesh,Central,India,2024,427.75,37110,50.32,74.8
+Madhya Pradesh,Central,India,2025,420.4,25308,49.46,76.8
+Maharashtra,West,India,2022,451.45,38784,35.83,80.5
+Maharashtra,West,India,2023,489.35,41088,38.84,86.9
+Maharashtra,West,India,2024,528.53,42360,41.95,89.6
+Maharashtra,West,India,2025,571.3,35628,45.34,77.2
+Manipur,East,India,2022,25.68,2052,80.25,82.1
+Manipur,East,India,2023,26.88,2055,84.0,82.7
+Manipur,East,India,2024,32.49,2672,101.53,77.4
+Manipur,East,India,2025,34.13,2843,106.66,69.2
+Meghalaya,East,India,2022,34.83,2989,102.44,85.8
+Meghalaya,East,India,2023,35.67,3094,104.91,59.5
+Meghalaya,East,India,2024,43.98,3916,129.35,69.4
+Meghalaya,East,India,2025,43.49,3172,127.91,77.8
+Mizoram,East,India,2022,15.94,1118,132.83,75.5
+Mizoram,East,India,2023,18.31,1205,152.58,74.6
+Mizoram,East,India,2024,18.41,1596,153.42,86.2
+Mizoram,East,India,2025,20.61,1498,171.75,88.6
+Nagaland,East,India,2022,24.27,2061,110.32,87.8
+Nagaland,East,India,2023,25.59,1843,116.32,91.7
+Nagaland,East,India,2024,29.04,2454,132.0,55.7
+Nagaland,East,India,2025,31.09,2212,141.32,75.8
+Odisha,East,India,2022,193.24,15643,42.01,81.6
+Odisha,East,India,2023,205.71,16731,44.72,77.4
+Odisha,East,India,2024,230.81,14519,50.18,82.2
+Odisha,East,India,2025,258.83,23225,56.27,88.9
+Punjab,North,India,2022,132.0,9965,44.0,73.3
+Punjab,North,India,2023,150.39,10712,50.13,63.0
+Punjab,North,India,2024,156.43,11049,52.14,79.5
+Punjab,North,India,2025,168.01,11079,56.0,74.9
+Rajasthan,North,India,2022,360.01,28795,44.45,86.8
+Rajasthan,North,India,2023,390.0,26069,48.15,86.2
+Rajasthan,North,India,2024,390.93,26285,48.26,74.6
+Rajasthan,North,India,2025,446.21,39860,55.09,86.9
+Sikkim,East,India,2022,13.23,973,189.0,79.9
+Sikkim,East,India,2023,13.37,1150,191.0,76.2
+Sikkim,East,India,2024,15.92,1113,227.43,68.6
+Sikkim,East,India,2025,15.99,1111,228.43,73.1
+Tamil Nadu,South,India,2022,306.68,25337,39.83,81.0
+Tamil Nadu,South,India,2023,363.9,25489,47.26,71.8
+Tamil Nadu,South,India,2024,383.18,23475,49.76,82.7
+Tamil Nadu,South,India,2025,454.23,29131,58.99,93.9
+Telangana,South,India,2022,159.35,11408,41.93,66.8
+Telangana,South,India,2023,164.08,11339,43.18,78.3
+Telangana,South,India,2024,175.72,11210,46.24,84.7
+Telangana,South,India,2025,202.57,13254,53.31,63.9
+Tripura,East,India,2022,31.79,2483,75.69,94.8
+Tripura,East,India,2023,35.95,3216,85.6,78.8
+Tripura,East,India,2024,35.63,2396,84.83,59.2
+Tripura,East,India,2025,38.91,2686,92.64,85.2
+Uttar Pradesh,North,India,2022,568.97,41138,24.21,90.0
+Uttar Pradesh,North,India,2023,620.42,54958,26.4,66.4
+Uttar Pradesh,North,India,2024,766.92,66868,32.63,79.8
+Uttar Pradesh,North,India,2025,826.76,61567,35.18,71.6
+Uttarakhand,North,India,2022,70.35,5446,61.17,76.4
+Uttarakhand,North,India,2023,75.61,5216,65.75,91.4
+Uttarakhand,North,India,2024,83.71,6401,72.79,69.6
+Uttarakhand,North,India,2025,88.98,7428,77.37,86.0
+West Bengal,East,India,2022,305.13,25195,30.82,67.0
+West Bengal,East,India,2023,306.12,23735,30.92,71.4
+West Bengal,East,India,2024,357.3,28758,36.09,77.4
+West Bengal,East,India,2025,413.55,31538,41.77,78.5
+Delhi,North,India,2022,123.76,8612,61.88,92.9
+Delhi,North,India,2023,144.44,12617,72.22,80.6
+Delhi,North,India,2024,144.02,9366,72.01,67.3
+Delhi,North,India,2025,166.48,11881,83.24,55.3
+Jammu and Kashmir,North,India,2022,73.14,6136,56.26,61.7
+Jammu and Kashmir,North,India,2023,81.76,6222,62.89,59.6
+Jammu and Kashmir,North,India,2024,87.01,5592,66.93,59.9
+Jammu and Kashmir,North,India,2025,98.05,7002,75.42,92.2

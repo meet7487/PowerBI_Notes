@@ -1,0 +1,2401 @@
+StudentID,StudentName,Class,Term,ExamDate,Subject,Marks
+S2001,Sandeep Rao,Class 12,Term 1,2024-07-31,Mathematics,50
+S2001,Sandeep Rao,Class 12,Term 1,2024-07-31,Science,41
+S2001,Sandeep Rao,Class 12,Term 1,2024-07-31,English,55
+S2001,Sandeep Rao,Class 12,Term 1,2024-07-31,History,53
+S2001,Sandeep Rao,Class 12,Term 1,2024-07-31,Computer Science,64
+S2001,Sandeep Rao,Class 12,Term 2,2024-10-31,Mathematics,52
+S2001,Sandeep Rao,Class 12,Term 2,2024-10-31,Science,46
+S2001,Sandeep Rao,Class 12,Term 2,2024-10-31,English,77
+S2001,Sandeep Rao,Class 12,Term 2,2024-10-31,History,62
+S2001,Sandeep Rao,Class 12,Term 2,2024-10-31,Computer Science,67
+S2001,Sandeep Rao,Class 12,Term 3,2025-01-31,Mathematics,56
+S2001,Sandeep Rao,Class 12,Term 3,2025-01-31,Science,47
+S2001,Sandeep Rao,Class 12,Term 3,2025-01-31,English,63
+S2001,Sandeep Rao,Class 12,Term 3,2025-01-31,History,63
+S2001,Sandeep Rao,Class 12,Term 3,2025-01-31,Computer Science,64
+S2001,Sandeep Rao,Class 12,Term 4,2025-03-31,Mathematics,55
+S2001,Sandeep Rao,Class 12,Term 4,2025-03-31,Science,56
+S2001,Sandeep Rao,Class 12,Term 4,2025-03-31,English,69
+S2001,Sandeep Rao,Class 12,Term 4,2025-03-31,History,58
+S2001,Sandeep Rao,Class 12,Term 4,2025-03-31,Computer Science,64
+S2002,Aarav Nair,Class 11,Term 1,2024-07-31,Mathematics,35
+S2002,Aarav Nair,Class 11,Term 1,2024-07-31,Science,56
+S2002,Aarav Nair,Class 11,Term 1,2024-07-31,English,53
+S2002,Aarav Nair,Class 11,Term 1,2024-07-31,History,54
+S2002,Aarav Nair,Class 11,Term 1,2024-07-31,Computer Science,58
+S2002,Aarav Nair,Class 11,Term 2,2024-10-31,Mathematics,46
+S2002,Aarav Nair,Class 11,Term 2,2024-10-31,Science,52
+S2002,Aarav Nair,Class 11,Term 2,2024-10-31,English,62
+S2002,Aarav Nair,Class 11,Term 2,2024-10-31,History,53
+S2002,Aarav Nair,Class 11,Term 2,2024-10-31,Computer Science,63
+S2002,Aarav Nair,Class 11,Term 3,2025-01-31,Mathematics,45
+S2002,Aarav Nair,Class 11,Term 3,2025-01-31,Science,52
+S2002,Aarav Nair,Class 11,Term 3,2025-01-31,English,59
+S2002,Aarav Nair,Class 11,Term 3,2025-01-31,History,57
+S2002,Aarav Nair,Class 11,Term 3,2025-01-31,Computer Science,63
+S2002,Aarav Nair,Class 11,Term 4,2025-03-31,Mathematics,55
+S2002,Aarav Nair,Class 11,Term 4,2025-03-31,Science,52
+S2002,Aarav Nair,Class 11,Term 4,2025-03-31,English,64
+S2002,Aarav Nair,Class 11,Term 4,2025-03-31,History,61
+S2002,Aarav Nair,Class 11,Term 4,2025-03-31,Computer Science,73
+S2003,Simran Pillai,Class 9,Term 1,2024-07-31,Mathematics,53
+S2003,Simran Pillai,Class 9,Term 1,2024-07-31,Science,49
+S2003,Simran Pillai,Class 9,Term 1,2024-07-31,English,45
+S2003,Simran Pillai,Class 9,Term 1,2024-07-31,History,39
+S2003,Simran Pillai,Class 9,Term 1,2024-07-31,Computer Science,58
+S2003,Simran Pillai,Class 9,Term 2,2024-10-31,Mathematics,60
+S2003,Simran Pillai,Class 9,Term 2,2024-10-31,Science,48
+S2003,Simran Pillai,Class 9,Term 2,2024-10-31,English,47
+S2003,Simran Pillai,Class 9,Term 2,2024-10-31,History,34
+S2003,Simran Pillai,Class 9,Term 2,2024-10-31,Computer Science,60
+S2003,Simran Pillai,Class 9,Term 3,2025-01-31,Mathematics,67
+S2003,Simran Pillai,Class 9,Term 3,2025-01-31,Science,50
+S2003,Simran Pillai,Class 9,Term 3,2025-01-31,English,50
+S2003,Simran Pillai,Class 9,Term 3,2025-01-31,History,49
+S2003,Simran Pillai,Class 9,Term 3,2025-01-31,Computer Science,57
+S2003,Simran Pillai,Class 9,Term 4,2025-03-31,Mathematics,64
+S2003,Simran Pillai,Class 9,Term 4,2025-03-31,Science,39
+S2003,Simran Pillai,Class 9,Term 4,2025-03-31,English,54
+S2003,Simran Pillai,Class 9,Term 4,2025-03-31,History,44
+S2003,Simran Pillai,Class 9,Term 4,2025-03-31,Computer Science,59
+S2004,Divya Yadav,Class 11,Term 1,2024-07-31,Mathematics,41
+S2004,Divya Yadav,Class 11,Term 1,2024-07-31,Science,39
+S2004,Divya Yadav,Class 11,Term 1,2024-07-31,English,47
+S2004,Divya Yadav,Class 11,Term 1,2024-07-31,History,39
+S2004,Divya Yadav,Class 11,Term 1,2024-07-31,Computer Science,56
+S2004,Divya Yadav,Class 11,Term 2,2024-10-31,Mathematics,43
+S2004,Divya Yadav,Class 11,Term 2,2024-10-31,Science,41
+S2004,Divya Yadav,Class 11,Term 2,2024-10-31,English,45
+S2004,Divya Yadav,Class 11,Term 2,2024-10-31,History,53
+S2004,Divya Yadav,Class 11,Term 2,2024-10-31,Computer Science,63
+S2004,Divya Yadav,Class 11,Term 3,2025-01-31,Mathematics,50
+S2004,Divya Yadav,Class 11,Term 3,2025-01-31,Science,47
+S2004,Divya Yadav,Class 11,Term 3,2025-01-31,English,53
+S2004,Divya Yadav,Class 11,Term 3,2025-01-31,History,46
+S2004,Divya Yadav,Class 11,Term 3,2025-01-31,Computer Science,74
+S2004,Divya Yadav,Class 11,Term 4,2025-03-31,Mathematics,57
+S2004,Divya Yadav,Class 11,Term 4,2025-03-31,Science,55
+S2004,Divya Yadav,Class 11,Term 4,2025-03-31,English,51
+S2004,Divya Yadav,Class 11,Term 4,2025-03-31,History,52
+S2004,Divya Yadav,Class 11,Term 4,2025-03-31,Computer Science,60
+S2005,Aarav Kapoor,Class 11,Term 1,2024-07-31,Mathematics,58
+S2005,Aarav Kapoor,Class 11,Term 1,2024-07-31,Science,38
+S2005,Aarav Kapoor,Class 11,Term 1,2024-07-31,English,59
+S2005,Aarav Kapoor,Class 11,Term 1,2024-07-31,History,54
+S2005,Aarav Kapoor,Class 11,Term 1,2024-07-31,Computer Science,61
+S2005,Aarav Kapoor,Class 11,Term 2,2024-10-31,Mathematics,66
+S2005,Aarav Kapoor,Class 11,Term 2,2024-10-31,Science,41
+S2005,Aarav Kapoor,Class 11,Term 2,2024-10-31,English,61
+S2005,Aarav Kapoor,Class 11,Term 2,2024-10-31,History,49
+S2005,Aarav Kapoor,Class 11,Term 2,2024-10-31,Computer Science,55
+S2005,Aarav Kapoor,Class 11,Term 3,2025-01-31,Mathematics,70
+S2005,Aarav Kapoor,Class 11,Term 3,2025-01-31,Science,50
+S2005,Aarav Kapoor,Class 11,Term 3,2025-01-31,English,61
+S2005,Aarav Kapoor,Class 11,Term 3,2025-01-31,History,48
+S2005,Aarav Kapoor,Class 11,Term 3,2025-01-31,Computer Science,60
+S2005,Aarav Kapoor,Class 11,Term 4,2025-03-31,Mathematics,68
+S2005,Aarav Kapoor,Class 11,Term 4,2025-03-31,Science,48
+S2005,Aarav Kapoor,Class 11,Term 4,2025-03-31,English,58
+S2005,Aarav Kapoor,Class 11,Term 4,2025-03-31,History,52
+S2005,Aarav Kapoor,Class 11,Term 4,2025-03-31,Computer Science,65
+S2006,Rahul Reddy,Class 10,Term 1,2024-07-31,Mathematics,53
+S2006,Rahul Reddy,Class 10,Term 1,2024-07-31,Science,55
+S2006,Rahul Reddy,Class 10,Term 1,2024-07-31,English,68
+S2006,Rahul Reddy,Class 10,Term 1,2024-07-31,History,43
+S2006,Rahul Reddy,Class 10,Term 1,2024-07-31,Computer Science,56
+S2006,Rahul Reddy,Class 10,Term 2,2024-10-31,Mathematics,63
+S2006,Rahul Reddy,Class 10,Term 2,2024-10-31,Science,55
+S2006,Rahul Reddy,Class 10,Term 2,2024-10-31,English,67
+S2006,Rahul Reddy,Class 10,Term 2,2024-10-31,History,44
+S2006,Rahul Reddy,Class 10,Term 2,2024-10-31,Computer Science,63
+S2006,Rahul Reddy,Class 10,Term 3,2025-01-31,Mathematics,58
+S2006,Rahul Reddy,Class 10,Term 3,2025-01-31,Science,41
+S2006,Rahul Reddy,Class 10,Term 3,2025-01-31,English,74
+S2006,Rahul Reddy,Class 10,Term 3,2025-01-31,History,44
+S2006,Rahul Reddy,Class 10,Term 3,2025-01-31,Computer Science,68
+S2006,Rahul Reddy,Class 10,Term 4,2025-03-31,Mathematics,70
+S2006,Rahul Reddy,Class 10,Term 4,2025-03-31,Science,65
+S2006,Rahul Reddy,Class 10,Term 4,2025-03-31,English,74
+S2006,Rahul Reddy,Class 10,Term 4,2025-03-31,History,44
+S2006,Rahul Reddy,Class 10,Term 4,2025-03-31,Computer Science,59
+S2007,Aadhya Chopra,Class 12,Term 1,2024-07-31,Mathematics,33
+S2007,Aadhya Chopra,Class 12,Term 1,2024-07-31,Science,53
+S2007,Aadhya Chopra,Class 12,Term 1,2024-07-31,English,49
+S2007,Aadhya Chopra,Class 12,Term 1,2024-07-31,History,42
+S2007,Aadhya Chopra,Class 12,Term 1,2024-07-31,Computer Science,31
+S2007,Aadhya Chopra,Class 12,Term 2,2024-10-31,Mathematics,41
+S2007,Aadhya Chopra,Class 12,Term 2,2024-10-31,Science,44
+S2007,Aadhya Chopra,Class 12,Term 2,2024-10-31,English,37
+S2007,Aadhya Chopra,Class 12,Term 2,2024-10-31,History,41
+S2007,Aadhya Chopra,Class 12,Term 2,2024-10-31,Computer Science,31
+S2007,Aadhya Chopra,Class 12,Term 3,2025-01-31,Mathematics,41
+S2007,Aadhya Chopra,Class 12,Term 3,2025-01-31,Science,52
+S2007,Aadhya Chopra,Class 12,Term 3,2025-01-31,English,53
+S2007,Aadhya Chopra,Class 12,Term 3,2025-01-31,History,47
+S2007,Aadhya Chopra,Class 12,Term 3,2025-01-31,Computer Science,36
+S2007,Aadhya Chopra,Class 12,Term 4,2025-03-31,Mathematics,41
+S2007,Aadhya Chopra,Class 12,Term 4,2025-03-31,Science,55
+S2007,Aadhya Chopra,Class 12,Term 4,2025-03-31,English,48
+S2007,Aadhya Chopra,Class 12,Term 4,2025-03-31,History,36
+S2007,Aadhya Chopra,Class 12,Term 4,2025-03-31,Computer Science,36
+S2008,Suresh Chopra,Class 10,Term 1,2024-07-31,Mathematics,59
+S2008,Suresh Chopra,Class 10,Term 1,2024-07-31,Science,48
+S2008,Suresh Chopra,Class 10,Term 1,2024-07-31,English,76
+S2008,Suresh Chopra,Class 10,Term 1,2024-07-31,History,68
+S2008,Suresh Chopra,Class 10,Term 1,2024-07-31,Computer Science,71
+S2008,Suresh Chopra,Class 10,Term 2,2024-10-31,Mathematics,49
+S2008,Suresh Chopra,Class 10,Term 2,2024-10-31,Science,59
+S2008,Suresh Chopra,Class 10,Term 2,2024-10-31,English,82
+S2008,Suresh Chopra,Class 10,Term 2,2024-10-31,History,78
+S2008,Suresh Chopra,Class 10,Term 2,2024-10-31,Computer Science,67
+S2008,Suresh Chopra,Class 10,Term 3,2025-01-31,Mathematics,71
+S2008,Suresh Chopra,Class 10,Term 3,2025-01-31,Science,51
+S2008,Suresh Chopra,Class 10,Term 3,2025-01-31,English,74
+S2008,Suresh Chopra,Class 10,Term 3,2025-01-31,History,77
+S2008,Suresh Chopra,Class 10,Term 3,2025-01-31,Computer Science,81
+S2008,Suresh Chopra,Class 10,Term 4,2025-03-31,Mathematics,70
+S2008,Suresh Chopra,Class 10,Term 4,2025-03-31,Science,60
+S2008,Suresh Chopra,Class 10,Term 4,2025-03-31,English,84
+S2008,Suresh Chopra,Class 10,Term 4,2025-03-31,History,73
+S2008,Suresh Chopra,Class 10,Term 4,2025-03-31,Computer Science,73
+S2009,Rahul Yadav,Class 9,Term 1,2024-07-31,Mathematics,30
+S2009,Rahul Yadav,Class 9,Term 1,2024-07-31,Science,31
+S2009,Rahul Yadav,Class 9,Term 1,2024-07-31,English,50
+S2009,Rahul Yadav,Class 9,Term 1,2024-07-31,History,50
+S2009,Rahul Yadav,Class 9,Term 1,2024-07-31,Computer Science,51
+S2009,Rahul Yadav,Class 9,Term 2,2024-10-31,Mathematics,38
+S2009,Rahul Yadav,Class 9,Term 2,2024-10-31,Science,60
+S2009,Rahul Yadav,Class 9,Term 2,2024-10-31,English,59
+S2009,Rahul Yadav,Class 9,Term 2,2024-10-31,History,62
+S2009,Rahul Yadav,Class 9,Term 2,2024-10-31,Computer Science,38
+S2009,Rahul Yadav,Class 9,Term 3,2025-01-31,Mathematics,45
+S2009,Rahul Yadav,Class 9,Term 3,2025-01-31,Science,41
+S2009,Rahul Yadav,Class 9,Term 3,2025-01-31,English,65
+S2009,Rahul Yadav,Class 9,Term 3,2025-01-31,History,56
+S2009,Rahul Yadav,Class 9,Term 3,2025-01-31,Computer Science,58
+S2009,Rahul Yadav,Class 9,Term 4,2025-03-31,Mathematics,39
+S2009,Rahul Yadav,Class 9,Term 4,2025-03-31,Science,54
+S2009,Rahul Yadav,Class 9,Term 4,2025-03-31,English,58
+S2009,Rahul Yadav,Class 9,Term 4,2025-03-31,History,62
+S2009,Rahul Yadav,Class 9,Term 4,2025-03-31,Computer Science,60
+S2010,Pooja Shah,Class 11,Term 1,2024-07-31,Mathematics,70
+S2010,Pooja Shah,Class 11,Term 1,2024-07-31,Science,61
+S2010,Pooja Shah,Class 11,Term 1,2024-07-31,English,59
+S2010,Pooja Shah,Class 11,Term 1,2024-07-31,History,62
+S2010,Pooja Shah,Class 11,Term 1,2024-07-31,Computer Science,69
+S2010,Pooja Shah,Class 11,Term 2,2024-10-31,Mathematics,70
+S2010,Pooja Shah,Class 11,Term 2,2024-10-31,Science,58
+S2010,Pooja Shah,Class 11,Term 2,2024-10-31,English,68
+S2010,Pooja Shah,Class 11,Term 2,2024-10-31,History,70
+S2010,Pooja Shah,Class 11,Term 2,2024-10-31,Computer Science,64
+S2010,Pooja Shah,Class 11,Term 3,2025-01-31,Mathematics,68
+S2010,Pooja Shah,Class 11,Term 3,2025-01-31,Science,68
+S2010,Pooja Shah,Class 11,Term 3,2025-01-31,English,67
+S2010,Pooja Shah,Class 11,Term 3,2025-01-31,History,80
+S2010,Pooja Shah,Class 11,Term 3,2025-01-31,Computer Science,59
+S2010,Pooja Shah,Class 11,Term 4,2025-03-31,Mathematics,78
+S2010,Pooja Shah,Class 11,Term 4,2025-03-31,Science,65
+S2010,Pooja Shah,Class 11,Term 4,2025-03-31,English,63
+S2010,Pooja Shah,Class 11,Term 4,2025-03-31,History,85
+S2010,Pooja Shah,Class 11,Term 4,2025-03-31,Computer Science,72
+S2011,Rohan Singh,Class 10,Term 1,2024-07-31,Mathematics,34
+S2011,Rohan Singh,Class 10,Term 1,2024-07-31,Science,55
+S2011,Rohan Singh,Class 10,Term 1,2024-07-31,English,64
+S2011,Rohan Singh,Class 10,Term 1,2024-07-31,History,55
+S2011,Rohan Singh,Class 10,Term 1,2024-07-31,Computer Science,51
+S2011,Rohan Singh,Class 10,Term 2,2024-10-31,Mathematics,34
+S2011,Rohan Singh,Class 10,Term 2,2024-10-31,Science,48
+S2011,Rohan Singh,Class 10,Term 2,2024-10-31,English,60
+S2011,Rohan Singh,Class 10,Term 2,2024-10-31,History,55
+S2011,Rohan Singh,Class 10,Term 2,2024-10-31,Computer Science,55
+S2011,Rohan Singh,Class 10,Term 3,2025-01-31,Mathematics,34
+S2011,Rohan Singh,Class 10,Term 3,2025-01-31,Science,55
+S2011,Rohan Singh,Class 10,Term 3,2025-01-31,English,65
+S2011,Rohan Singh,Class 10,Term 3,2025-01-31,History,54
+S2011,Rohan Singh,Class 10,Term 3,2025-01-31,Computer Science,59
+S2011,Rohan Singh,Class 10,Term 4,2025-03-31,Mathematics,36
+S2011,Rohan Singh,Class 10,Term 4,2025-03-31,Science,48
+S2011,Rohan Singh,Class 10,Term 4,2025-03-31,English,65
+S2011,Rohan Singh,Class 10,Term 4,2025-03-31,History,60
+S2011,Rohan Singh,Class 10,Term 4,2025-03-31,Computer Science,70
+S2012,Amit Desai,Class 11,Term 1,2024-07-31,Mathematics,49
+S2012,Amit Desai,Class 11,Term 1,2024-07-31,Science,41
+S2012,Amit Desai,Class 11,Term 1,2024-07-31,English,46
+S2012,Amit Desai,Class 11,Term 1,2024-07-31,History,71
+S2012,Amit Desai,Class 11,Term 1,2024-07-31,Computer Science,53
+S2012,Amit Desai,Class 11,Term 2,2024-10-31,Mathematics,57
+S2012,Amit Desai,Class 11,Term 2,2024-10-31,Science,40
+S2012,Amit Desai,Class 11,Term 2,2024-10-31,English,37
+S2012,Amit Desai,Class 11,Term 2,2024-10-31,History,76
+S2012,Amit Desai,Class 11,Term 2,2024-10-31,Computer Science,57
+S2012,Amit Desai,Class 11,Term 3,2025-01-31,Mathematics,63
+S2012,Amit Desai,Class 11,Term 3,2025-01-31,Science,46
+S2012,Amit Desai,Class 11,Term 3,2025-01-31,English,49
+S2012,Amit Desai,Class 11,Term 3,2025-01-31,History,65
+S2012,Amit Desai,Class 11,Term 3,2025-01-31,Computer Science,51
+S2012,Amit Desai,Class 11,Term 4,2025-03-31,Mathematics,67
+S2012,Amit Desai,Class 11,Term 4,2025-03-31,Science,61
+S2012,Amit Desai,Class 11,Term 4,2025-03-31,English,51
+S2012,Amit Desai,Class 11,Term 4,2025-03-31,History,74
+S2012,Amit Desai,Class 11,Term 4,2025-03-31,Computer Science,57
+S2013,Ananya Malhotra,Class 9,Term 1,2024-07-31,Mathematics,53
+S2013,Ananya Malhotra,Class 9,Term 1,2024-07-31,Science,58
+S2013,Ananya Malhotra,Class 9,Term 1,2024-07-31,English,72
+S2013,Ananya Malhotra,Class 9,Term 1,2024-07-31,History,68
+S2013,Ananya Malhotra,Class 9,Term 1,2024-07-31,Computer Science,65
+S2013,Ananya Malhotra,Class 9,Term 2,2024-10-31,Mathematics,61
+S2013,Ananya Malhotra,Class 9,Term 2,2024-10-31,Science,64
+S2013,Ananya Malhotra,Class 9,Term 2,2024-10-31,English,72
+S2013,Ananya Malhotra,Class 9,Term 2,2024-10-31,History,71
+S2013,Ananya Malhotra,Class 9,Term 2,2024-10-31,Computer Science,61
+S2013,Ananya Malhotra,Class 9,Term 3,2025-01-31,Mathematics,61
+S2013,Ananya Malhotra,Class 9,Term 3,2025-01-31,Science,54
+S2013,Ananya Malhotra,Class 9,Term 3,2025-01-31,English,77
+S2013,Ananya Malhotra,Class 9,Term 3,2025-01-31,History,62
+S2013,Ananya Malhotra,Class 9,Term 3,2025-01-31,Computer Science,67
+S2013,Ananya Malhotra,Class 9,Term 4,2025-03-31,Mathematics,64
+S2013,Ananya Malhotra,Class 9,Term 4,2025-03-31,Science,59
+S2013,Ananya Malhotra,Class 9,Term 4,2025-03-31,English,85
+S2013,Ananya Malhotra,Class 9,Term 4,2025-03-31,History,76
+S2013,Ananya Malhotra,Class 9,Term 4,2025-03-31,Computer Science,72
+S2014,Tanvi Khan,Class 10,Term 1,2024-07-31,Mathematics,52
+S2014,Tanvi Khan,Class 10,Term 1,2024-07-31,Science,28
+S2014,Tanvi Khan,Class 10,Term 1,2024-07-31,English,60
+S2014,Tanvi Khan,Class 10,Term 1,2024-07-31,History,63
+S2014,Tanvi Khan,Class 10,Term 1,2024-07-31,Computer Science,49
+S2014,Tanvi Khan,Class 10,Term 2,2024-10-31,Mathematics,48
+S2014,Tanvi Khan,Class 10,Term 2,2024-10-31,Science,27
+S2014,Tanvi Khan,Class 10,Term 2,2024-10-31,English,68
+S2014,Tanvi Khan,Class 10,Term 2,2024-10-31,History,73
+S2014,Tanvi Khan,Class 10,Term 2,2024-10-31,Computer Science,55
+S2014,Tanvi Khan,Class 10,Term 3,2025-01-31,Mathematics,59
+S2014,Tanvi Khan,Class 10,Term 3,2025-01-31,Science,26
+S2014,Tanvi Khan,Class 10,Term 3,2025-01-31,English,60
+S2014,Tanvi Khan,Class 10,Term 3,2025-01-31,History,67
+S2014,Tanvi Khan,Class 10,Term 3,2025-01-31,Computer Science,43
+S2014,Tanvi Khan,Class 10,Term 4,2025-03-31,Mathematics,55
+S2014,Tanvi Khan,Class 10,Term 4,2025-03-31,Science,37
+S2014,Tanvi Khan,Class 10,Term 4,2025-03-31,English,78
+S2014,Tanvi Khan,Class 10,Term 4,2025-03-31,History,66
+S2014,Tanvi Khan,Class 10,Term 4,2025-03-31,Computer Science,67
+S2015,Ankit Malhotra,Class 12,Term 1,2024-07-31,Mathematics,59
+S2015,Ankit Malhotra,Class 12,Term 1,2024-07-31,Science,51
+S2015,Ankit Malhotra,Class 12,Term 1,2024-07-31,English,66
+S2015,Ankit Malhotra,Class 12,Term 1,2024-07-31,History,51
+S2015,Ankit Malhotra,Class 12,Term 1,2024-07-31,Computer Science,56
+S2015,Ankit Malhotra,Class 12,Term 2,2024-10-31,Mathematics,62
+S2015,Ankit Malhotra,Class 12,Term 2,2024-10-31,Science,61
+S2015,Ankit Malhotra,Class 12,Term 2,2024-10-31,English,72
+S2015,Ankit Malhotra,Class 12,Term 2,2024-10-31,History,58
+S2015,Ankit Malhotra,Class 12,Term 2,2024-10-31,Computer Science,67
+S2015,Ankit Malhotra,Class 12,Term 3,2025-01-31,Mathematics,65
+S2015,Ankit Malhotra,Class 12,Term 3,2025-01-31,Science,60
+S2015,Ankit Malhotra,Class 12,Term 3,2025-01-31,English,72
+S2015,Ankit Malhotra,Class 12,Term 3,2025-01-31,History,55
+S2015,Ankit Malhotra,Class 12,Term 3,2025-01-31,Computer Science,62
+S2015,Ankit Malhotra,Class 12,Term 4,2025-03-31,Mathematics,64
+S2015,Ankit Malhotra,Class 12,Term 4,2025-03-31,Science,65
+S2015,Ankit Malhotra,Class 12,Term 4,2025-03-31,English,84
+S2015,Ankit Malhotra,Class 12,Term 4,2025-03-31,History,76
+S2015,Ankit Malhotra,Class 12,Term 4,2025-03-31,Computer Science,72
+S2016,Aadhya Kumar,Class 10,Term 1,2024-07-31,Mathematics,47
+S2016,Aadhya Kumar,Class 10,Term 1,2024-07-31,Science,54
+S2016,Aadhya Kumar,Class 10,Term 1,2024-07-31,English,70
+S2016,Aadhya Kumar,Class 10,Term 1,2024-07-31,History,57
+S2016,Aadhya Kumar,Class 10,Term 1,2024-07-31,Computer Science,52
+S2016,Aadhya Kumar,Class 10,Term 2,2024-10-31,Mathematics,57
+S2016,Aadhya Kumar,Class 10,Term 2,2024-10-31,Science,59
+S2016,Aadhya Kumar,Class 10,Term 2,2024-10-31,English,80
+S2016,Aadhya Kumar,Class 10,Term 2,2024-10-31,History,63
+S2016,Aadhya Kumar,Class 10,Term 2,2024-10-31,Computer Science,48
+S2016,Aadhya Kumar,Class 10,Term 3,2025-01-31,Mathematics,59
+S2016,Aadhya Kumar,Class 10,Term 3,2025-01-31,Science,64
+S2016,Aadhya Kumar,Class 10,Term 3,2025-01-31,English,84
+S2016,Aadhya Kumar,Class 10,Term 3,2025-01-31,History,77
+S2016,Aadhya Kumar,Class 10,Term 3,2025-01-31,Computer Science,61
+S2016,Aadhya Kumar,Class 10,Term 4,2025-03-31,Mathematics,58
+S2016,Aadhya Kumar,Class 10,Term 4,2025-03-31,Science,62
+S2016,Aadhya Kumar,Class 10,Term 4,2025-03-31,English,74
+S2016,Aadhya Kumar,Class 10,Term 4,2025-03-31,History,70
+S2016,Aadhya Kumar,Class 10,Term 4,2025-03-31,Computer Science,55
+S2017,Aditya Kumar,Class 10,Term 1,2024-07-31,Mathematics,86
+S2017,Aditya Kumar,Class 10,Term 1,2024-07-31,Science,81
+S2017,Aditya Kumar,Class 10,Term 1,2024-07-31,English,80
+S2017,Aditya Kumar,Class 10,Term 1,2024-07-31,History,81
+S2017,Aditya Kumar,Class 10,Term 1,2024-07-31,Computer Science,90
+S2017,Aditya Kumar,Class 10,Term 2,2024-10-31,Mathematics,88
+S2017,Aditya Kumar,Class 10,Term 2,2024-10-31,Science,73
+S2017,Aditya Kumar,Class 10,Term 2,2024-10-31,English,87
+S2017,Aditya Kumar,Class 10,Term 2,2024-10-31,History,90
+S2017,Aditya Kumar,Class 10,Term 2,2024-10-31,Computer Science,89
+S2017,Aditya Kumar,Class 10,Term 3,2025-01-31,Mathematics,82
+S2017,Aditya Kumar,Class 10,Term 3,2025-01-31,Science,81
+S2017,Aditya Kumar,Class 10,Term 3,2025-01-31,English,87
+S2017,Aditya Kumar,Class 10,Term 3,2025-01-31,History,86
+S2017,Aditya Kumar,Class 10,Term 3,2025-01-31,Computer Science,98
+S2017,Aditya Kumar,Class 10,Term 4,2025-03-31,Mathematics,90
+S2017,Aditya Kumar,Class 10,Term 4,2025-03-31,Science,73
+S2017,Aditya Kumar,Class 10,Term 4,2025-03-31,English,91
+S2017,Aditya Kumar,Class 10,Term 4,2025-03-31,History,92
+S2017,Aditya Kumar,Class 10,Term 4,2025-03-31,Computer Science,100
+S2018,Kritika Joshi,Class 11,Term 1,2024-07-31,Mathematics,54
+S2018,Kritika Joshi,Class 11,Term 1,2024-07-31,Science,56
+S2018,Kritika Joshi,Class 11,Term 1,2024-07-31,English,64
+S2018,Kritika Joshi,Class 11,Term 1,2024-07-31,History,50
+S2018,Kritika Joshi,Class 11,Term 1,2024-07-31,Computer Science,33
+S2018,Kritika Joshi,Class 11,Term 2,2024-10-31,Mathematics,54
+S2018,Kritika Joshi,Class 11,Term 2,2024-10-31,Science,51
+S2018,Kritika Joshi,Class 11,Term 2,2024-10-31,English,76
+S2018,Kritika Joshi,Class 11,Term 2,2024-10-31,History,52
+S2018,Kritika Joshi,Class 11,Term 2,2024-10-31,Computer Science,43
+S2018,Kritika Joshi,Class 11,Term 3,2025-01-31,Mathematics,63
+S2018,Kritika Joshi,Class 11,Term 3,2025-01-31,Science,44
+S2018,Kritika Joshi,Class 11,Term 3,2025-01-31,English,65
+S2018,Kritika Joshi,Class 11,Term 3,2025-01-31,History,59
+S2018,Kritika Joshi,Class 11,Term 3,2025-01-31,Computer Science,43
+S2018,Kritika Joshi,Class 11,Term 4,2025-03-31,Mathematics,66
+S2018,Kritika Joshi,Class 11,Term 4,2025-03-31,Science,50
+S2018,Kritika Joshi,Class 11,Term 4,2025-03-31,English,77
+S2018,Kritika Joshi,Class 11,Term 4,2025-03-31,History,55
+S2018,Kritika Joshi,Class 11,Term 4,2025-03-31,Computer Science,45
+S2019,Isha Kumar,Class 9,Term 1,2024-07-31,Mathematics,63
+S2019,Isha Kumar,Class 9,Term 1,2024-07-31,Science,41
+S2019,Isha Kumar,Class 9,Term 1,2024-07-31,English,42
+S2019,Isha Kumar,Class 9,Term 1,2024-07-31,History,54
+S2019,Isha Kumar,Class 9,Term 1,2024-07-31,Computer Science,55
+S2019,Isha Kumar,Class 9,Term 2,2024-10-31,Mathematics,64
+S2019,Isha Kumar,Class 9,Term 2,2024-10-31,Science,49
+S2019,Isha Kumar,Class 9,Term 2,2024-10-31,English,62
+S2019,Isha Kumar,Class 9,Term 2,2024-10-31,History,68
+S2019,Isha Kumar,Class 9,Term 2,2024-10-31,Computer Science,57
+S2019,Isha Kumar,Class 9,Term 3,2025-01-31,Mathematics,65
+S2019,Isha Kumar,Class 9,Term 3,2025-01-31,Science,42
+S2019,Isha Kumar,Class 9,Term 3,2025-01-31,English,57
+S2019,Isha Kumar,Class 9,Term 3,2025-01-31,History,66
+S2019,Isha Kumar,Class 9,Term 3,2025-01-31,Computer Science,64
+S2019,Isha Kumar,Class 9,Term 4,2025-03-31,Mathematics,61
+S2019,Isha Kumar,Class 9,Term 4,2025-03-31,Science,64
+S2019,Isha Kumar,Class 9,Term 4,2025-03-31,English,68
+S2019,Isha Kumar,Class 9,Term 4,2025-03-31,History,68
+S2019,Isha Kumar,Class 9,Term 4,2025-03-31,Computer Science,62
+S2020,Nisha Bose,Class 12,Term 1,2024-07-31,Mathematics,46
+S2020,Nisha Bose,Class 12,Term 1,2024-07-31,Science,62
+S2020,Nisha Bose,Class 12,Term 1,2024-07-31,English,58
+S2020,Nisha Bose,Class 12,Term 1,2024-07-31,History,51
+S2020,Nisha Bose,Class 12,Term 1,2024-07-31,Computer Science,67
+S2020,Nisha Bose,Class 12,Term 2,2024-10-31,Mathematics,49
+S2020,Nisha Bose,Class 12,Term 2,2024-10-31,Science,66
+S2020,Nisha Bose,Class 12,Term 2,2024-10-31,English,61
+S2020,Nisha Bose,Class 12,Term 2,2024-10-31,History,57
+S2020,Nisha Bose,Class 12,Term 2,2024-10-31,Computer Science,70
+S2020,Nisha Bose,Class 12,Term 3,2025-01-31,Mathematics,52
+S2020,Nisha Bose,Class 12,Term 3,2025-01-31,Science,64
+S2020,Nisha Bose,Class 12,Term 3,2025-01-31,English,58
+S2020,Nisha Bose,Class 12,Term 3,2025-01-31,History,55
+S2020,Nisha Bose,Class 12,Term 3,2025-01-31,Computer Science,68
+S2020,Nisha Bose,Class 12,Term 4,2025-03-31,Mathematics,48
+S2020,Nisha Bose,Class 12,Term 4,2025-03-31,Science,68
+S2020,Nisha Bose,Class 12,Term 4,2025-03-31,English,64
+S2020,Nisha Bose,Class 12,Term 4,2025-03-31,History,68
+S2020,Nisha Bose,Class 12,Term 4,2025-03-31,Computer Science,73
+S2021,Arjun Mehta,Class 11,Term 1,2024-07-31,Mathematics,59
+S2021,Arjun Mehta,Class 11,Term 1,2024-07-31,Science,65
+S2021,Arjun Mehta,Class 11,Term 1,2024-07-31,English,70
+S2021,Arjun Mehta,Class 11,Term 1,2024-07-31,History,62
+S2021,Arjun Mehta,Class 11,Term 1,2024-07-31,Computer Science,71
+S2021,Arjun Mehta,Class 11,Term 2,2024-10-31,Mathematics,59
+S2021,Arjun Mehta,Class 11,Term 2,2024-10-31,Science,71
+S2021,Arjun Mehta,Class 11,Term 2,2024-10-31,English,77
+S2021,Arjun Mehta,Class 11,Term 2,2024-10-31,History,62
+S2021,Arjun Mehta,Class 11,Term 2,2024-10-31,Computer Science,75
+S2021,Arjun Mehta,Class 11,Term 3,2025-01-31,Mathematics,73
+S2021,Arjun Mehta,Class 11,Term 3,2025-01-31,Science,71
+S2021,Arjun Mehta,Class 11,Term 3,2025-01-31,English,78
+S2021,Arjun Mehta,Class 11,Term 3,2025-01-31,History,64
+S2021,Arjun Mehta,Class 11,Term 3,2025-01-31,Computer Science,76
+S2021,Arjun Mehta,Class 11,Term 4,2025-03-31,Mathematics,81
+S2021,Arjun Mehta,Class 11,Term 4,2025-03-31,Science,76
+S2021,Arjun Mehta,Class 11,Term 4,2025-03-31,English,72
+S2021,Arjun Mehta,Class 11,Term 4,2025-03-31,History,63
+S2021,Arjun Mehta,Class 11,Term 4,2025-03-31,Computer Science,76
+S2022,Rohan Das,Class 11,Term 1,2024-07-31,Mathematics,69
+S2022,Rohan Das,Class 11,Term 1,2024-07-31,Science,55
+S2022,Rohan Das,Class 11,Term 1,2024-07-31,English,77
+S2022,Rohan Das,Class 11,Term 1,2024-07-31,History,78
+S2022,Rohan Das,Class 11,Term 1,2024-07-31,Computer Science,81
+S2022,Rohan Das,Class 11,Term 2,2024-10-31,Mathematics,67
+S2022,Rohan Das,Class 11,Term 2,2024-10-31,Science,60
+S2022,Rohan Das,Class 11,Term 2,2024-10-31,English,81
+S2022,Rohan Das,Class 11,Term 2,2024-10-31,History,76
+S2022,Rohan Das,Class 11,Term 2,2024-10-31,Computer Science,77
+S2022,Rohan Das,Class 11,Term 3,2025-01-31,Mathematics,62
+S2022,Rohan Das,Class 11,Term 3,2025-01-31,Science,61
+S2022,Rohan Das,Class 11,Term 3,2025-01-31,English,88
+S2022,Rohan Das,Class 11,Term 3,2025-01-31,History,78
+S2022,Rohan Das,Class 11,Term 3,2025-01-31,Computer Science,78
+S2022,Rohan Das,Class 11,Term 4,2025-03-31,Mathematics,73
+S2022,Rohan Das,Class 11,Term 4,2025-03-31,Science,64
+S2022,Rohan Das,Class 11,Term 4,2025-03-31,English,77
+S2022,Rohan Das,Class 11,Term 4,2025-03-31,History,87
+S2022,Rohan Das,Class 11,Term 4,2025-03-31,Computer Science,78
+S2023,Deepak Yadav,Class 11,Term 1,2024-07-31,Mathematics,40
+S2023,Deepak Yadav,Class 11,Term 1,2024-07-31,Science,31
+S2023,Deepak Yadav,Class 11,Term 1,2024-07-31,English,22
+S2023,Deepak Yadav,Class 11,Term 1,2024-07-31,History,33
+S2023,Deepak Yadav,Class 11,Term 1,2024-07-31,Computer Science,48
+S2023,Deepak Yadav,Class 11,Term 2,2024-10-31,Mathematics,49
+S2023,Deepak Yadav,Class 11,Term 2,2024-10-31,Science,38
+S2023,Deepak Yadav,Class 11,Term 2,2024-10-31,English,34
+S2023,Deepak Yadav,Class 11,Term 2,2024-10-31,History,47
+S2023,Deepak Yadav,Class 11,Term 2,2024-10-31,Computer Science,60
+S2023,Deepak Yadav,Class 11,Term 3,2025-01-31,Mathematics,60
+S2023,Deepak Yadav,Class 11,Term 3,2025-01-31,Science,44
+S2023,Deepak Yadav,Class 11,Term 3,2025-01-31,English,36
+S2023,Deepak Yadav,Class 11,Term 3,2025-01-31,History,56
+S2023,Deepak Yadav,Class 11,Term 3,2025-01-31,Computer Science,56
+S2023,Deepak Yadav,Class 11,Term 4,2025-03-31,Mathematics,66
+S2023,Deepak Yadav,Class 11,Term 4,2025-03-31,Science,50
+S2023,Deepak Yadav,Class 11,Term 4,2025-03-31,English,43
+S2023,Deepak Yadav,Class 11,Term 4,2025-03-31,History,43
+S2023,Deepak Yadav,Class 11,Term 4,2025-03-31,Computer Science,57
+S2024,Kunal Kumar,Class 9,Term 1,2024-07-31,Mathematics,57
+S2024,Kunal Kumar,Class 9,Term 1,2024-07-31,Science,57
+S2024,Kunal Kumar,Class 9,Term 1,2024-07-31,English,62
+S2024,Kunal Kumar,Class 9,Term 1,2024-07-31,History,57
+S2024,Kunal Kumar,Class 9,Term 1,2024-07-31,Computer Science,61
+S2024,Kunal Kumar,Class 9,Term 2,2024-10-31,Mathematics,67
+S2024,Kunal Kumar,Class 9,Term 2,2024-10-31,Science,66
+S2024,Kunal Kumar,Class 9,Term 2,2024-10-31,English,63
+S2024,Kunal Kumar,Class 9,Term 2,2024-10-31,History,61
+S2024,Kunal Kumar,Class 9,Term 2,2024-10-31,Computer Science,60
+S2024,Kunal Kumar,Class 9,Term 3,2025-01-31,Mathematics,67
+S2024,Kunal Kumar,Class 9,Term 3,2025-01-31,Science,63
+S2024,Kunal Kumar,Class 9,Term 3,2025-01-31,English,76
+S2024,Kunal Kumar,Class 9,Term 3,2025-01-31,History,66
+S2024,Kunal Kumar,Class 9,Term 3,2025-01-31,Computer Science,62
+S2024,Kunal Kumar,Class 9,Term 4,2025-03-31,Mathematics,67
+S2024,Kunal Kumar,Class 9,Term 4,2025-03-31,Science,76
+S2024,Kunal Kumar,Class 9,Term 4,2025-03-31,English,76
+S2024,Kunal Kumar,Class 9,Term 4,2025-03-31,History,60
+S2024,Kunal Kumar,Class 9,Term 4,2025-03-31,Computer Science,68
+S2025,Divya Singh,Class 11,Term 1,2024-07-31,Mathematics,64
+S2025,Divya Singh,Class 11,Term 1,2024-07-31,Science,53
+S2025,Divya Singh,Class 11,Term 1,2024-07-31,English,52
+S2025,Divya Singh,Class 11,Term 1,2024-07-31,History,43
+S2025,Divya Singh,Class 11,Term 1,2024-07-31,Computer Science,62
+S2025,Divya Singh,Class 11,Term 2,2024-10-31,Mathematics,58
+S2025,Divya Singh,Class 11,Term 2,2024-10-31,Science,50
+S2025,Divya Singh,Class 11,Term 2,2024-10-31,English,64
+S2025,Divya Singh,Class 11,Term 2,2024-10-31,History,49
+S2025,Divya Singh,Class 11,Term 2,2024-10-31,Computer Science,56
+S2025,Divya Singh,Class 11,Term 3,2025-01-31,Mathematics,55
+S2025,Divya Singh,Class 11,Term 3,2025-01-31,Science,52
+S2025,Divya Singh,Class 11,Term 3,2025-01-31,English,68
+S2025,Divya Singh,Class 11,Term 3,2025-01-31,History,46
+S2025,Divya Singh,Class 11,Term 3,2025-01-31,Computer Science,69
+S2025,Divya Singh,Class 11,Term 4,2025-03-31,Mathematics,66
+S2025,Divya Singh,Class 11,Term 4,2025-03-31,Science,60
+S2025,Divya Singh,Class 11,Term 4,2025-03-31,English,61
+S2025,Divya Singh,Class 11,Term 4,2025-03-31,History,55
+S2025,Divya Singh,Class 11,Term 4,2025-03-31,Computer Science,66
+S2026,Aditya Reddy,Class 12,Term 1,2024-07-31,Mathematics,61
+S2026,Aditya Reddy,Class 12,Term 1,2024-07-31,Science,84
+S2026,Aditya Reddy,Class 12,Term 1,2024-07-31,English,77
+S2026,Aditya Reddy,Class 12,Term 1,2024-07-31,History,74
+S2026,Aditya Reddy,Class 12,Term 1,2024-07-31,Computer Science,76
+S2026,Aditya Reddy,Class 12,Term 2,2024-10-31,Mathematics,65
+S2026,Aditya Reddy,Class 12,Term 2,2024-10-31,Science,90
+S2026,Aditya Reddy,Class 12,Term 2,2024-10-31,English,79
+S2026,Aditya Reddy,Class 12,Term 2,2024-10-31,History,88
+S2026,Aditya Reddy,Class 12,Term 2,2024-10-31,Computer Science,77
+S2026,Aditya Reddy,Class 12,Term 3,2025-01-31,Mathematics,67
+S2026,Aditya Reddy,Class 12,Term 3,2025-01-31,Science,98
+S2026,Aditya Reddy,Class 12,Term 3,2025-01-31,English,80
+S2026,Aditya Reddy,Class 12,Term 3,2025-01-31,History,81
+S2026,Aditya Reddy,Class 12,Term 3,2025-01-31,Computer Science,84
+S2026,Aditya Reddy,Class 12,Term 4,2025-03-31,Mathematics,75
+S2026,Aditya Reddy,Class 12,Term 4,2025-03-31,Science,100
+S2026,Aditya Reddy,Class 12,Term 4,2025-03-31,English,81
+S2026,Aditya Reddy,Class 12,Term 4,2025-03-31,History,85
+S2026,Aditya Reddy,Class 12,Term 4,2025-03-31,Computer Science,72
+S2027,Sandeep Singh,Class 11,Term 1,2024-07-31,Mathematics,42
+S2027,Sandeep Singh,Class 11,Term 1,2024-07-31,Science,22
+S2027,Sandeep Singh,Class 11,Term 1,2024-07-31,English,57
+S2027,Sandeep Singh,Class 11,Term 1,2024-07-31,History,39
+S2027,Sandeep Singh,Class 11,Term 1,2024-07-31,Computer Science,45
+S2027,Sandeep Singh,Class 11,Term 2,2024-10-31,Mathematics,45
+S2027,Sandeep Singh,Class 11,Term 2,2024-10-31,Science,24
+S2027,Sandeep Singh,Class 11,Term 2,2024-10-31,English,55
+S2027,Sandeep Singh,Class 11,Term 2,2024-10-31,History,47
+S2027,Sandeep Singh,Class 11,Term 2,2024-10-31,Computer Science,47
+S2027,Sandeep Singh,Class 11,Term 3,2025-01-31,Mathematics,51
+S2027,Sandeep Singh,Class 11,Term 3,2025-01-31,Science,34
+S2027,Sandeep Singh,Class 11,Term 3,2025-01-31,English,59
+S2027,Sandeep Singh,Class 11,Term 3,2025-01-31,History,52
+S2027,Sandeep Singh,Class 11,Term 3,2025-01-31,Computer Science,52
+S2027,Sandeep Singh,Class 11,Term 4,2025-03-31,Mathematics,56
+S2027,Sandeep Singh,Class 11,Term 4,2025-03-31,Science,38
+S2027,Sandeep Singh,Class 11,Term 4,2025-03-31,English,63
+S2027,Sandeep Singh,Class 11,Term 4,2025-03-31,History,50
+S2027,Sandeep Singh,Class 11,Term 4,2025-03-31,Computer Science,45
+S2028,Simran Verma,Class 9,Term 1,2024-07-31,Mathematics,65
+S2028,Simran Verma,Class 9,Term 1,2024-07-31,Science,50
+S2028,Simran Verma,Class 9,Term 1,2024-07-31,English,68
+S2028,Simran Verma,Class 9,Term 1,2024-07-31,History,55
+S2028,Simran Verma,Class 9,Term 1,2024-07-31,Computer Science,53
+S2028,Simran Verma,Class 9,Term 2,2024-10-31,Mathematics,67
+S2028,Simran Verma,Class 9,Term 2,2024-10-31,Science,66
+S2028,Simran Verma,Class 9,Term 2,2024-10-31,English,60
+S2028,Simran Verma,Class 9,Term 2,2024-10-31,History,61
+S2028,Simran Verma,Class 9,Term 2,2024-10-31,Computer Science,57
+S2028,Simran Verma,Class 9,Term 3,2025-01-31,Mathematics,67
+S2028,Simran Verma,Class 9,Term 3,2025-01-31,Science,55
+S2028,Simran Verma,Class 9,Term 3,2025-01-31,English,54
+S2028,Simran Verma,Class 9,Term 3,2025-01-31,History,59
+S2028,Simran Verma,Class 9,Term 3,2025-01-31,Computer Science,60
+S2028,Simran Verma,Class 9,Term 4,2025-03-31,Mathematics,61
+S2028,Simran Verma,Class 9,Term 4,2025-03-31,Science,60
+S2028,Simran Verma,Class 9,Term 4,2025-03-31,English,68
+S2028,Simran Verma,Class 9,Term 4,2025-03-31,History,62
+S2028,Simran Verma,Class 9,Term 4,2025-03-31,Computer Science,60
+S2029,Meera Chopra,Class 12,Term 1,2024-07-31,Mathematics,46
+S2029,Meera Chopra,Class 12,Term 1,2024-07-31,Science,43
+S2029,Meera Chopra,Class 12,Term 1,2024-07-31,English,52
+S2029,Meera Chopra,Class 12,Term 1,2024-07-31,History,45
+S2029,Meera Chopra,Class 12,Term 1,2024-07-31,Computer Science,38
+S2029,Meera Chopra,Class 12,Term 2,2024-10-31,Mathematics,46
+S2029,Meera Chopra,Class 12,Term 2,2024-10-31,Science,37
+S2029,Meera Chopra,Class 12,Term 2,2024-10-31,English,63
+S2029,Meera Chopra,Class 12,Term 2,2024-10-31,History,43
+S2029,Meera Chopra,Class 12,Term 2,2024-10-31,Computer Science,44
+S2029,Meera Chopra,Class 12,Term 3,2025-01-31,Mathematics,60
+S2029,Meera Chopra,Class 12,Term 3,2025-01-31,Science,48
+S2029,Meera Chopra,Class 12,Term 3,2025-01-31,English,68
+S2029,Meera Chopra,Class 12,Term 3,2025-01-31,History,48
+S2029,Meera Chopra,Class 12,Term 3,2025-01-31,Computer Science,48
+S2029,Meera Chopra,Class 12,Term 4,2025-03-31,Mathematics,56
+S2029,Meera Chopra,Class 12,Term 4,2025-03-31,Science,52
+S2029,Meera Chopra,Class 12,Term 4,2025-03-31,English,67
+S2029,Meera Chopra,Class 12,Term 4,2025-03-31,History,52
+S2029,Meera Chopra,Class 12,Term 4,2025-03-31,Computer Science,48
+S2030,Shreya Mehta,Class 10,Term 1,2024-07-31,Mathematics,38
+S2030,Shreya Mehta,Class 10,Term 1,2024-07-31,Science,71
+S2030,Shreya Mehta,Class 10,Term 1,2024-07-31,English,79
+S2030,Shreya Mehta,Class 10,Term 1,2024-07-31,History,65
+S2030,Shreya Mehta,Class 10,Term 1,2024-07-31,Computer Science,49
+S2030,Shreya Mehta,Class 10,Term 2,2024-10-31,Mathematics,44
+S2030,Shreya Mehta,Class 10,Term 2,2024-10-31,Science,70
+S2030,Shreya Mehta,Class 10,Term 2,2024-10-31,English,77
+S2030,Shreya Mehta,Class 10,Term 2,2024-10-31,History,80
+S2030,Shreya Mehta,Class 10,Term 2,2024-10-31,Computer Science,59
+S2030,Shreya Mehta,Class 10,Term 3,2025-01-31,Mathematics,53
+S2030,Shreya Mehta,Class 10,Term 3,2025-01-31,Science,75
+S2030,Shreya Mehta,Class 10,Term 3,2025-01-31,English,76
+S2030,Shreya Mehta,Class 10,Term 3,2025-01-31,History,79
+S2030,Shreya Mehta,Class 10,Term 3,2025-01-31,Computer Science,64
+S2030,Shreya Mehta,Class 10,Term 4,2025-03-31,Mathematics,51
+S2030,Shreya Mehta,Class 10,Term 4,2025-03-31,Science,75
+S2030,Shreya Mehta,Class 10,Term 4,2025-03-31,English,88
+S2030,Shreya Mehta,Class 10,Term 4,2025-03-31,History,83
+S2030,Shreya Mehta,Class 10,Term 4,2025-03-31,Computer Science,74
+S2031,Sneha Banerjee,Class 12,Term 1,2024-07-31,Mathematics,40
+S2031,Sneha Banerjee,Class 12,Term 1,2024-07-31,Science,55
+S2031,Sneha Banerjee,Class 12,Term 1,2024-07-31,English,60
+S2031,Sneha Banerjee,Class 12,Term 1,2024-07-31,History,64
+S2031,Sneha Banerjee,Class 12,Term 1,2024-07-31,Computer Science,43
+S2031,Sneha Banerjee,Class 12,Term 2,2024-10-31,Mathematics,51
+S2031,Sneha Banerjee,Class 12,Term 2,2024-10-31,Science,47
+S2031,Sneha Banerjee,Class 12,Term 2,2024-10-31,English,67
+S2031,Sneha Banerjee,Class 12,Term 2,2024-10-31,History,54
+S2031,Sneha Banerjee,Class 12,Term 2,2024-10-31,Computer Science,52
+S2031,Sneha Banerjee,Class 12,Term 3,2025-01-31,Mathematics,46
+S2031,Sneha Banerjee,Class 12,Term 3,2025-01-31,Science,55
+S2031,Sneha Banerjee,Class 12,Term 3,2025-01-31,English,71
+S2031,Sneha Banerjee,Class 12,Term 3,2025-01-31,History,67
+S2031,Sneha Banerjee,Class 12,Term 3,2025-01-31,Computer Science,59
+S2031,Sneha Banerjee,Class 12,Term 4,2025-03-31,Mathematics,54
+S2031,Sneha Banerjee,Class 12,Term 4,2025-03-31,Science,59
+S2031,Sneha Banerjee,Class 12,Term 4,2025-03-31,English,77
+S2031,Sneha Banerjee,Class 12,Term 4,2025-03-31,History,78
+S2031,Sneha Banerjee,Class 12,Term 4,2025-03-31,Computer Science,56
+S2032,Sneha Gupta,Class 9,Term 1,2024-07-31,Mathematics,51
+S2032,Sneha Gupta,Class 9,Term 1,2024-07-31,Science,49
+S2032,Sneha Gupta,Class 9,Term 1,2024-07-31,English,38
+S2032,Sneha Gupta,Class 9,Term 1,2024-07-31,History,53
+S2032,Sneha Gupta,Class 9,Term 1,2024-07-31,Computer Science,47
+S2032,Sneha Gupta,Class 9,Term 2,2024-10-31,Mathematics,53
+S2032,Sneha Gupta,Class 9,Term 2,2024-10-31,Science,51
+S2032,Sneha Gupta,Class 9,Term 2,2024-10-31,English,48
+S2032,Sneha Gupta,Class 9,Term 2,2024-10-31,History,50
+S2032,Sneha Gupta,Class 9,Term 2,2024-10-31,Computer Science,37
+S2032,Sneha Gupta,Class 9,Term 3,2025-01-31,Mathematics,48
+S2032,Sneha Gupta,Class 9,Term 3,2025-01-31,Science,63
+S2032,Sneha Gupta,Class 9,Term 3,2025-01-31,English,50
+S2032,Sneha Gupta,Class 9,Term 3,2025-01-31,History,52
+S2032,Sneha Gupta,Class 9,Term 3,2025-01-31,Computer Science,56
+S2032,Sneha Gupta,Class 9,Term 4,2025-03-31,Mathematics,52
+S2032,Sneha Gupta,Class 9,Term 4,2025-03-31,Science,65
+S2032,Sneha Gupta,Class 9,Term 4,2025-03-31,English,56
+S2032,Sneha Gupta,Class 9,Term 4,2025-03-31,History,54
+S2032,Sneha Gupta,Class 9,Term 4,2025-03-31,Computer Science,41
+S2033,Riya Banerjee,Class 9,Term 1,2024-07-31,Mathematics,57
+S2033,Riya Banerjee,Class 9,Term 1,2024-07-31,Science,57
+S2033,Riya Banerjee,Class 9,Term 1,2024-07-31,English,64
+S2033,Riya Banerjee,Class 9,Term 1,2024-07-31,History,75
+S2033,Riya Banerjee,Class 9,Term 1,2024-07-31,Computer Science,69
+S2033,Riya Banerjee,Class 9,Term 2,2024-10-31,Mathematics,72
+S2033,Riya Banerjee,Class 9,Term 2,2024-10-31,Science,56
+S2033,Riya Banerjee,Class 9,Term 2,2024-10-31,English,67
+S2033,Riya Banerjee,Class 9,Term 2,2024-10-31,History,77
+S2033,Riya Banerjee,Class 9,Term 2,2024-10-31,Computer Science,68
+S2033,Riya Banerjee,Class 9,Term 3,2025-01-31,Mathematics,60
+S2033,Riya Banerjee,Class 9,Term 3,2025-01-31,Science,61
+S2033,Riya Banerjee,Class 9,Term 3,2025-01-31,English,69
+S2033,Riya Banerjee,Class 9,Term 3,2025-01-31,History,78
+S2033,Riya Banerjee,Class 9,Term 3,2025-01-31,Computer Science,73
+S2033,Riya Banerjee,Class 9,Term 4,2025-03-31,Mathematics,66
+S2033,Riya Banerjee,Class 9,Term 4,2025-03-31,Science,63
+S2033,Riya Banerjee,Class 9,Term 4,2025-03-31,English,72
+S2033,Riya Banerjee,Class 9,Term 4,2025-03-31,History,78
+S2033,Riya Banerjee,Class 9,Term 4,2025-03-31,Computer Science,75
+S2034,Mohit Verma,Class 10,Term 1,2024-07-31,Mathematics,64
+S2034,Mohit Verma,Class 10,Term 1,2024-07-31,Science,41
+S2034,Mohit Verma,Class 10,Term 1,2024-07-31,English,53
+S2034,Mohit Verma,Class 10,Term 1,2024-07-31,History,52
+S2034,Mohit Verma,Class 10,Term 1,2024-07-31,Computer Science,40
+S2034,Mohit Verma,Class 10,Term 2,2024-10-31,Mathematics,59
+S2034,Mohit Verma,Class 10,Term 2,2024-10-31,Science,37
+S2034,Mohit Verma,Class 10,Term 2,2024-10-31,English,52
+S2034,Mohit Verma,Class 10,Term 2,2024-10-31,History,55
+S2034,Mohit Verma,Class 10,Term 2,2024-10-31,Computer Science,44
+S2034,Mohit Verma,Class 10,Term 3,2025-01-31,Mathematics,66
+S2034,Mohit Verma,Class 10,Term 3,2025-01-31,Science,44
+S2034,Mohit Verma,Class 10,Term 3,2025-01-31,English,61
+S2034,Mohit Verma,Class 10,Term 3,2025-01-31,History,65
+S2034,Mohit Verma,Class 10,Term 3,2025-01-31,Computer Science,47
+S2034,Mohit Verma,Class 10,Term 4,2025-03-31,Mathematics,73
+S2034,Mohit Verma,Class 10,Term 4,2025-03-31,Science,47
+S2034,Mohit Verma,Class 10,Term 4,2025-03-31,English,65
+S2034,Mohit Verma,Class 10,Term 4,2025-03-31,History,66
+S2034,Mohit Verma,Class 10,Term 4,2025-03-31,Computer Science,53
+S2035,Rohan Bose,Class 10,Term 1,2024-07-31,Mathematics,46
+S2035,Rohan Bose,Class 10,Term 1,2024-07-31,Science,60
+S2035,Rohan Bose,Class 10,Term 1,2024-07-31,English,47
+S2035,Rohan Bose,Class 10,Term 1,2024-07-31,History,36
+S2035,Rohan Bose,Class 10,Term 1,2024-07-31,Computer Science,45
+S2035,Rohan Bose,Class 10,Term 2,2024-10-31,Mathematics,48
+S2035,Rohan Bose,Class 10,Term 2,2024-10-31,Science,49
+S2035,Rohan Bose,Class 10,Term 2,2024-10-31,English,41
+S2035,Rohan Bose,Class 10,Term 2,2024-10-31,History,48
+S2035,Rohan Bose,Class 10,Term 2,2024-10-31,Computer Science,52
+S2035,Rohan Bose,Class 10,Term 3,2025-01-31,Mathematics,49
+S2035,Rohan Bose,Class 10,Term 3,2025-01-31,Science,59
+S2035,Rohan Bose,Class 10,Term 3,2025-01-31,English,43
+S2035,Rohan Bose,Class 10,Term 3,2025-01-31,History,42
+S2035,Rohan Bose,Class 10,Term 3,2025-01-31,Computer Science,59
+S2035,Rohan Bose,Class 10,Term 4,2025-03-31,Mathematics,54
+S2035,Rohan Bose,Class 10,Term 4,2025-03-31,Science,64
+S2035,Rohan Bose,Class 10,Term 4,2025-03-31,English,41
+S2035,Rohan Bose,Class 10,Term 4,2025-03-31,History,39
+S2035,Rohan Bose,Class 10,Term 4,2025-03-31,Computer Science,53
+S2036,Simran Malhotra,Class 12,Term 1,2024-07-31,Mathematics,69
+S2036,Simran Malhotra,Class 12,Term 1,2024-07-31,Science,54
+S2036,Simran Malhotra,Class 12,Term 1,2024-07-31,English,70
+S2036,Simran Malhotra,Class 12,Term 1,2024-07-31,History,69
+S2036,Simran Malhotra,Class 12,Term 1,2024-07-31,Computer Science,62
+S2036,Simran Malhotra,Class 12,Term 2,2024-10-31,Mathematics,69
+S2036,Simran Malhotra,Class 12,Term 2,2024-10-31,Science,65
+S2036,Simran Malhotra,Class 12,Term 2,2024-10-31,English,75
+S2036,Simran Malhotra,Class 12,Term 2,2024-10-31,History,72
+S2036,Simran Malhotra,Class 12,Term 2,2024-10-31,Computer Science,62
+S2036,Simran Malhotra,Class 12,Term 3,2025-01-31,Mathematics,74
+S2036,Simran Malhotra,Class 12,Term 3,2025-01-31,Science,62
+S2036,Simran Malhotra,Class 12,Term 3,2025-01-31,English,71
+S2036,Simran Malhotra,Class 12,Term 3,2025-01-31,History,78
+S2036,Simran Malhotra,Class 12,Term 3,2025-01-31,Computer Science,69
+S2036,Simran Malhotra,Class 12,Term 4,2025-03-31,Mathematics,75
+S2036,Simran Malhotra,Class 12,Term 4,2025-03-31,Science,57
+S2036,Simran Malhotra,Class 12,Term 4,2025-03-31,English,71
+S2036,Simran Malhotra,Class 12,Term 4,2025-03-31,History,78
+S2036,Simran Malhotra,Class 12,Term 4,2025-03-31,Computer Science,60
+S2037,Karan Khan,Class 12,Term 1,2024-07-31,Mathematics,68
+S2037,Karan Khan,Class 12,Term 1,2024-07-31,Science,69
+S2037,Karan Khan,Class 12,Term 1,2024-07-31,English,90
+S2037,Karan Khan,Class 12,Term 1,2024-07-31,History,69
+S2037,Karan Khan,Class 12,Term 1,2024-07-31,Computer Science,57
+S2037,Karan Khan,Class 12,Term 2,2024-10-31,Mathematics,68
+S2037,Karan Khan,Class 12,Term 2,2024-10-31,Science,56
+S2037,Karan Khan,Class 12,Term 2,2024-10-31,English,80
+S2037,Karan Khan,Class 12,Term 2,2024-10-31,History,71
+S2037,Karan Khan,Class 12,Term 2,2024-10-31,Computer Science,68
+S2037,Karan Khan,Class 12,Term 3,2025-01-31,Mathematics,69
+S2037,Karan Khan,Class 12,Term 3,2025-01-31,Science,69
+S2037,Karan Khan,Class 12,Term 3,2025-01-31,English,79
+S2037,Karan Khan,Class 12,Term 3,2025-01-31,History,85
+S2037,Karan Khan,Class 12,Term 3,2025-01-31,Computer Science,56
+S2037,Karan Khan,Class 12,Term 4,2025-03-31,Mathematics,67
+S2037,Karan Khan,Class 12,Term 4,2025-03-31,Science,74
+S2037,Karan Khan,Class 12,Term 4,2025-03-31,English,86
+S2037,Karan Khan,Class 12,Term 4,2025-03-31,History,81
+S2037,Karan Khan,Class 12,Term 4,2025-03-31,Computer Science,65
+S2038,Suresh Verma,Class 9,Term 1,2024-07-31,Mathematics,55
+S2038,Suresh Verma,Class 9,Term 1,2024-07-31,Science,49
+S2038,Suresh Verma,Class 9,Term 1,2024-07-31,English,91
+S2038,Suresh Verma,Class 9,Term 1,2024-07-31,History,66
+S2038,Suresh Verma,Class 9,Term 1,2024-07-31,Computer Science,69
+S2038,Suresh Verma,Class 9,Term 2,2024-10-31,Mathematics,53
+S2038,Suresh Verma,Class 9,Term 2,2024-10-31,Science,53
+S2038,Suresh Verma,Class 9,Term 2,2024-10-31,English,85
+S2038,Suresh Verma,Class 9,Term 2,2024-10-31,History,69
+S2038,Suresh Verma,Class 9,Term 2,2024-10-31,Computer Science,84
+S2038,Suresh Verma,Class 9,Term 3,2025-01-31,Mathematics,65
+S2038,Suresh Verma,Class 9,Term 3,2025-01-31,Science,50
+S2038,Suresh Verma,Class 9,Term 3,2025-01-31,English,89
+S2038,Suresh Verma,Class 9,Term 3,2025-01-31,History,73
+S2038,Suresh Verma,Class 9,Term 3,2025-01-31,Computer Science,88
+S2038,Suresh Verma,Class 9,Term 4,2025-03-31,Mathematics,67
+S2038,Suresh Verma,Class 9,Term 4,2025-03-31,Science,63
+S2038,Suresh Verma,Class 9,Term 4,2025-03-31,English,93
+S2038,Suresh Verma,Class 9,Term 4,2025-03-31,History,71
+S2038,Suresh Verma,Class 9,Term 4,2025-03-31,Computer Science,89
+S2039,Diya Gupta,Class 11,Term 1,2024-07-31,Mathematics,48
+S2039,Diya Gupta,Class 11,Term 1,2024-07-31,Science,50
+S2039,Diya Gupta,Class 11,Term 1,2024-07-31,English,70
+S2039,Diya Gupta,Class 11,Term 1,2024-07-31,History,71
+S2039,Diya Gupta,Class 11,Term 1,2024-07-31,Computer Science,58
+S2039,Diya Gupta,Class 11,Term 2,2024-10-31,Mathematics,69
+S2039,Diya Gupta,Class 11,Term 2,2024-10-31,Science,73
+S2039,Diya Gupta,Class 11,Term 2,2024-10-31,English,81
+S2039,Diya Gupta,Class 11,Term 2,2024-10-31,History,72
+S2039,Diya Gupta,Class 11,Term 2,2024-10-31,Computer Science,62
+S2039,Diya Gupta,Class 11,Term 3,2025-01-31,Mathematics,66
+S2039,Diya Gupta,Class 11,Term 3,2025-01-31,Science,76
+S2039,Diya Gupta,Class 11,Term 3,2025-01-31,English,73
+S2039,Diya Gupta,Class 11,Term 3,2025-01-31,History,73
+S2039,Diya Gupta,Class 11,Term 3,2025-01-31,Computer Science,68
+S2039,Diya Gupta,Class 11,Term 4,2025-03-31,Mathematics,70
+S2039,Diya Gupta,Class 11,Term 4,2025-03-31,Science,66
+S2039,Diya Gupta,Class 11,Term 4,2025-03-31,English,82
+S2039,Diya Gupta,Class 11,Term 4,2025-03-31,History,79
+S2039,Diya Gupta,Class 11,Term 4,2025-03-31,Computer Science,66
+S2040,Deepak Banerjee,Class 9,Term 1,2024-07-31,Mathematics,63
+S2040,Deepak Banerjee,Class 9,Term 1,2024-07-31,Science,79
+S2040,Deepak Banerjee,Class 9,Term 1,2024-07-31,English,83
+S2040,Deepak Banerjee,Class 9,Term 1,2024-07-31,History,67
+S2040,Deepak Banerjee,Class 9,Term 1,2024-07-31,Computer Science,72
+S2040,Deepak Banerjee,Class 9,Term 2,2024-10-31,Mathematics,59
+S2040,Deepak Banerjee,Class 9,Term 2,2024-10-31,Science,85
+S2040,Deepak Banerjee,Class 9,Term 2,2024-10-31,English,69
+S2040,Deepak Banerjee,Class 9,Term 2,2024-10-31,History,67
+S2040,Deepak Banerjee,Class 9,Term 2,2024-10-31,Computer Science,65
+S2040,Deepak Banerjee,Class 9,Term 3,2025-01-31,Mathematics,69
+S2040,Deepak Banerjee,Class 9,Term 3,2025-01-31,Science,87
+S2040,Deepak Banerjee,Class 9,Term 3,2025-01-31,English,84
+S2040,Deepak Banerjee,Class 9,Term 3,2025-01-31,History,65
+S2040,Deepak Banerjee,Class 9,Term 3,2025-01-31,Computer Science,73
+S2040,Deepak Banerjee,Class 9,Term 4,2025-03-31,Mathematics,67
+S2040,Deepak Banerjee,Class 9,Term 4,2025-03-31,Science,82
+S2040,Deepak Banerjee,Class 9,Term 4,2025-03-31,English,86
+S2040,Deepak Banerjee,Class 9,Term 4,2025-03-31,History,80
+S2040,Deepak Banerjee,Class 9,Term 4,2025-03-31,Computer Science,73
+S2041,Shreya Iyer,Class 12,Term 1,2024-07-31,Mathematics,79
+S2041,Shreya Iyer,Class 12,Term 1,2024-07-31,Science,54
+S2041,Shreya Iyer,Class 12,Term 1,2024-07-31,English,70
+S2041,Shreya Iyer,Class 12,Term 1,2024-07-31,History,59
+S2041,Shreya Iyer,Class 12,Term 1,2024-07-31,Computer Science,72
+S2041,Shreya Iyer,Class 12,Term 2,2024-10-31,Mathematics,70
+S2041,Shreya Iyer,Class 12,Term 2,2024-10-31,Science,59
+S2041,Shreya Iyer,Class 12,Term 2,2024-10-31,English,69
+S2041,Shreya Iyer,Class 12,Term 2,2024-10-31,History,62
+S2041,Shreya Iyer,Class 12,Term 2,2024-10-31,Computer Science,70
+S2041,Shreya Iyer,Class 12,Term 3,2025-01-31,Mathematics,75
+S2041,Shreya Iyer,Class 12,Term 3,2025-01-31,Science,66
+S2041,Shreya Iyer,Class 12,Term 3,2025-01-31,English,70
+S2041,Shreya Iyer,Class 12,Term 3,2025-01-31,History,78
+S2041,Shreya Iyer,Class 12,Term 3,2025-01-31,Computer Science,73
+S2041,Shreya Iyer,Class 12,Term 4,2025-03-31,Mathematics,75
+S2041,Shreya Iyer,Class 12,Term 4,2025-03-31,Science,57
+S2041,Shreya Iyer,Class 12,Term 4,2025-03-31,English,74
+S2041,Shreya Iyer,Class 12,Term 4,2025-03-31,History,67
+S2041,Shreya Iyer,Class 12,Term 4,2025-03-31,Computer Science,67
+S2042,Aarav Malhotra,Class 9,Term 1,2024-07-31,Mathematics,49
+S2042,Aarav Malhotra,Class 9,Term 1,2024-07-31,Science,61
+S2042,Aarav Malhotra,Class 9,Term 1,2024-07-31,English,52
+S2042,Aarav Malhotra,Class 9,Term 1,2024-07-31,History,56
+S2042,Aarav Malhotra,Class 9,Term 1,2024-07-31,Computer Science,73
+S2042,Aarav Malhotra,Class 9,Term 2,2024-10-31,Mathematics,53
+S2042,Aarav Malhotra,Class 9,Term 2,2024-10-31,Science,57
+S2042,Aarav Malhotra,Class 9,Term 2,2024-10-31,English,59
+S2042,Aarav Malhotra,Class 9,Term 2,2024-10-31,History,61
+S2042,Aarav Malhotra,Class 9,Term 2,2024-10-31,Computer Science,74
+S2042,Aarav Malhotra,Class 9,Term 3,2025-01-31,Mathematics,56
+S2042,Aarav Malhotra,Class 9,Term 3,2025-01-31,Science,47
+S2042,Aarav Malhotra,Class 9,Term 3,2025-01-31,English,67
+S2042,Aarav Malhotra,Class 9,Term 3,2025-01-31,History,71
+S2042,Aarav Malhotra,Class 9,Term 3,2025-01-31,Computer Science,77
+S2042,Aarav Malhotra,Class 9,Term 4,2025-03-31,Mathematics,52
+S2042,Aarav Malhotra,Class 9,Term 4,2025-03-31,Science,68
+S2042,Aarav Malhotra,Class 9,Term 4,2025-03-31,English,69
+S2042,Aarav Malhotra,Class 9,Term 4,2025-03-31,History,67
+S2042,Aarav Malhotra,Class 9,Term 4,2025-03-31,Computer Science,78
+S2043,Arjun Joshi,Class 9,Term 1,2024-07-31,Mathematics,46
+S2043,Arjun Joshi,Class 9,Term 1,2024-07-31,Science,64
+S2043,Arjun Joshi,Class 9,Term 1,2024-07-31,English,74
+S2043,Arjun Joshi,Class 9,Term 1,2024-07-31,History,100
+S2043,Arjun Joshi,Class 9,Term 1,2024-07-31,Computer Science,79
+S2043,Arjun Joshi,Class 9,Term 2,2024-10-31,Mathematics,66
+S2043,Arjun Joshi,Class 9,Term 2,2024-10-31,Science,62
+S2043,Arjun Joshi,Class 9,Term 2,2024-10-31,English,74
+S2043,Arjun Joshi,Class 9,Term 2,2024-10-31,History,91
+S2043,Arjun Joshi,Class 9,Term 2,2024-10-31,Computer Science,73
+S2043,Arjun Joshi,Class 9,Term 3,2025-01-31,Mathematics,67
+S2043,Arjun Joshi,Class 9,Term 3,2025-01-31,Science,74
+S2043,Arjun Joshi,Class 9,Term 3,2025-01-31,English,77
+S2043,Arjun Joshi,Class 9,Term 3,2025-01-31,History,90
+S2043,Arjun Joshi,Class 9,Term 3,2025-01-31,Computer Science,80
+S2043,Arjun Joshi,Class 9,Term 4,2025-03-31,Mathematics,71
+S2043,Arjun Joshi,Class 9,Term 4,2025-03-31,Science,72
+S2043,Arjun Joshi,Class 9,Term 4,2025-03-31,English,79
+S2043,Arjun Joshi,Class 9,Term 4,2025-03-31,History,100
+S2043,Arjun Joshi,Class 9,Term 4,2025-03-31,Computer Science,83
+S2044,Ankit Singh,Class 11,Term 1,2024-07-31,Mathematics,94
+S2044,Ankit Singh,Class 11,Term 1,2024-07-31,Science,63
+S2044,Ankit Singh,Class 11,Term 1,2024-07-31,English,82
+S2044,Ankit Singh,Class 11,Term 1,2024-07-31,History,61
+S2044,Ankit Singh,Class 11,Term 1,2024-07-31,Computer Science,78
+S2044,Ankit Singh,Class 11,Term 2,2024-10-31,Mathematics,93
+S2044,Ankit Singh,Class 11,Term 2,2024-10-31,Science,65
+S2044,Ankit Singh,Class 11,Term 2,2024-10-31,English,84
+S2044,Ankit Singh,Class 11,Term 2,2024-10-31,History,52
+S2044,Ankit Singh,Class 11,Term 2,2024-10-31,Computer Science,81
+S2044,Ankit Singh,Class 11,Term 3,2025-01-31,Mathematics,90
+S2044,Ankit Singh,Class 11,Term 3,2025-01-31,Science,68
+S2044,Ankit Singh,Class 11,Term 3,2025-01-31,English,81
+S2044,Ankit Singh,Class 11,Term 3,2025-01-31,History,59
+S2044,Ankit Singh,Class 11,Term 3,2025-01-31,Computer Science,85
+S2044,Ankit Singh,Class 11,Term 4,2025-03-31,Mathematics,95
+S2044,Ankit Singh,Class 11,Term 4,2025-03-31,Science,77
+S2044,Ankit Singh,Class 11,Term 4,2025-03-31,English,80
+S2044,Ankit Singh,Class 11,Term 4,2025-03-31,History,57
+S2044,Ankit Singh,Class 11,Term 4,2025-03-31,Computer Science,81
+S2045,Divya Verma,Class 9,Term 1,2024-07-31,Mathematics,65
+S2045,Divya Verma,Class 9,Term 1,2024-07-31,Science,50
+S2045,Divya Verma,Class 9,Term 1,2024-07-31,English,61
+S2045,Divya Verma,Class 9,Term 1,2024-07-31,History,48
+S2045,Divya Verma,Class 9,Term 1,2024-07-31,Computer Science,49
+S2045,Divya Verma,Class 9,Term 2,2024-10-31,Mathematics,74
+S2045,Divya Verma,Class 9,Term 2,2024-10-31,Science,59
+S2045,Divya Verma,Class 9,Term 2,2024-10-31,English,67
+S2045,Divya Verma,Class 9,Term 2,2024-10-31,History,51
+S2045,Divya Verma,Class 9,Term 2,2024-10-31,Computer Science,53
+S2045,Divya Verma,Class 9,Term 3,2025-01-31,Mathematics,68
+S2045,Divya Verma,Class 9,Term 3,2025-01-31,Science,51
+S2045,Divya Verma,Class 9,Term 3,2025-01-31,English,64
+S2045,Divya Verma,Class 9,Term 3,2025-01-31,History,52
+S2045,Divya Verma,Class 9,Term 3,2025-01-31,Computer Science,65
+S2045,Divya Verma,Class 9,Term 4,2025-03-31,Mathematics,70
+S2045,Divya Verma,Class 9,Term 4,2025-03-31,Science,69
+S2045,Divya Verma,Class 9,Term 4,2025-03-31,English,75
+S2045,Divya Verma,Class 9,Term 4,2025-03-31,History,58
+S2045,Divya Verma,Class 9,Term 4,2025-03-31,Computer Science,58
+S2046,Aarav Shah,Class 10,Term 1,2024-07-31,Mathematics,48
+S2046,Aarav Shah,Class 10,Term 1,2024-07-31,Science,60
+S2046,Aarav Shah,Class 10,Term 1,2024-07-31,English,77
+S2046,Aarav Shah,Class 10,Term 1,2024-07-31,History,71
+S2046,Aarav Shah,Class 10,Term 1,2024-07-31,Computer Science,74
+S2046,Aarav Shah,Class 10,Term 2,2024-10-31,Mathematics,63
+S2046,Aarav Shah,Class 10,Term 2,2024-10-31,Science,51
+S2046,Aarav Shah,Class 10,Term 2,2024-10-31,English,79
+S2046,Aarav Shah,Class 10,Term 2,2024-10-31,History,82
+S2046,Aarav Shah,Class 10,Term 2,2024-10-31,Computer Science,80
+S2046,Aarav Shah,Class 10,Term 3,2025-01-31,Mathematics,48
+S2046,Aarav Shah,Class 10,Term 3,2025-01-31,Science,62
+S2046,Aarav Shah,Class 10,Term 3,2025-01-31,English,81
+S2046,Aarav Shah,Class 10,Term 3,2025-01-31,History,85
+S2046,Aarav Shah,Class 10,Term 3,2025-01-31,Computer Science,87
+S2046,Aarav Shah,Class 10,Term 4,2025-03-31,Mathematics,61
+S2046,Aarav Shah,Class 10,Term 4,2025-03-31,Science,63
+S2046,Aarav Shah,Class 10,Term 4,2025-03-31,English,75
+S2046,Aarav Shah,Class 10,Term 4,2025-03-31,History,82
+S2046,Aarav Shah,Class 10,Term 4,2025-03-31,Computer Science,92
+S2047,Harsh Mehta,Class 11,Term 1,2024-07-31,Mathematics,39
+S2047,Harsh Mehta,Class 11,Term 1,2024-07-31,Science,46
+S2047,Harsh Mehta,Class 11,Term 1,2024-07-31,English,57
+S2047,Harsh Mehta,Class 11,Term 1,2024-07-31,History,62
+S2047,Harsh Mehta,Class 11,Term 1,2024-07-31,Computer Science,73
+S2047,Harsh Mehta,Class 11,Term 2,2024-10-31,Mathematics,50
+S2047,Harsh Mehta,Class 11,Term 2,2024-10-31,Science,43
+S2047,Harsh Mehta,Class 11,Term 2,2024-10-31,English,58
+S2047,Harsh Mehta,Class 11,Term 2,2024-10-31,History,72
+S2047,Harsh Mehta,Class 11,Term 2,2024-10-31,Computer Science,74
+S2047,Harsh Mehta,Class 11,Term 3,2025-01-31,Mathematics,52
+S2047,Harsh Mehta,Class 11,Term 3,2025-01-31,Science,47
+S2047,Harsh Mehta,Class 11,Term 3,2025-01-31,English,48
+S2047,Harsh Mehta,Class 11,Term 3,2025-01-31,History,74
+S2047,Harsh Mehta,Class 11,Term 3,2025-01-31,Computer Science,80
+S2047,Harsh Mehta,Class 11,Term 4,2025-03-31,Mathematics,53
+S2047,Harsh Mehta,Class 11,Term 4,2025-03-31,Science,51
+S2047,Harsh Mehta,Class 11,Term 4,2025-03-31,English,61
+S2047,Harsh Mehta,Class 11,Term 4,2025-03-31,History,65
+S2047,Harsh Mehta,Class 11,Term 4,2025-03-31,Computer Science,68
+S2048,Neha Iyer,Class 10,Term 1,2024-07-31,Mathematics,68
+S2048,Neha Iyer,Class 10,Term 1,2024-07-31,Science,33
+S2048,Neha Iyer,Class 10,Term 1,2024-07-31,English,77
+S2048,Neha Iyer,Class 10,Term 1,2024-07-31,History,77
+S2048,Neha Iyer,Class 10,Term 1,2024-07-31,Computer Science,50
+S2048,Neha Iyer,Class 10,Term 2,2024-10-31,Mathematics,71
+S2048,Neha Iyer,Class 10,Term 2,2024-10-31,Science,44
+S2048,Neha Iyer,Class 10,Term 2,2024-10-31,English,70
+S2048,Neha Iyer,Class 10,Term 2,2024-10-31,History,82
+S2048,Neha Iyer,Class 10,Term 2,2024-10-31,Computer Science,57
+S2048,Neha Iyer,Class 10,Term 3,2025-01-31,Mathematics,68
+S2048,Neha Iyer,Class 10,Term 3,2025-01-31,Science,49
+S2048,Neha Iyer,Class 10,Term 3,2025-01-31,English,78
+S2048,Neha Iyer,Class 10,Term 3,2025-01-31,History,80
+S2048,Neha Iyer,Class 10,Term 3,2025-01-31,Computer Science,65
+S2048,Neha Iyer,Class 10,Term 4,2025-03-31,Mathematics,81
+S2048,Neha Iyer,Class 10,Term 4,2025-03-31,Science,48
+S2048,Neha Iyer,Class 10,Term 4,2025-03-31,English,80
+S2048,Neha Iyer,Class 10,Term 4,2025-03-31,History,73
+S2048,Neha Iyer,Class 10,Term 4,2025-03-31,Computer Science,63
+S2049,Kavya Chopra,Class 11,Term 1,2024-07-31,Mathematics,59
+S2049,Kavya Chopra,Class 11,Term 1,2024-07-31,Science,69
+S2049,Kavya Chopra,Class 11,Term 1,2024-07-31,English,66
+S2049,Kavya Chopra,Class 11,Term 1,2024-07-31,History,69
+S2049,Kavya Chopra,Class 11,Term 1,2024-07-31,Computer Science,72
+S2049,Kavya Chopra,Class 11,Term 2,2024-10-31,Mathematics,60
+S2049,Kavya Chopra,Class 11,Term 2,2024-10-31,Science,69
+S2049,Kavya Chopra,Class 11,Term 2,2024-10-31,English,63
+S2049,Kavya Chopra,Class 11,Term 2,2024-10-31,History,63
+S2049,Kavya Chopra,Class 11,Term 2,2024-10-31,Computer Science,69
+S2049,Kavya Chopra,Class 11,Term 3,2025-01-31,Mathematics,66
+S2049,Kavya Chopra,Class 11,Term 3,2025-01-31,Science,72
+S2049,Kavya Chopra,Class 11,Term 3,2025-01-31,English,70
+S2049,Kavya Chopra,Class 11,Term 3,2025-01-31,History,70
+S2049,Kavya Chopra,Class 11,Term 3,2025-01-31,Computer Science,77
+S2049,Kavya Chopra,Class 11,Term 4,2025-03-31,Mathematics,73
+S2049,Kavya Chopra,Class 11,Term 4,2025-03-31,Science,77
+S2049,Kavya Chopra,Class 11,Term 4,2025-03-31,English,71
+S2049,Kavya Chopra,Class 11,Term 4,2025-03-31,History,63
+S2049,Kavya Chopra,Class 11,Term 4,2025-03-31,Computer Science,69
+S2050,Divya Gupta,Class 11,Term 1,2024-07-31,Mathematics,59
+S2050,Divya Gupta,Class 11,Term 1,2024-07-31,Science,50
+S2050,Divya Gupta,Class 11,Term 1,2024-07-31,English,62
+S2050,Divya Gupta,Class 11,Term 1,2024-07-31,History,65
+S2050,Divya Gupta,Class 11,Term 1,2024-07-31,Computer Science,56
+S2050,Divya Gupta,Class 11,Term 2,2024-10-31,Mathematics,55
+S2050,Divya Gupta,Class 11,Term 2,2024-10-31,Science,55
+S2050,Divya Gupta,Class 11,Term 2,2024-10-31,English,62
+S2050,Divya Gupta,Class 11,Term 2,2024-10-31,History,61
+S2050,Divya Gupta,Class 11,Term 2,2024-10-31,Computer Science,47
+S2050,Divya Gupta,Class 11,Term 3,2025-01-31,Mathematics,66
+S2050,Divya Gupta,Class 11,Term 3,2025-01-31,Science,54
+S2050,Divya Gupta,Class 11,Term 3,2025-01-31,English,67
+S2050,Divya Gupta,Class 11,Term 3,2025-01-31,History,63
+S2050,Divya Gupta,Class 11,Term 3,2025-01-31,Computer Science,59
+S2050,Divya Gupta,Class 11,Term 4,2025-03-31,Mathematics,77
+S2050,Divya Gupta,Class 11,Term 4,2025-03-31,Science,59
+S2050,Divya Gupta,Class 11,Term 4,2025-03-31,English,72
+S2050,Divya Gupta,Class 11,Term 4,2025-03-31,History,67
+S2050,Divya Gupta,Class 11,Term 4,2025-03-31,Computer Science,69
+S2051,Aadhya Patel,Class 11,Term 1,2024-07-31,Mathematics,57
+S2051,Aadhya Patel,Class 11,Term 1,2024-07-31,Science,62
+S2051,Aadhya Patel,Class 11,Term 1,2024-07-31,English,57
+S2051,Aadhya Patel,Class 11,Term 1,2024-07-31,History,40
+S2051,Aadhya Patel,Class 11,Term 1,2024-07-31,Computer Science,48
+S2051,Aadhya Patel,Class 11,Term 2,2024-10-31,Mathematics,68
+S2051,Aadhya Patel,Class 11,Term 2,2024-10-31,Science,54
+S2051,Aadhya Patel,Class 11,Term 2,2024-10-31,English,66
+S2051,Aadhya Patel,Class 11,Term 2,2024-10-31,History,59
+S2051,Aadhya Patel,Class 11,Term 2,2024-10-31,Computer Science,67
+S2051,Aadhya Patel,Class 11,Term 3,2025-01-31,Mathematics,80
+S2051,Aadhya Patel,Class 11,Term 3,2025-01-31,Science,61
+S2051,Aadhya Patel,Class 11,Term 3,2025-01-31,English,76
+S2051,Aadhya Patel,Class 11,Term 3,2025-01-31,History,58
+S2051,Aadhya Patel,Class 11,Term 3,2025-01-31,Computer Science,62
+S2051,Aadhya Patel,Class 11,Term 4,2025-03-31,Mathematics,67
+S2051,Aadhya Patel,Class 11,Term 4,2025-03-31,Science,64
+S2051,Aadhya Patel,Class 11,Term 4,2025-03-31,English,65
+S2051,Aadhya Patel,Class 11,Term 4,2025-03-31,History,60
+S2051,Aadhya Patel,Class 11,Term 4,2025-03-31,Computer Science,68
+S2052,Ankit Kumar,Class 12,Term 1,2024-07-31,Mathematics,63
+S2052,Ankit Kumar,Class 12,Term 1,2024-07-31,Science,60
+S2052,Ankit Kumar,Class 12,Term 1,2024-07-31,English,51
+S2052,Ankit Kumar,Class 12,Term 1,2024-07-31,History,57
+S2052,Ankit Kumar,Class 12,Term 1,2024-07-31,Computer Science,65
+S2052,Ankit Kumar,Class 12,Term 2,2024-10-31,Mathematics,81
+S2052,Ankit Kumar,Class 12,Term 2,2024-10-31,Science,67
+S2052,Ankit Kumar,Class 12,Term 2,2024-10-31,English,67
+S2052,Ankit Kumar,Class 12,Term 2,2024-10-31,History,57
+S2052,Ankit Kumar,Class 12,Term 2,2024-10-31,Computer Science,58
+S2052,Ankit Kumar,Class 12,Term 3,2025-01-31,Mathematics,81
+S2052,Ankit Kumar,Class 12,Term 3,2025-01-31,Science,71
+S2052,Ankit Kumar,Class 12,Term 3,2025-01-31,English,62
+S2052,Ankit Kumar,Class 12,Term 3,2025-01-31,History,71
+S2052,Ankit Kumar,Class 12,Term 3,2025-01-31,Computer Science,62
+S2052,Ankit Kumar,Class 12,Term 4,2025-03-31,Mathematics,81
+S2052,Ankit Kumar,Class 12,Term 4,2025-03-31,Science,66
+S2052,Ankit Kumar,Class 12,Term 4,2025-03-31,English,59
+S2052,Ankit Kumar,Class 12,Term 4,2025-03-31,History,64
+S2052,Ankit Kumar,Class 12,Term 4,2025-03-31,Computer Science,66
+S2053,Aarav Gupta,Class 10,Term 1,2024-07-31,Mathematics,73
+S2053,Aarav Gupta,Class 10,Term 1,2024-07-31,Science,49
+S2053,Aarav Gupta,Class 10,Term 1,2024-07-31,English,51
+S2053,Aarav Gupta,Class 10,Term 1,2024-07-31,History,64
+S2053,Aarav Gupta,Class 10,Term 1,2024-07-31,Computer Science,52
+S2053,Aarav Gupta,Class 10,Term 2,2024-10-31,Mathematics,75
+S2053,Aarav Gupta,Class 10,Term 2,2024-10-31,Science,57
+S2053,Aarav Gupta,Class 10,Term 2,2024-10-31,English,46
+S2053,Aarav Gupta,Class 10,Term 2,2024-10-31,History,67
+S2053,Aarav Gupta,Class 10,Term 2,2024-10-31,Computer Science,51
+S2053,Aarav Gupta,Class 10,Term 3,2025-01-31,Mathematics,64
+S2053,Aarav Gupta,Class 10,Term 3,2025-01-31,Science,58
+S2053,Aarav Gupta,Class 10,Term 3,2025-01-31,English,50
+S2053,Aarav Gupta,Class 10,Term 3,2025-01-31,History,64
+S2053,Aarav Gupta,Class 10,Term 3,2025-01-31,Computer Science,49
+S2053,Aarav Gupta,Class 10,Term 4,2025-03-31,Mathematics,81
+S2053,Aarav Gupta,Class 10,Term 4,2025-03-31,Science,62
+S2053,Aarav Gupta,Class 10,Term 4,2025-03-31,English,57
+S2053,Aarav Gupta,Class 10,Term 4,2025-03-31,History,71
+S2053,Aarav Gupta,Class 10,Term 4,2025-03-31,Computer Science,68
+S2054,Rahul Sharma,Class 9,Term 1,2024-07-31,Mathematics,48
+S2054,Rahul Sharma,Class 9,Term 1,2024-07-31,Science,47
+S2054,Rahul Sharma,Class 9,Term 1,2024-07-31,English,81
+S2054,Rahul Sharma,Class 9,Term 1,2024-07-31,History,45
+S2054,Rahul Sharma,Class 9,Term 1,2024-07-31,Computer Science,66
+S2054,Rahul Sharma,Class 9,Term 2,2024-10-31,Mathematics,54
+S2054,Rahul Sharma,Class 9,Term 2,2024-10-31,Science,47
+S2054,Rahul Sharma,Class 9,Term 2,2024-10-31,English,67
+S2054,Rahul Sharma,Class 9,Term 2,2024-10-31,History,65
+S2054,Rahul Sharma,Class 9,Term 2,2024-10-31,Computer Science,67
+S2054,Rahul Sharma,Class 9,Term 3,2025-01-31,Mathematics,64
+S2054,Rahul Sharma,Class 9,Term 3,2025-01-31,Science,54
+S2054,Rahul Sharma,Class 9,Term 3,2025-01-31,English,76
+S2054,Rahul Sharma,Class 9,Term 3,2025-01-31,History,61
+S2054,Rahul Sharma,Class 9,Term 3,2025-01-31,Computer Science,69
+S2054,Rahul Sharma,Class 9,Term 4,2025-03-31,Mathematics,53
+S2054,Rahul Sharma,Class 9,Term 4,2025-03-31,Science,45
+S2054,Rahul Sharma,Class 9,Term 4,2025-03-31,English,84
+S2054,Rahul Sharma,Class 9,Term 4,2025-03-31,History,64
+S2054,Rahul Sharma,Class 9,Term 4,2025-03-31,Computer Science,64
+S2055,Vikram Kapoor,Class 9,Term 1,2024-07-31,Mathematics,72
+S2055,Vikram Kapoor,Class 9,Term 1,2024-07-31,Science,53
+S2055,Vikram Kapoor,Class 9,Term 1,2024-07-31,English,35
+S2055,Vikram Kapoor,Class 9,Term 1,2024-07-31,History,49
+S2055,Vikram Kapoor,Class 9,Term 1,2024-07-31,Computer Science,34
+S2055,Vikram Kapoor,Class 9,Term 2,2024-10-31,Mathematics,69
+S2055,Vikram Kapoor,Class 9,Term 2,2024-10-31,Science,56
+S2055,Vikram Kapoor,Class 9,Term 2,2024-10-31,English,31
+S2055,Vikram Kapoor,Class 9,Term 2,2024-10-31,History,58
+S2055,Vikram Kapoor,Class 9,Term 2,2024-10-31,Computer Science,47
+S2055,Vikram Kapoor,Class 9,Term 3,2025-01-31,Mathematics,72
+S2055,Vikram Kapoor,Class 9,Term 3,2025-01-31,Science,61
+S2055,Vikram Kapoor,Class 9,Term 3,2025-01-31,English,38
+S2055,Vikram Kapoor,Class 9,Term 3,2025-01-31,History,51
+S2055,Vikram Kapoor,Class 9,Term 3,2025-01-31,Computer Science,52
+S2055,Vikram Kapoor,Class 9,Term 4,2025-03-31,Mathematics,74
+S2055,Vikram Kapoor,Class 9,Term 4,2025-03-31,Science,56
+S2055,Vikram Kapoor,Class 9,Term 4,2025-03-31,English,37
+S2055,Vikram Kapoor,Class 9,Term 4,2025-03-31,History,61
+S2055,Vikram Kapoor,Class 9,Term 4,2025-03-31,Computer Science,40
+S2056,Yash Yadav,Class 9,Term 1,2024-07-31,Mathematics,61
+S2056,Yash Yadav,Class 9,Term 1,2024-07-31,Science,45
+S2056,Yash Yadav,Class 9,Term 1,2024-07-31,English,79
+S2056,Yash Yadav,Class 9,Term 1,2024-07-31,History,71
+S2056,Yash Yadav,Class 9,Term 1,2024-07-31,Computer Science,64
+S2056,Yash Yadav,Class 9,Term 2,2024-10-31,Mathematics,62
+S2056,Yash Yadav,Class 9,Term 2,2024-10-31,Science,53
+S2056,Yash Yadav,Class 9,Term 2,2024-10-31,English,72
+S2056,Yash Yadav,Class 9,Term 2,2024-10-31,History,70
+S2056,Yash Yadav,Class 9,Term 2,2024-10-31,Computer Science,72
+S2056,Yash Yadav,Class 9,Term 3,2025-01-31,Mathematics,64
+S2056,Yash Yadav,Class 9,Term 3,2025-01-31,Science,60
+S2056,Yash Yadav,Class 9,Term 3,2025-01-31,English,70
+S2056,Yash Yadav,Class 9,Term 3,2025-01-31,History,74
+S2056,Yash Yadav,Class 9,Term 3,2025-01-31,Computer Science,59
+S2056,Yash Yadav,Class 9,Term 4,2025-03-31,Mathematics,65
+S2056,Yash Yadav,Class 9,Term 4,2025-03-31,Science,55
+S2056,Yash Yadav,Class 9,Term 4,2025-03-31,English,80
+S2056,Yash Yadav,Class 9,Term 4,2025-03-31,History,79
+S2056,Yash Yadav,Class 9,Term 4,2025-03-31,Computer Science,70
+S2057,Sandeep Banerjee,Class 12,Term 1,2024-07-31,Mathematics,49
+S2057,Sandeep Banerjee,Class 12,Term 1,2024-07-31,Science,55
+S2057,Sandeep Banerjee,Class 12,Term 1,2024-07-31,English,71
+S2057,Sandeep Banerjee,Class 12,Term 1,2024-07-31,History,70
+S2057,Sandeep Banerjee,Class 12,Term 1,2024-07-31,Computer Science,72
+S2057,Sandeep Banerjee,Class 12,Term 2,2024-10-31,Mathematics,51
+S2057,Sandeep Banerjee,Class 12,Term 2,2024-10-31,Science,51
+S2057,Sandeep Banerjee,Class 12,Term 2,2024-10-31,English,67
+S2057,Sandeep Banerjee,Class 12,Term 2,2024-10-31,History,86
+S2057,Sandeep Banerjee,Class 12,Term 2,2024-10-31,Computer Science,64
+S2057,Sandeep Banerjee,Class 12,Term 3,2025-01-31,Mathematics,52
+S2057,Sandeep Banerjee,Class 12,Term 3,2025-01-31,Science,55
+S2057,Sandeep Banerjee,Class 12,Term 3,2025-01-31,English,60
+S2057,Sandeep Banerjee,Class 12,Term 3,2025-01-31,History,76
+S2057,Sandeep Banerjee,Class 12,Term 3,2025-01-31,Computer Science,65
+S2057,Sandeep Banerjee,Class 12,Term 4,2025-03-31,Mathematics,56
+S2057,Sandeep Banerjee,Class 12,Term 4,2025-03-31,Science,55
+S2057,Sandeep Banerjee,Class 12,Term 4,2025-03-31,English,75
+S2057,Sandeep Banerjee,Class 12,Term 4,2025-03-31,History,85
+S2057,Sandeep Banerjee,Class 12,Term 4,2025-03-31,Computer Science,72
+S2058,Yash Shah,Class 10,Term 1,2024-07-31,Mathematics,52
+S2058,Yash Shah,Class 10,Term 1,2024-07-31,Science,56
+S2058,Yash Shah,Class 10,Term 1,2024-07-31,English,54
+S2058,Yash Shah,Class 10,Term 1,2024-07-31,History,59
+S2058,Yash Shah,Class 10,Term 1,2024-07-31,Computer Science,82
+S2058,Yash Shah,Class 10,Term 2,2024-10-31,Mathematics,61
+S2058,Yash Shah,Class 10,Term 2,2024-10-31,Science,62
+S2058,Yash Shah,Class 10,Term 2,2024-10-31,English,60
+S2058,Yash Shah,Class 10,Term 2,2024-10-31,History,68
+S2058,Yash Shah,Class 10,Term 2,2024-10-31,Computer Science,92
+S2058,Yash Shah,Class 10,Term 3,2025-01-31,Mathematics,70
+S2058,Yash Shah,Class 10,Term 3,2025-01-31,Science,58
+S2058,Yash Shah,Class 10,Term 3,2025-01-31,English,58
+S2058,Yash Shah,Class 10,Term 3,2025-01-31,History,68
+S2058,Yash Shah,Class 10,Term 3,2025-01-31,Computer Science,88
+S2058,Yash Shah,Class 10,Term 4,2025-03-31,Mathematics,66
+S2058,Yash Shah,Class 10,Term 4,2025-03-31,Science,59
+S2058,Yash Shah,Class 10,Term 4,2025-03-31,English,61
+S2058,Yash Shah,Class 10,Term 4,2025-03-31,History,61
+S2058,Yash Shah,Class 10,Term 4,2025-03-31,Computer Science,86
+S2059,Tanvi Banerjee,Class 11,Term 1,2024-07-31,Mathematics,69
+S2059,Tanvi Banerjee,Class 11,Term 1,2024-07-31,Science,60
+S2059,Tanvi Banerjee,Class 11,Term 1,2024-07-31,English,71
+S2059,Tanvi Banerjee,Class 11,Term 1,2024-07-31,History,71
+S2059,Tanvi Banerjee,Class 11,Term 1,2024-07-31,Computer Science,84
+S2059,Tanvi Banerjee,Class 11,Term 2,2024-10-31,Mathematics,75
+S2059,Tanvi Banerjee,Class 11,Term 2,2024-10-31,Science,69
+S2059,Tanvi Banerjee,Class 11,Term 2,2024-10-31,English,65
+S2059,Tanvi Banerjee,Class 11,Term 2,2024-10-31,History,73
+S2059,Tanvi Banerjee,Class 11,Term 2,2024-10-31,Computer Science,72
+S2059,Tanvi Banerjee,Class 11,Term 3,2025-01-31,Mathematics,82
+S2059,Tanvi Banerjee,Class 11,Term 3,2025-01-31,Science,73
+S2059,Tanvi Banerjee,Class 11,Term 3,2025-01-31,English,65
+S2059,Tanvi Banerjee,Class 11,Term 3,2025-01-31,History,66
+S2059,Tanvi Banerjee,Class 11,Term 3,2025-01-31,Computer Science,100
+S2059,Tanvi Banerjee,Class 11,Term 4,2025-03-31,Mathematics,81
+S2059,Tanvi Banerjee,Class 11,Term 4,2025-03-31,Science,75
+S2059,Tanvi Banerjee,Class 11,Term 4,2025-03-31,English,69
+S2059,Tanvi Banerjee,Class 11,Term 4,2025-03-31,History,73
+S2059,Tanvi Banerjee,Class 11,Term 4,2025-03-31,Computer Science,85
+S2060,Kavya Kumar,Class 11,Term 1,2024-07-31,Mathematics,77
+S2060,Kavya Kumar,Class 11,Term 1,2024-07-31,Science,37
+S2060,Kavya Kumar,Class 11,Term 1,2024-07-31,English,72
+S2060,Kavya Kumar,Class 11,Term 1,2024-07-31,History,54
+S2060,Kavya Kumar,Class 11,Term 1,2024-07-31,Computer Science,55
+S2060,Kavya Kumar,Class 11,Term 2,2024-10-31,Mathematics,63
+S2060,Kavya Kumar,Class 11,Term 2,2024-10-31,Science,42
+S2060,Kavya Kumar,Class 11,Term 2,2024-10-31,English,78
+S2060,Kavya Kumar,Class 11,Term 2,2024-10-31,History,47
+S2060,Kavya Kumar,Class 11,Term 2,2024-10-31,Computer Science,79
+S2060,Kavya Kumar,Class 11,Term 3,2025-01-31,Mathematics,79
+S2060,Kavya Kumar,Class 11,Term 3,2025-01-31,Science,37
+S2060,Kavya Kumar,Class 11,Term 3,2025-01-31,English,73
+S2060,Kavya Kumar,Class 11,Term 3,2025-01-31,History,81
+S2060,Kavya Kumar,Class 11,Term 3,2025-01-31,Computer Science,65
+S2060,Kavya Kumar,Class 11,Term 4,2025-03-31,Mathematics,67
+S2060,Kavya Kumar,Class 11,Term 4,2025-03-31,Science,44
+S2060,Kavya Kumar,Class 11,Term 4,2025-03-31,English,74
+S2060,Kavya Kumar,Class 11,Term 4,2025-03-31,History,67
+S2060,Kavya Kumar,Class 11,Term 4,2025-03-31,Computer Science,81
+S2061,Sneha Sharma,Class 11,Term 1,2024-07-31,Mathematics,42
+S2061,Sneha Sharma,Class 11,Term 1,2024-07-31,Science,43
+S2061,Sneha Sharma,Class 11,Term 1,2024-07-31,English,65
+S2061,Sneha Sharma,Class 11,Term 1,2024-07-31,History,52
+S2061,Sneha Sharma,Class 11,Term 1,2024-07-31,Computer Science,65
+S2061,Sneha Sharma,Class 11,Term 2,2024-10-31,Mathematics,56
+S2061,Sneha Sharma,Class 11,Term 2,2024-10-31,Science,48
+S2061,Sneha Sharma,Class 11,Term 2,2024-10-31,English,69
+S2061,Sneha Sharma,Class 11,Term 2,2024-10-31,History,53
+S2061,Sneha Sharma,Class 11,Term 2,2024-10-31,Computer Science,68
+S2061,Sneha Sharma,Class 11,Term 3,2025-01-31,Mathematics,58
+S2061,Sneha Sharma,Class 11,Term 3,2025-01-31,Science,49
+S2061,Sneha Sharma,Class 11,Term 3,2025-01-31,English,69
+S2061,Sneha Sharma,Class 11,Term 3,2025-01-31,History,61
+S2061,Sneha Sharma,Class 11,Term 3,2025-01-31,Computer Science,60
+S2061,Sneha Sharma,Class 11,Term 4,2025-03-31,Mathematics,58
+S2061,Sneha Sharma,Class 11,Term 4,2025-03-31,Science,56
+S2061,Sneha Sharma,Class 11,Term 4,2025-03-31,English,70
+S2061,Sneha Sharma,Class 11,Term 4,2025-03-31,History,70
+S2061,Sneha Sharma,Class 11,Term 4,2025-03-31,Computer Science,72
+S2062,Mohit Shah,Class 10,Term 1,2024-07-31,Mathematics,75
+S2062,Mohit Shah,Class 10,Term 1,2024-07-31,Science,80
+S2062,Mohit Shah,Class 10,Term 1,2024-07-31,English,68
+S2062,Mohit Shah,Class 10,Term 1,2024-07-31,History,68
+S2062,Mohit Shah,Class 10,Term 1,2024-07-31,Computer Science,66
+S2062,Mohit Shah,Class 10,Term 2,2024-10-31,Mathematics,82
+S2062,Mohit Shah,Class 10,Term 2,2024-10-31,Science,90
+S2062,Mohit Shah,Class 10,Term 2,2024-10-31,English,85
+S2062,Mohit Shah,Class 10,Term 2,2024-10-31,History,67
+S2062,Mohit Shah,Class 10,Term 2,2024-10-31,Computer Science,71
+S2062,Mohit Shah,Class 10,Term 3,2025-01-31,Mathematics,83
+S2062,Mohit Shah,Class 10,Term 3,2025-01-31,Science,71
+S2062,Mohit Shah,Class 10,Term 3,2025-01-31,English,83
+S2062,Mohit Shah,Class 10,Term 3,2025-01-31,History,70
+S2062,Mohit Shah,Class 10,Term 3,2025-01-31,Computer Science,70
+S2062,Mohit Shah,Class 10,Term 4,2025-03-31,Mathematics,87
+S2062,Mohit Shah,Class 10,Term 4,2025-03-31,Science,86
+S2062,Mohit Shah,Class 10,Term 4,2025-03-31,English,87
+S2062,Mohit Shah,Class 10,Term 4,2025-03-31,History,69
+S2062,Mohit Shah,Class 10,Term 4,2025-03-31,Computer Science,76
+S2063,Isha Chopra,Class 11,Term 1,2024-07-31,Mathematics,64
+S2063,Isha Chopra,Class 11,Term 1,2024-07-31,Science,35
+S2063,Isha Chopra,Class 11,Term 1,2024-07-31,English,52
+S2063,Isha Chopra,Class 11,Term 1,2024-07-31,History,39
+S2063,Isha Chopra,Class 11,Term 1,2024-07-31,Computer Science,35
+S2063,Isha Chopra,Class 11,Term 2,2024-10-31,Mathematics,71
+S2063,Isha Chopra,Class 11,Term 2,2024-10-31,Science,35
+S2063,Isha Chopra,Class 11,Term 2,2024-10-31,English,55
+S2063,Isha Chopra,Class 11,Term 2,2024-10-31,History,52
+S2063,Isha Chopra,Class 11,Term 2,2024-10-31,Computer Science,40
+S2063,Isha Chopra,Class 11,Term 3,2025-01-31,Mathematics,70
+S2063,Isha Chopra,Class 11,Term 3,2025-01-31,Science,40
+S2063,Isha Chopra,Class 11,Term 3,2025-01-31,English,47
+S2063,Isha Chopra,Class 11,Term 3,2025-01-31,History,64
+S2063,Isha Chopra,Class 11,Term 3,2025-01-31,Computer Science,48
+S2063,Isha Chopra,Class 11,Term 4,2025-03-31,Mathematics,76
+S2063,Isha Chopra,Class 11,Term 4,2025-03-31,Science,47
+S2063,Isha Chopra,Class 11,Term 4,2025-03-31,English,59
+S2063,Isha Chopra,Class 11,Term 4,2025-03-31,History,57
+S2063,Isha Chopra,Class 11,Term 4,2025-03-31,Computer Science,45
+S2064,Kavya Sharma,Class 12,Term 1,2024-07-31,Mathematics,62
+S2064,Kavya Sharma,Class 12,Term 1,2024-07-31,Science,63
+S2064,Kavya Sharma,Class 12,Term 1,2024-07-31,English,64
+S2064,Kavya Sharma,Class 12,Term 1,2024-07-31,History,44
+S2064,Kavya Sharma,Class 12,Term 1,2024-07-31,Computer Science,65
+S2064,Kavya Sharma,Class 12,Term 2,2024-10-31,Mathematics,63
+S2064,Kavya Sharma,Class 12,Term 2,2024-10-31,Science,71
+S2064,Kavya Sharma,Class 12,Term 2,2024-10-31,English,66
+S2064,Kavya Sharma,Class 12,Term 2,2024-10-31,History,56
+S2064,Kavya Sharma,Class 12,Term 2,2024-10-31,Computer Science,65
+S2064,Kavya Sharma,Class 12,Term 3,2025-01-31,Mathematics,55
+S2064,Kavya Sharma,Class 12,Term 3,2025-01-31,Science,59
+S2064,Kavya Sharma,Class 12,Term 3,2025-01-31,English,85
+S2064,Kavya Sharma,Class 12,Term 3,2025-01-31,History,65
+S2064,Kavya Sharma,Class 12,Term 3,2025-01-31,Computer Science,73
+S2064,Kavya Sharma,Class 12,Term 4,2025-03-31,Mathematics,60
+S2064,Kavya Sharma,Class 12,Term 4,2025-03-31,Science,62
+S2064,Kavya Sharma,Class 12,Term 4,2025-03-31,English,77
+S2064,Kavya Sharma,Class 12,Term 4,2025-03-31,History,59
+S2064,Kavya Sharma,Class 12,Term 4,2025-03-31,Computer Science,82
+S2065,Swati Agarwal,Class 9,Term 1,2024-07-31,Mathematics,66
+S2065,Swati Agarwal,Class 9,Term 1,2024-07-31,Science,70
+S2065,Swati Agarwal,Class 9,Term 1,2024-07-31,English,63
+S2065,Swati Agarwal,Class 9,Term 1,2024-07-31,History,58
+S2065,Swati Agarwal,Class 9,Term 1,2024-07-31,Computer Science,74
+S2065,Swati Agarwal,Class 9,Term 2,2024-10-31,Mathematics,65
+S2065,Swati Agarwal,Class 9,Term 2,2024-10-31,Science,85
+S2065,Swati Agarwal,Class 9,Term 2,2024-10-31,English,62
+S2065,Swati Agarwal,Class 9,Term 2,2024-10-31,History,62
+S2065,Swati Agarwal,Class 9,Term 2,2024-10-31,Computer Science,72
+S2065,Swati Agarwal,Class 9,Term 3,2025-01-31,Mathematics,73
+S2065,Swati Agarwal,Class 9,Term 3,2025-01-31,Science,80
+S2065,Swati Agarwal,Class 9,Term 3,2025-01-31,English,61
+S2065,Swati Agarwal,Class 9,Term 3,2025-01-31,History,75
+S2065,Swati Agarwal,Class 9,Term 3,2025-01-31,Computer Science,87
+S2065,Swati Agarwal,Class 9,Term 4,2025-03-31,Mathematics,62
+S2065,Swati Agarwal,Class 9,Term 4,2025-03-31,Science,72
+S2065,Swati Agarwal,Class 9,Term 4,2025-03-31,English,62
+S2065,Swati Agarwal,Class 9,Term 4,2025-03-31,History,66
+S2065,Swati Agarwal,Class 9,Term 4,2025-03-31,Computer Science,87
+S2066,Aarav Joshi,Class 10,Term 1,2024-07-31,Mathematics,59
+S2066,Aarav Joshi,Class 10,Term 1,2024-07-31,Science,50
+S2066,Aarav Joshi,Class 10,Term 1,2024-07-31,English,81
+S2066,Aarav Joshi,Class 10,Term 1,2024-07-31,History,69
+S2066,Aarav Joshi,Class 10,Term 1,2024-07-31,Computer Science,86
+S2066,Aarav Joshi,Class 10,Term 2,2024-10-31,Mathematics,57
+S2066,Aarav Joshi,Class 10,Term 2,2024-10-31,Science,58
+S2066,Aarav Joshi,Class 10,Term 2,2024-10-31,English,86
+S2066,Aarav Joshi,Class 10,Term 2,2024-10-31,History,67
+S2066,Aarav Joshi,Class 10,Term 2,2024-10-31,Computer Science,81
+S2066,Aarav Joshi,Class 10,Term 3,2025-01-31,Mathematics,63
+S2066,Aarav Joshi,Class 10,Term 3,2025-01-31,Science,50
+S2066,Aarav Joshi,Class 10,Term 3,2025-01-31,English,86
+S2066,Aarav Joshi,Class 10,Term 3,2025-01-31,History,69
+S2066,Aarav Joshi,Class 10,Term 3,2025-01-31,Computer Science,92
+S2066,Aarav Joshi,Class 10,Term 4,2025-03-31,Mathematics,63
+S2066,Aarav Joshi,Class 10,Term 4,2025-03-31,Science,56
+S2066,Aarav Joshi,Class 10,Term 4,2025-03-31,English,83
+S2066,Aarav Joshi,Class 10,Term 4,2025-03-31,History,70
+S2066,Aarav Joshi,Class 10,Term 4,2025-03-31,Computer Science,96
+S2067,Vikram Mehta,Class 10,Term 1,2024-07-31,Mathematics,32
+S2067,Vikram Mehta,Class 10,Term 1,2024-07-31,Science,41
+S2067,Vikram Mehta,Class 10,Term 1,2024-07-31,English,44
+S2067,Vikram Mehta,Class 10,Term 1,2024-07-31,History,49
+S2067,Vikram Mehta,Class 10,Term 1,2024-07-31,Computer Science,50
+S2067,Vikram Mehta,Class 10,Term 2,2024-10-31,Mathematics,31
+S2067,Vikram Mehta,Class 10,Term 2,2024-10-31,Science,40
+S2067,Vikram Mehta,Class 10,Term 2,2024-10-31,English,44
+S2067,Vikram Mehta,Class 10,Term 2,2024-10-31,History,53
+S2067,Vikram Mehta,Class 10,Term 2,2024-10-31,Computer Science,45
+S2067,Vikram Mehta,Class 10,Term 3,2025-01-31,Mathematics,34
+S2067,Vikram Mehta,Class 10,Term 3,2025-01-31,Science,41
+S2067,Vikram Mehta,Class 10,Term 3,2025-01-31,English,51
+S2067,Vikram Mehta,Class 10,Term 3,2025-01-31,History,57
+S2067,Vikram Mehta,Class 10,Term 3,2025-01-31,Computer Science,41
+S2067,Vikram Mehta,Class 10,Term 4,2025-03-31,Mathematics,39
+S2067,Vikram Mehta,Class 10,Term 4,2025-03-31,Science,43
+S2067,Vikram Mehta,Class 10,Term 4,2025-03-31,English,46
+S2067,Vikram Mehta,Class 10,Term 4,2025-03-31,History,55
+S2067,Vikram Mehta,Class 10,Term 4,2025-03-31,Computer Science,38
+S2068,Divya Verma,Class 11,Term 1,2024-07-31,Mathematics,84
+S2068,Divya Verma,Class 11,Term 1,2024-07-31,Science,63
+S2068,Divya Verma,Class 11,Term 1,2024-07-31,English,67
+S2068,Divya Verma,Class 11,Term 1,2024-07-31,History,81
+S2068,Divya Verma,Class 11,Term 1,2024-07-31,Computer Science,82
+S2068,Divya Verma,Class 11,Term 2,2024-10-31,Mathematics,86
+S2068,Divya Verma,Class 11,Term 2,2024-10-31,Science,63
+S2068,Divya Verma,Class 11,Term 2,2024-10-31,English,65
+S2068,Divya Verma,Class 11,Term 2,2024-10-31,History,79
+S2068,Divya Verma,Class 11,Term 2,2024-10-31,Computer Science,88
+S2068,Divya Verma,Class 11,Term 3,2025-01-31,Mathematics,92
+S2068,Divya Verma,Class 11,Term 3,2025-01-31,Science,70
+S2068,Divya Verma,Class 11,Term 3,2025-01-31,English,66
+S2068,Divya Verma,Class 11,Term 3,2025-01-31,History,87
+S2068,Divya Verma,Class 11,Term 3,2025-01-31,Computer Science,86
+S2068,Divya Verma,Class 11,Term 4,2025-03-31,Mathematics,97
+S2068,Divya Verma,Class 11,Term 4,2025-03-31,Science,75
+S2068,Divya Verma,Class 11,Term 4,2025-03-31,English,77
+S2068,Divya Verma,Class 11,Term 4,2025-03-31,History,85
+S2068,Divya Verma,Class 11,Term 4,2025-03-31,Computer Science,92
+S2069,Suresh Shah,Class 12,Term 1,2024-07-31,Mathematics,49
+S2069,Suresh Shah,Class 12,Term 1,2024-07-31,Science,55
+S2069,Suresh Shah,Class 12,Term 1,2024-07-31,English,65
+S2069,Suresh Shah,Class 12,Term 1,2024-07-31,History,44
+S2069,Suresh Shah,Class 12,Term 1,2024-07-31,Computer Science,57
+S2069,Suresh Shah,Class 12,Term 2,2024-10-31,Mathematics,54
+S2069,Suresh Shah,Class 12,Term 2,2024-10-31,Science,52
+S2069,Suresh Shah,Class 12,Term 2,2024-10-31,English,56
+S2069,Suresh Shah,Class 12,Term 2,2024-10-31,History,48
+S2069,Suresh Shah,Class 12,Term 2,2024-10-31,Computer Science,62
+S2069,Suresh Shah,Class 12,Term 3,2025-01-31,Mathematics,53
+S2069,Suresh Shah,Class 12,Term 3,2025-01-31,Science,62
+S2069,Suresh Shah,Class 12,Term 3,2025-01-31,English,64
+S2069,Suresh Shah,Class 12,Term 3,2025-01-31,History,46
+S2069,Suresh Shah,Class 12,Term 3,2025-01-31,Computer Science,52
+S2069,Suresh Shah,Class 12,Term 4,2025-03-31,Mathematics,59
+S2069,Suresh Shah,Class 12,Term 4,2025-03-31,Science,55
+S2069,Suresh Shah,Class 12,Term 4,2025-03-31,English,75
+S2069,Suresh Shah,Class 12,Term 4,2025-03-31,History,55
+S2069,Suresh Shah,Class 12,Term 4,2025-03-31,Computer Science,65
+S2070,Aditya Sharma,Class 9,Term 1,2024-07-31,Mathematics,58
+S2070,Aditya Sharma,Class 9,Term 1,2024-07-31,Science,50
+S2070,Aditya Sharma,Class 9,Term 1,2024-07-31,English,77
+S2070,Aditya Sharma,Class 9,Term 1,2024-07-31,History,63
+S2070,Aditya Sharma,Class 9,Term 1,2024-07-31,Computer Science,68
+S2070,Aditya Sharma,Class 9,Term 2,2024-10-31,Mathematics,60
+S2070,Aditya Sharma,Class 9,Term 2,2024-10-31,Science,46
+S2070,Aditya Sharma,Class 9,Term 2,2024-10-31,English,75
+S2070,Aditya Sharma,Class 9,Term 2,2024-10-31,History,69
+S2070,Aditya Sharma,Class 9,Term 2,2024-10-31,Computer Science,76
+S2070,Aditya Sharma,Class 9,Term 3,2025-01-31,Mathematics,62
+S2070,Aditya Sharma,Class 9,Term 3,2025-01-31,Science,60
+S2070,Aditya Sharma,Class 9,Term 3,2025-01-31,English,87
+S2070,Aditya Sharma,Class 9,Term 3,2025-01-31,History,74
+S2070,Aditya Sharma,Class 9,Term 3,2025-01-31,Computer Science,73
+S2070,Aditya Sharma,Class 9,Term 4,2025-03-31,Mathematics,66
+S2070,Aditya Sharma,Class 9,Term 4,2025-03-31,Science,53
+S2070,Aditya Sharma,Class 9,Term 4,2025-03-31,English,85
+S2070,Aditya Sharma,Class 9,Term 4,2025-03-31,History,81
+S2070,Aditya Sharma,Class 9,Term 4,2025-03-31,Computer Science,66
+S2071,Vivaan Kumar,Class 11,Term 1,2024-07-31,Mathematics,52
+S2071,Vivaan Kumar,Class 11,Term 1,2024-07-31,Science,96
+S2071,Vivaan Kumar,Class 11,Term 1,2024-07-31,English,73
+S2071,Vivaan Kumar,Class 11,Term 1,2024-07-31,History,83
+S2071,Vivaan Kumar,Class 11,Term 1,2024-07-31,Computer Science,92
+S2071,Vivaan Kumar,Class 11,Term 2,2024-10-31,Mathematics,55
+S2071,Vivaan Kumar,Class 11,Term 2,2024-10-31,Science,88
+S2071,Vivaan Kumar,Class 11,Term 2,2024-10-31,English,79
+S2071,Vivaan Kumar,Class 11,Term 2,2024-10-31,History,86
+S2071,Vivaan Kumar,Class 11,Term 2,2024-10-31,Computer Science,96
+S2071,Vivaan Kumar,Class 11,Term 3,2025-01-31,Mathematics,57
+S2071,Vivaan Kumar,Class 11,Term 3,2025-01-31,Science,97
+S2071,Vivaan Kumar,Class 11,Term 3,2025-01-31,English,81
+S2071,Vivaan Kumar,Class 11,Term 3,2025-01-31,History,89
+S2071,Vivaan Kumar,Class 11,Term 3,2025-01-31,Computer Science,97
+S2071,Vivaan Kumar,Class 11,Term 4,2025-03-31,Mathematics,68
+S2071,Vivaan Kumar,Class 11,Term 4,2025-03-31,Science,100
+S2071,Vivaan Kumar,Class 11,Term 4,2025-03-31,English,87
+S2071,Vivaan Kumar,Class 11,Term 4,2025-03-31,History,100
+S2071,Vivaan Kumar,Class 11,Term 4,2025-03-31,Computer Science,98
+S2072,Nikhil Shah,Class 10,Term 1,2024-07-31,Mathematics,32
+S2072,Nikhil Shah,Class 10,Term 1,2024-07-31,Science,67
+S2072,Nikhil Shah,Class 10,Term 1,2024-07-31,English,55
+S2072,Nikhil Shah,Class 10,Term 1,2024-07-31,History,54
+S2072,Nikhil Shah,Class 10,Term 1,2024-07-31,Computer Science,68
+S2072,Nikhil Shah,Class 10,Term 2,2024-10-31,Mathematics,41
+S2072,Nikhil Shah,Class 10,Term 2,2024-10-31,Science,64
+S2072,Nikhil Shah,Class 10,Term 2,2024-10-31,English,56
+S2072,Nikhil Shah,Class 10,Term 2,2024-10-31,History,58
+S2072,Nikhil Shah,Class 10,Term 2,2024-10-31,Computer Science,62
+S2072,Nikhil Shah,Class 10,Term 3,2025-01-31,Mathematics,37
+S2072,Nikhil Shah,Class 10,Term 3,2025-01-31,Science,63
+S2072,Nikhil Shah,Class 10,Term 3,2025-01-31,English,58
+S2072,Nikhil Shah,Class 10,Term 3,2025-01-31,History,60
+S2072,Nikhil Shah,Class 10,Term 3,2025-01-31,Computer Science,63
+S2072,Nikhil Shah,Class 10,Term 4,2025-03-31,Mathematics,41
+S2072,Nikhil Shah,Class 10,Term 4,2025-03-31,Science,64
+S2072,Nikhil Shah,Class 10,Term 4,2025-03-31,English,63
+S2072,Nikhil Shah,Class 10,Term 4,2025-03-31,History,66
+S2072,Nikhil Shah,Class 10,Term 4,2025-03-31,Computer Science,68
+S2073,Manish Nair,Class 12,Term 1,2024-07-31,Mathematics,53
+S2073,Manish Nair,Class 12,Term 1,2024-07-31,Science,52
+S2073,Manish Nair,Class 12,Term 1,2024-07-31,English,54
+S2073,Manish Nair,Class 12,Term 1,2024-07-31,History,49
+S2073,Manish Nair,Class 12,Term 1,2024-07-31,Computer Science,59
+S2073,Manish Nair,Class 12,Term 2,2024-10-31,Mathematics,68
+S2073,Manish Nair,Class 12,Term 2,2024-10-31,Science,46
+S2073,Manish Nair,Class 12,Term 2,2024-10-31,English,60
+S2073,Manish Nair,Class 12,Term 2,2024-10-31,History,57
+S2073,Manish Nair,Class 12,Term 2,2024-10-31,Computer Science,68
+S2073,Manish Nair,Class 12,Term 3,2025-01-31,Mathematics,63
+S2073,Manish Nair,Class 12,Term 3,2025-01-31,Science,63
+S2073,Manish Nair,Class 12,Term 3,2025-01-31,English,54
+S2073,Manish Nair,Class 12,Term 3,2025-01-31,History,54
+S2073,Manish Nair,Class 12,Term 3,2025-01-31,Computer Science,60
+S2073,Manish Nair,Class 12,Term 4,2025-03-31,Mathematics,61
+S2073,Manish Nair,Class 12,Term 4,2025-03-31,Science,57
+S2073,Manish Nair,Class 12,Term 4,2025-03-31,English,63
+S2073,Manish Nair,Class 12,Term 4,2025-03-31,History,66
+S2073,Manish Nair,Class 12,Term 4,2025-03-31,Computer Science,63
+S2074,Nikhil Chopra,Class 12,Term 1,2024-07-31,Mathematics,49
+S2074,Nikhil Chopra,Class 12,Term 1,2024-07-31,Science,51
+S2074,Nikhil Chopra,Class 12,Term 1,2024-07-31,English,76
+S2074,Nikhil Chopra,Class 12,Term 1,2024-07-31,History,60
+S2074,Nikhil Chopra,Class 12,Term 1,2024-07-31,Computer Science,90
+S2074,Nikhil Chopra,Class 12,Term 2,2024-10-31,Mathematics,46
+S2074,Nikhil Chopra,Class 12,Term 2,2024-10-31,Science,58
+S2074,Nikhil Chopra,Class 12,Term 2,2024-10-31,English,84
+S2074,Nikhil Chopra,Class 12,Term 2,2024-10-31,History,61
+S2074,Nikhil Chopra,Class 12,Term 2,2024-10-31,Computer Science,94
+S2074,Nikhil Chopra,Class 12,Term 3,2025-01-31,Mathematics,63
+S2074,Nikhil Chopra,Class 12,Term 3,2025-01-31,Science,69
+S2074,Nikhil Chopra,Class 12,Term 3,2025-01-31,English,76
+S2074,Nikhil Chopra,Class 12,Term 3,2025-01-31,History,62
+S2074,Nikhil Chopra,Class 12,Term 3,2025-01-31,Computer Science,89
+S2074,Nikhil Chopra,Class 12,Term 4,2025-03-31,Mathematics,58
+S2074,Nikhil Chopra,Class 12,Term 4,2025-03-31,Science,70
+S2074,Nikhil Chopra,Class 12,Term 4,2025-03-31,English,97
+S2074,Nikhil Chopra,Class 12,Term 4,2025-03-31,History,65
+S2074,Nikhil Chopra,Class 12,Term 4,2025-03-31,Computer Science,94
+S2075,Nikhil Malhotra,Class 9,Term 1,2024-07-31,Mathematics,55
+S2075,Nikhil Malhotra,Class 9,Term 1,2024-07-31,Science,47
+S2075,Nikhil Malhotra,Class 9,Term 1,2024-07-31,English,50
+S2075,Nikhil Malhotra,Class 9,Term 1,2024-07-31,History,68
+S2075,Nikhil Malhotra,Class 9,Term 1,2024-07-31,Computer Science,52
+S2075,Nikhil Malhotra,Class 9,Term 2,2024-10-31,Mathematics,58
+S2075,Nikhil Malhotra,Class 9,Term 2,2024-10-31,Science,46
+S2075,Nikhil Malhotra,Class 9,Term 2,2024-10-31,English,57
+S2075,Nikhil Malhotra,Class 9,Term 2,2024-10-31,History,73
+S2075,Nikhil Malhotra,Class 9,Term 2,2024-10-31,Computer Science,41
+S2075,Nikhil Malhotra,Class 9,Term 3,2025-01-31,Mathematics,70
+S2075,Nikhil Malhotra,Class 9,Term 3,2025-01-31,Science,47
+S2075,Nikhil Malhotra,Class 9,Term 3,2025-01-31,English,57
+S2075,Nikhil Malhotra,Class 9,Term 3,2025-01-31,History,62
+S2075,Nikhil Malhotra,Class 9,Term 3,2025-01-31,Computer Science,60
+S2075,Nikhil Malhotra,Class 9,Term 4,2025-03-31,Mathematics,76
+S2075,Nikhil Malhotra,Class 9,Term 4,2025-03-31,Science,55
+S2075,Nikhil Malhotra,Class 9,Term 4,2025-03-31,English,71
+S2075,Nikhil Malhotra,Class 9,Term 4,2025-03-31,History,74
+S2075,Nikhil Malhotra,Class 9,Term 4,2025-03-31,Computer Science,58
+S2076,Arjun Chopra,Class 9,Term 1,2024-07-31,Mathematics,66
+S2076,Arjun Chopra,Class 9,Term 1,2024-07-31,Science,53
+S2076,Arjun Chopra,Class 9,Term 1,2024-07-31,English,57
+S2076,Arjun Chopra,Class 9,Term 1,2024-07-31,History,54
+S2076,Arjun Chopra,Class 9,Term 1,2024-07-31,Computer Science,81
+S2076,Arjun Chopra,Class 9,Term 2,2024-10-31,Mathematics,72
+S2076,Arjun Chopra,Class 9,Term 2,2024-10-31,Science,54
+S2076,Arjun Chopra,Class 9,Term 2,2024-10-31,English,69
+S2076,Arjun Chopra,Class 9,Term 2,2024-10-31,History,59
+S2076,Arjun Chopra,Class 9,Term 2,2024-10-31,Computer Science,89
+S2076,Arjun Chopra,Class 9,Term 3,2025-01-31,Mathematics,72
+S2076,Arjun Chopra,Class 9,Term 3,2025-01-31,Science,65
+S2076,Arjun Chopra,Class 9,Term 3,2025-01-31,English,73
+S2076,Arjun Chopra,Class 9,Term 3,2025-01-31,History,58
+S2076,Arjun Chopra,Class 9,Term 3,2025-01-31,Computer Science,81
+S2076,Arjun Chopra,Class 9,Term 4,2025-03-31,Mathematics,79
+S2076,Arjun Chopra,Class 9,Term 4,2025-03-31,Science,62
+S2076,Arjun Chopra,Class 9,Term 4,2025-03-31,English,73
+S2076,Arjun Chopra,Class 9,Term 4,2025-03-31,History,66
+S2076,Arjun Chopra,Class 9,Term 4,2025-03-31,Computer Science,88
+S2077,Rohan Kumar,Class 10,Term 1,2024-07-31,Mathematics,49
+S2077,Rohan Kumar,Class 10,Term 1,2024-07-31,Science,37
+S2077,Rohan Kumar,Class 10,Term 1,2024-07-31,English,39
+S2077,Rohan Kumar,Class 10,Term 1,2024-07-31,History,60
+S2077,Rohan Kumar,Class 10,Term 1,2024-07-31,Computer Science,57
+S2077,Rohan Kumar,Class 10,Term 2,2024-10-31,Mathematics,51
+S2077,Rohan Kumar,Class 10,Term 2,2024-10-31,Science,39
+S2077,Rohan Kumar,Class 10,Term 2,2024-10-31,English,40
+S2077,Rohan Kumar,Class 10,Term 2,2024-10-31,History,61
+S2077,Rohan Kumar,Class 10,Term 2,2024-10-31,Computer Science,63
+S2077,Rohan Kumar,Class 10,Term 3,2025-01-31,Mathematics,64
+S2077,Rohan Kumar,Class 10,Term 3,2025-01-31,Science,50
+S2077,Rohan Kumar,Class 10,Term 3,2025-01-31,English,43
+S2077,Rohan Kumar,Class 10,Term 3,2025-01-31,History,59
+S2077,Rohan Kumar,Class 10,Term 3,2025-01-31,Computer Science,55
+S2077,Rohan Kumar,Class 10,Term 4,2025-03-31,Mathematics,58
+S2077,Rohan Kumar,Class 10,Term 4,2025-03-31,Science,43
+S2077,Rohan Kumar,Class 10,Term 4,2025-03-31,English,41
+S2077,Rohan Kumar,Class 10,Term 4,2025-03-31,History,76
+S2077,Rohan Kumar,Class 10,Term 4,2025-03-31,Computer Science,58
+S2078,Sneha Banerjee,Class 12,Term 1,2024-07-31,Mathematics,40
+S2078,Sneha Banerjee,Class 12,Term 1,2024-07-31,Science,42
+S2078,Sneha Banerjee,Class 12,Term 1,2024-07-31,English,30
+S2078,Sneha Banerjee,Class 12,Term 1,2024-07-31,History,30
+S2078,Sneha Banerjee,Class 12,Term 1,2024-07-31,Computer Science,46
+S2078,Sneha Banerjee,Class 12,Term 2,2024-10-31,Mathematics,53
+S2078,Sneha Banerjee,Class 12,Term 2,2024-10-31,Science,29
+S2078,Sneha Banerjee,Class 12,Term 2,2024-10-31,English,33
+S2078,Sneha Banerjee,Class 12,Term 2,2024-10-31,History,30
+S2078,Sneha Banerjee,Class 12,Term 2,2024-10-31,Computer Science,52
+S2078,Sneha Banerjee,Class 12,Term 3,2025-01-31,Mathematics,50
+S2078,Sneha Banerjee,Class 12,Term 3,2025-01-31,Science,44
+S2078,Sneha Banerjee,Class 12,Term 3,2025-01-31,English,42
+S2078,Sneha Banerjee,Class 12,Term 3,2025-01-31,History,34
+S2078,Sneha Banerjee,Class 12,Term 3,2025-01-31,Computer Science,56
+S2078,Sneha Banerjee,Class 12,Term 4,2025-03-31,Mathematics,50
+S2078,Sneha Banerjee,Class 12,Term 4,2025-03-31,Science,41
+S2078,Sneha Banerjee,Class 12,Term 4,2025-03-31,English,46
+S2078,Sneha Banerjee,Class 12,Term 4,2025-03-31,History,38
+S2078,Sneha Banerjee,Class 12,Term 4,2025-03-31,Computer Science,46
+S2079,Amit Patel,Class 12,Term 1,2024-07-31,Mathematics,74
+S2079,Amit Patel,Class 12,Term 1,2024-07-31,Science,78
+S2079,Amit Patel,Class 12,Term 1,2024-07-31,English,61
+S2079,Amit Patel,Class 12,Term 1,2024-07-31,History,64
+S2079,Amit Patel,Class 12,Term 1,2024-07-31,Computer Science,61
+S2079,Amit Patel,Class 12,Term 2,2024-10-31,Mathematics,83
+S2079,Amit Patel,Class 12,Term 2,2024-10-31,Science,76
+S2079,Amit Patel,Class 12,Term 2,2024-10-31,English,75
+S2079,Amit Patel,Class 12,Term 2,2024-10-31,History,71
+S2079,Amit Patel,Class 12,Term 2,2024-10-31,Computer Science,64
+S2079,Amit Patel,Class 12,Term 3,2025-01-31,Mathematics,78
+S2079,Amit Patel,Class 12,Term 3,2025-01-31,Science,76
+S2079,Amit Patel,Class 12,Term 3,2025-01-31,English,71
+S2079,Amit Patel,Class 12,Term 3,2025-01-31,History,69
+S2079,Amit Patel,Class 12,Term 3,2025-01-31,Computer Science,69
+S2079,Amit Patel,Class 12,Term 4,2025-03-31,Mathematics,89
+S2079,Amit Patel,Class 12,Term 4,2025-03-31,Science,85
+S2079,Amit Patel,Class 12,Term 4,2025-03-31,English,68
+S2079,Amit Patel,Class 12,Term 4,2025-03-31,History,69
+S2079,Amit Patel,Class 12,Term 4,2025-03-31,Computer Science,76
+S2080,Swati Chopra,Class 9,Term 1,2024-07-31,Mathematics,66
+S2080,Swati Chopra,Class 9,Term 1,2024-07-31,Science,68
+S2080,Swati Chopra,Class 9,Term 1,2024-07-31,English,58
+S2080,Swati Chopra,Class 9,Term 1,2024-07-31,History,85
+S2080,Swati Chopra,Class 9,Term 1,2024-07-31,Computer Science,63
+S2080,Swati Chopra,Class 9,Term 2,2024-10-31,Mathematics,69
+S2080,Swati Chopra,Class 9,Term 2,2024-10-31,Science,75
+S2080,Swati Chopra,Class 9,Term 2,2024-10-31,English,71
+S2080,Swati Chopra,Class 9,Term 2,2024-10-31,History,97
+S2080,Swati Chopra,Class 9,Term 2,2024-10-31,Computer Science,71
+S2080,Swati Chopra,Class 9,Term 3,2025-01-31,Mathematics,66
+S2080,Swati Chopra,Class 9,Term 3,2025-01-31,Science,72
+S2080,Swati Chopra,Class 9,Term 3,2025-01-31,English,56
+S2080,Swati Chopra,Class 9,Term 3,2025-01-31,History,92
+S2080,Swati Chopra,Class 9,Term 3,2025-01-31,Computer Science,77
+S2080,Swati Chopra,Class 9,Term 4,2025-03-31,Mathematics,71
+S2080,Swati Chopra,Class 9,Term 4,2025-03-31,Science,78
+S2080,Swati Chopra,Class 9,Term 4,2025-03-31,English,55
+S2080,Swati Chopra,Class 9,Term 4,2025-03-31,History,99
+S2080,Swati Chopra,Class 9,Term 4,2025-03-31,Computer Science,70
+S2081,Suresh Singh,Class 9,Term 1,2024-07-31,Mathematics,32
+S2081,Suresh Singh,Class 9,Term 1,2024-07-31,Science,34
+S2081,Suresh Singh,Class 9,Term 1,2024-07-31,English,54
+S2081,Suresh Singh,Class 9,Term 1,2024-07-31,History,37
+S2081,Suresh Singh,Class 9,Term 1,2024-07-31,Computer Science,41
+S2081,Suresh Singh,Class 9,Term 2,2024-10-31,Mathematics,28
+S2081,Suresh Singh,Class 9,Term 2,2024-10-31,Science,27
+S2081,Suresh Singh,Class 9,Term 2,2024-10-31,English,50
+S2081,Suresh Singh,Class 9,Term 2,2024-10-31,History,50
+S2081,Suresh Singh,Class 9,Term 2,2024-10-31,Computer Science,33
+S2081,Suresh Singh,Class 9,Term 3,2025-01-31,Mathematics,37
+S2081,Suresh Singh,Class 9,Term 3,2025-01-31,Science,48
+S2081,Suresh Singh,Class 9,Term 3,2025-01-31,English,58
+S2081,Suresh Singh,Class 9,Term 3,2025-01-31,History,45
+S2081,Suresh Singh,Class 9,Term 3,2025-01-31,Computer Science,37
+S2081,Suresh Singh,Class 9,Term 4,2025-03-31,Mathematics,35
+S2081,Suresh Singh,Class 9,Term 4,2025-03-31,Science,41
+S2081,Suresh Singh,Class 9,Term 4,2025-03-31,English,65
+S2081,Suresh Singh,Class 9,Term 4,2025-03-31,History,44
+S2081,Suresh Singh,Class 9,Term 4,2025-03-31,Computer Science,41
+S2082,Meera Mehta,Class 12,Term 1,2024-07-31,Mathematics,55
+S2082,Meera Mehta,Class 12,Term 1,2024-07-31,Science,62
+S2082,Meera Mehta,Class 12,Term 1,2024-07-31,English,59
+S2082,Meera Mehta,Class 12,Term 1,2024-07-31,History,64
+S2082,Meera Mehta,Class 12,Term 1,2024-07-31,Computer Science,70
+S2082,Meera Mehta,Class 12,Term 2,2024-10-31,Mathematics,57
+S2082,Meera Mehta,Class 12,Term 2,2024-10-31,Science,72
+S2082,Meera Mehta,Class 12,Term 2,2024-10-31,English,54
+S2082,Meera Mehta,Class 12,Term 2,2024-10-31,History,67
+S2082,Meera Mehta,Class 12,Term 2,2024-10-31,Computer Science,72
+S2082,Meera Mehta,Class 12,Term 3,2025-01-31,Mathematics,58
+S2082,Meera Mehta,Class 12,Term 3,2025-01-31,Science,66
+S2082,Meera Mehta,Class 12,Term 3,2025-01-31,English,57
+S2082,Meera Mehta,Class 12,Term 3,2025-01-31,History,59
+S2082,Meera Mehta,Class 12,Term 3,2025-01-31,Computer Science,73
+S2082,Meera Mehta,Class 12,Term 4,2025-03-31,Mathematics,59
+S2082,Meera Mehta,Class 12,Term 4,2025-03-31,Science,66
+S2082,Meera Mehta,Class 12,Term 4,2025-03-31,English,65
+S2082,Meera Mehta,Class 12,Term 4,2025-03-31,History,70
+S2082,Meera Mehta,Class 12,Term 4,2025-03-31,Computer Science,78
+S2083,Shreya Khan,Class 11,Term 1,2024-07-31,Mathematics,34
+S2083,Shreya Khan,Class 11,Term 1,2024-07-31,Science,45
+S2083,Shreya Khan,Class 11,Term 1,2024-07-31,English,44
+S2083,Shreya Khan,Class 11,Term 1,2024-07-31,History,46
+S2083,Shreya Khan,Class 11,Term 1,2024-07-31,Computer Science,57
+S2083,Shreya Khan,Class 11,Term 2,2024-10-31,Mathematics,33
+S2083,Shreya Khan,Class 11,Term 2,2024-10-31,Science,59
+S2083,Shreya Khan,Class 11,Term 2,2024-10-31,English,61
+S2083,Shreya Khan,Class 11,Term 2,2024-10-31,History,53
+S2083,Shreya Khan,Class 11,Term 2,2024-10-31,Computer Science,54
+S2083,Shreya Khan,Class 11,Term 3,2025-01-31,Mathematics,39
+S2083,Shreya Khan,Class 11,Term 3,2025-01-31,Science,55
+S2083,Shreya Khan,Class 11,Term 3,2025-01-31,English,63
+S2083,Shreya Khan,Class 11,Term 3,2025-01-31,History,66
+S2083,Shreya Khan,Class 11,Term 3,2025-01-31,Computer Science,59
+S2083,Shreya Khan,Class 11,Term 4,2025-03-31,Mathematics,43
+S2083,Shreya Khan,Class 11,Term 4,2025-03-31,Science,60
+S2083,Shreya Khan,Class 11,Term 4,2025-03-31,English,67
+S2083,Shreya Khan,Class 11,Term 4,2025-03-31,History,66
+S2083,Shreya Khan,Class 11,Term 4,2025-03-31,Computer Science,59
+S2084,Riya Joshi,Class 9,Term 1,2024-07-31,Mathematics,51
+S2084,Riya Joshi,Class 9,Term 1,2024-07-31,Science,31
+S2084,Riya Joshi,Class 9,Term 1,2024-07-31,English,55
+S2084,Riya Joshi,Class 9,Term 1,2024-07-31,History,51
+S2084,Riya Joshi,Class 9,Term 1,2024-07-31,Computer Science,47
+S2084,Riya Joshi,Class 9,Term 2,2024-10-31,Mathematics,49
+S2084,Riya Joshi,Class 9,Term 2,2024-10-31,Science,28
+S2084,Riya Joshi,Class 9,Term 2,2024-10-31,English,47
+S2084,Riya Joshi,Class 9,Term 2,2024-10-31,History,46
+S2084,Riya Joshi,Class 9,Term 2,2024-10-31,Computer Science,55
+S2084,Riya Joshi,Class 9,Term 3,2025-01-31,Mathematics,54
+S2084,Riya Joshi,Class 9,Term 3,2025-01-31,Science,39
+S2084,Riya Joshi,Class 9,Term 3,2025-01-31,English,52
+S2084,Riya Joshi,Class 9,Term 3,2025-01-31,History,53
+S2084,Riya Joshi,Class 9,Term 3,2025-01-31,Computer Science,52
+S2084,Riya Joshi,Class 9,Term 4,2025-03-31,Mathematics,59
+S2084,Riya Joshi,Class 9,Term 4,2025-03-31,Science,32
+S2084,Riya Joshi,Class 9,Term 4,2025-03-31,English,63
+S2084,Riya Joshi,Class 9,Term 4,2025-03-31,History,57
+S2084,Riya Joshi,Class 9,Term 4,2025-03-31,Computer Science,48
+S2085,Aadhya Pillai,Class 10,Term 1,2024-07-31,Mathematics,68
+S2085,Aadhya Pillai,Class 10,Term 1,2024-07-31,Science,77
+S2085,Aadhya Pillai,Class 10,Term 1,2024-07-31,English,72
+S2085,Aadhya Pillai,Class 10,Term 1,2024-07-31,History,80
+S2085,Aadhya Pillai,Class 10,Term 1,2024-07-31,Computer Science,86
+S2085,Aadhya Pillai,Class 10,Term 2,2024-10-31,Mathematics,78
+S2085,Aadhya Pillai,Class 10,Term 2,2024-10-31,Science,86
+S2085,Aadhya Pillai,Class 10,Term 2,2024-10-31,English,70
+S2085,Aadhya Pillai,Class 10,Term 2,2024-10-31,History,69
+S2085,Aadhya Pillai,Class 10,Term 2,2024-10-31,Computer Science,84
+S2085,Aadhya Pillai,Class 10,Term 3,2025-01-31,Mathematics,80
+S2085,Aadhya Pillai,Class 10,Term 3,2025-01-31,Science,71
+S2085,Aadhya Pillai,Class 10,Term 3,2025-01-31,English,89
+S2085,Aadhya Pillai,Class 10,Term 3,2025-01-31,History,82
+S2085,Aadhya Pillai,Class 10,Term 3,2025-01-31,Computer Science,82
+S2085,Aadhya Pillai,Class 10,Term 4,2025-03-31,Mathematics,89
+S2085,Aadhya Pillai,Class 10,Term 4,2025-03-31,Science,88
+S2085,Aadhya Pillai,Class 10,Term 4,2025-03-31,English,81
+S2085,Aadhya Pillai,Class 10,Term 4,2025-03-31,History,83
+S2085,Aadhya Pillai,Class 10,Term 4,2025-03-31,Computer Science,80
+S2086,Aadhya Mehta,Class 10,Term 1,2024-07-31,Mathematics,39
+S2086,Aadhya Mehta,Class 10,Term 1,2024-07-31,Science,47
+S2086,Aadhya Mehta,Class 10,Term 1,2024-07-31,English,41
+S2086,Aadhya Mehta,Class 10,Term 1,2024-07-31,History,35
+S2086,Aadhya Mehta,Class 10,Term 1,2024-07-31,Computer Science,49
+S2086,Aadhya Mehta,Class 10,Term 2,2024-10-31,Mathematics,27
+S2086,Aadhya Mehta,Class 10,Term 2,2024-10-31,Science,46
+S2086,Aadhya Mehta,Class 10,Term 2,2024-10-31,English,52
+S2086,Aadhya Mehta,Class 10,Term 2,2024-10-31,History,39
+S2086,Aadhya Mehta,Class 10,Term 2,2024-10-31,Computer Science,48
+S2086,Aadhya Mehta,Class 10,Term 3,2025-01-31,Mathematics,48
+S2086,Aadhya Mehta,Class 10,Term 3,2025-01-31,Science,57
+S2086,Aadhya Mehta,Class 10,Term 3,2025-01-31,English,47
+S2086,Aadhya Mehta,Class 10,Term 3,2025-01-31,History,42
+S2086,Aadhya Mehta,Class 10,Term 3,2025-01-31,Computer Science,50
+S2086,Aadhya Mehta,Class 10,Term 4,2025-03-31,Mathematics,43
+S2086,Aadhya Mehta,Class 10,Term 4,2025-03-31,Science,56
+S2086,Aadhya Mehta,Class 10,Term 4,2025-03-31,English,52
+S2086,Aadhya Mehta,Class 10,Term 4,2025-03-31,History,38
+S2086,Aadhya Mehta,Class 10,Term 4,2025-03-31,Computer Science,57
+S2087,Ananya Mehta,Class 10,Term 1,2024-07-31,Mathematics,65
+S2087,Ananya Mehta,Class 10,Term 1,2024-07-31,Science,58
+S2087,Ananya Mehta,Class 10,Term 1,2024-07-31,English,51
+S2087,Ananya Mehta,Class 10,Term 1,2024-07-31,History,48
+S2087,Ananya Mehta,Class 10,Term 1,2024-07-31,Computer Science,48
+S2087,Ananya Mehta,Class 10,Term 2,2024-10-31,Mathematics,66
+S2087,Ananya Mehta,Class 10,Term 2,2024-10-31,Science,60
+S2087,Ananya Mehta,Class 10,Term 2,2024-10-31,English,63
+S2087,Ananya Mehta,Class 10,Term 2,2024-10-31,History,46
+S2087,Ananya Mehta,Class 10,Term 2,2024-10-31,Computer Science,63
+S2087,Ananya Mehta,Class 10,Term 3,2025-01-31,Mathematics,60
+S2087,Ananya Mehta,Class 10,Term 3,2025-01-31,Science,64
+S2087,Ananya Mehta,Class 10,Term 3,2025-01-31,English,66
+S2087,Ananya Mehta,Class 10,Term 3,2025-01-31,History,54
+S2087,Ananya Mehta,Class 10,Term 3,2025-01-31,Computer Science,65
+S2087,Ananya Mehta,Class 10,Term 4,2025-03-31,Mathematics,60
+S2087,Ananya Mehta,Class 10,Term 4,2025-03-31,Science,64
+S2087,Ananya Mehta,Class 10,Term 4,2025-03-31,English,65
+S2087,Ananya Mehta,Class 10,Term 4,2025-03-31,History,52
+S2087,Ananya Mehta,Class 10,Term 4,2025-03-31,Computer Science,63
+S2088,Ravi Mehta,Class 10,Term 1,2024-07-31,Mathematics,46
+S2088,Ravi Mehta,Class 10,Term 1,2024-07-31,Science,61
+S2088,Ravi Mehta,Class 10,Term 1,2024-07-31,English,62
+S2088,Ravi Mehta,Class 10,Term 1,2024-07-31,History,57
+S2088,Ravi Mehta,Class 10,Term 1,2024-07-31,Computer Science,59
+S2088,Ravi Mehta,Class 10,Term 2,2024-10-31,Mathematics,58
+S2088,Ravi Mehta,Class 10,Term 2,2024-10-31,Science,59
+S2088,Ravi Mehta,Class 10,Term 2,2024-10-31,English,51
+S2088,Ravi Mehta,Class 10,Term 2,2024-10-31,History,61
+S2088,Ravi Mehta,Class 10,Term 2,2024-10-31,Computer Science,71
+S2088,Ravi Mehta,Class 10,Term 3,2025-01-31,Mathematics,61
+S2088,Ravi Mehta,Class 10,Term 3,2025-01-31,Science,73
+S2088,Ravi Mehta,Class 10,Term 3,2025-01-31,English,65
+S2088,Ravi Mehta,Class 10,Term 3,2025-01-31,History,70
+S2088,Ravi Mehta,Class 10,Term 3,2025-01-31,Computer Science,74
+S2088,Ravi Mehta,Class 10,Term 4,2025-03-31,Mathematics,58
+S2088,Ravi Mehta,Class 10,Term 4,2025-03-31,Science,74
+S2088,Ravi Mehta,Class 10,Term 4,2025-03-31,English,60
+S2088,Ravi Mehta,Class 10,Term 4,2025-03-31,History,54
+S2088,Ravi Mehta,Class 10,Term 4,2025-03-31,Computer Science,72
+S2089,Anjali Malhotra,Class 10,Term 1,2024-07-31,Mathematics,44
+S2089,Anjali Malhotra,Class 10,Term 1,2024-07-31,Science,16
+S2089,Anjali Malhotra,Class 10,Term 1,2024-07-31,English,41
+S2089,Anjali Malhotra,Class 10,Term 1,2024-07-31,History,48
+S2089,Anjali Malhotra,Class 10,Term 1,2024-07-31,Computer Science,56
+S2089,Anjali Malhotra,Class 10,Term 2,2024-10-31,Mathematics,44
+S2089,Anjali Malhotra,Class 10,Term 2,2024-10-31,Science,31
+S2089,Anjali Malhotra,Class 10,Term 2,2024-10-31,English,50
+S2089,Anjali Malhotra,Class 10,Term 2,2024-10-31,History,46
+S2089,Anjali Malhotra,Class 10,Term 2,2024-10-31,Computer Science,58
+S2089,Anjali Malhotra,Class 10,Term 3,2025-01-31,Mathematics,46
+S2089,Anjali Malhotra,Class 10,Term 3,2025-01-31,Science,35
+S2089,Anjali Malhotra,Class 10,Term 3,2025-01-31,English,62
+S2089,Anjali Malhotra,Class 10,Term 3,2025-01-31,History,54
+S2089,Anjali Malhotra,Class 10,Term 3,2025-01-31,Computer Science,63
+S2089,Anjali Malhotra,Class 10,Term 4,2025-03-31,Mathematics,44
+S2089,Anjali Malhotra,Class 10,Term 4,2025-03-31,Science,32
+S2089,Anjali Malhotra,Class 10,Term 4,2025-03-31,English,52
+S2089,Anjali Malhotra,Class 10,Term 4,2025-03-31,History,57
+S2089,Anjali Malhotra,Class 10,Term 4,2025-03-31,Computer Science,54
+S2090,Swati Banerjee,Class 11,Term 1,2024-07-31,Mathematics,55
+S2090,Swati Banerjee,Class 11,Term 1,2024-07-31,Science,65
+S2090,Swati Banerjee,Class 11,Term 1,2024-07-31,English,68
+S2090,Swati Banerjee,Class 11,Term 1,2024-07-31,History,53
+S2090,Swati Banerjee,Class 11,Term 1,2024-07-31,Computer Science,86
+S2090,Swati Banerjee,Class 11,Term 2,2024-10-31,Mathematics,60
+S2090,Swati Banerjee,Class 11,Term 2,2024-10-31,Science,69
+S2090,Swati Banerjee,Class 11,Term 2,2024-10-31,English,81
+S2090,Swati Banerjee,Class 11,Term 2,2024-10-31,History,73
+S2090,Swati Banerjee,Class 11,Term 2,2024-10-31,Computer Science,79
+S2090,Swati Banerjee,Class 11,Term 3,2025-01-31,Mathematics,64
+S2090,Swati Banerjee,Class 11,Term 3,2025-01-31,Science,67
+S2090,Swati Banerjee,Class 11,Term 3,2025-01-31,English,78
+S2090,Swati Banerjee,Class 11,Term 3,2025-01-31,History,71
+S2090,Swati Banerjee,Class 11,Term 3,2025-01-31,Computer Science,86
+S2090,Swati Banerjee,Class 11,Term 4,2025-03-31,Mathematics,67
+S2090,Swati Banerjee,Class 11,Term 4,2025-03-31,Science,78
+S2090,Swati Banerjee,Class 11,Term 4,2025-03-31,English,81
+S2090,Swati Banerjee,Class 11,Term 4,2025-03-31,History,81
+S2090,Swati Banerjee,Class 11,Term 4,2025-03-31,Computer Science,87
+S2091,Suresh Das,Class 12,Term 1,2024-07-31,Mathematics,36
+S2091,Suresh Das,Class 12,Term 1,2024-07-31,Science,74
+S2091,Suresh Das,Class 12,Term 1,2024-07-31,English,70
+S2091,Suresh Das,Class 12,Term 1,2024-07-31,History,55
+S2091,Suresh Das,Class 12,Term 1,2024-07-31,Computer Science,57
+S2091,Suresh Das,Class 12,Term 2,2024-10-31,Mathematics,46
+S2091,Suresh Das,Class 12,Term 2,2024-10-31,Science,63
+S2091,Suresh Das,Class 12,Term 2,2024-10-31,English,71
+S2091,Suresh Das,Class 12,Term 2,2024-10-31,History,65
+S2091,Suresh Das,Class 12,Term 2,2024-10-31,Computer Science,51
+S2091,Suresh Das,Class 12,Term 3,2025-01-31,Mathematics,45
+S2091,Suresh Das,Class 12,Term 3,2025-01-31,Science,81
+S2091,Suresh Das,Class 12,Term 3,2025-01-31,English,66
+S2091,Suresh Das,Class 12,Term 3,2025-01-31,History,62
+S2091,Suresh Das,Class 12,Term 3,2025-01-31,Computer Science,57
+S2091,Suresh Das,Class 12,Term 4,2025-03-31,Mathematics,39
+S2091,Suresh Das,Class 12,Term 4,2025-03-31,Science,78
+S2091,Suresh Das,Class 12,Term 4,2025-03-31,English,75
+S2091,Suresh Das,Class 12,Term 4,2025-03-31,History,60
+S2091,Suresh Das,Class 12,Term 4,2025-03-31,Computer Science,61
+S2092,Anjali Bose,Class 11,Term 1,2024-07-31,Mathematics,57
+S2092,Anjali Bose,Class 11,Term 1,2024-07-31,Science,38
+S2092,Anjali Bose,Class 11,Term 1,2024-07-31,English,32
+S2092,Anjali Bose,Class 11,Term 1,2024-07-31,History,49
+S2092,Anjali Bose,Class 11,Term 1,2024-07-31,Computer Science,51
+S2092,Anjali Bose,Class 11,Term 2,2024-10-31,Mathematics,59
+S2092,Anjali Bose,Class 11,Term 2,2024-10-31,Science,37
+S2092,Anjali Bose,Class 11,Term 2,2024-10-31,English,50
+S2092,Anjali Bose,Class 11,Term 2,2024-10-31,History,55
+S2092,Anjali Bose,Class 11,Term 2,2024-10-31,Computer Science,59
+S2092,Anjali Bose,Class 11,Term 3,2025-01-31,Mathematics,62
+S2092,Anjali Bose,Class 11,Term 3,2025-01-31,Science,34
+S2092,Anjali Bose,Class 11,Term 3,2025-01-31,English,42
+S2092,Anjali Bose,Class 11,Term 3,2025-01-31,History,56
+S2092,Anjali Bose,Class 11,Term 3,2025-01-31,Computer Science,60
+S2092,Anjali Bose,Class 11,Term 4,2025-03-31,Mathematics,72
+S2092,Anjali Bose,Class 11,Term 4,2025-03-31,Science,39
+S2092,Anjali Bose,Class 11,Term 4,2025-03-31,English,52
+S2092,Anjali Bose,Class 11,Term 4,2025-03-31,History,47
+S2092,Anjali Bose,Class 11,Term 4,2025-03-31,Computer Science,64
+S2093,Nisha Sharma,Class 11,Term 1,2024-07-31,Mathematics,80
+S2093,Nisha Sharma,Class 11,Term 1,2024-07-31,Science,73
+S2093,Nisha Sharma,Class 11,Term 1,2024-07-31,English,86
+S2093,Nisha Sharma,Class 11,Term 1,2024-07-31,History,73
+S2093,Nisha Sharma,Class 11,Term 1,2024-07-31,Computer Science,86
+S2093,Nisha Sharma,Class 11,Term 2,2024-10-31,Mathematics,79
+S2093,Nisha Sharma,Class 11,Term 2,2024-10-31,Science,76
+S2093,Nisha Sharma,Class 11,Term 2,2024-10-31,English,86
+S2093,Nisha Sharma,Class 11,Term 2,2024-10-31,History,69
+S2093,Nisha Sharma,Class 11,Term 2,2024-10-31,Computer Science,94
+S2093,Nisha Sharma,Class 11,Term 3,2025-01-31,Mathematics,83
+S2093,Nisha Sharma,Class 11,Term 3,2025-01-31,Science,80
+S2093,Nisha Sharma,Class 11,Term 3,2025-01-31,English,91
+S2093,Nisha Sharma,Class 11,Term 3,2025-01-31,History,69
+S2093,Nisha Sharma,Class 11,Term 3,2025-01-31,Computer Science,89
+S2093,Nisha Sharma,Class 11,Term 4,2025-03-31,Mathematics,82
+S2093,Nisha Sharma,Class 11,Term 4,2025-03-31,Science,85
+S2093,Nisha Sharma,Class 11,Term 4,2025-03-31,English,87
+S2093,Nisha Sharma,Class 11,Term 4,2025-03-31,History,71
+S2093,Nisha Sharma,Class 11,Term 4,2025-03-31,Computer Science,91
+S2094,Manish Nair,Class 12,Term 1,2024-07-31,Mathematics,38
+S2094,Manish Nair,Class 12,Term 1,2024-07-31,Science,64
+S2094,Manish Nair,Class 12,Term 1,2024-07-31,English,34
+S2094,Manish Nair,Class 12,Term 1,2024-07-31,History,47
+S2094,Manish Nair,Class 12,Term 1,2024-07-31,Computer Science,75
+S2094,Manish Nair,Class 12,Term 2,2024-10-31,Mathematics,41
+S2094,Manish Nair,Class 12,Term 2,2024-10-31,Science,68
+S2094,Manish Nair,Class 12,Term 2,2024-10-31,English,41
+S2094,Manish Nair,Class 12,Term 2,2024-10-31,History,49
+S2094,Manish Nair,Class 12,Term 2,2024-10-31,Computer Science,74
+S2094,Manish Nair,Class 12,Term 3,2025-01-31,Mathematics,40
+S2094,Manish Nair,Class 12,Term 3,2025-01-31,Science,64
+S2094,Manish Nair,Class 12,Term 3,2025-01-31,English,43
+S2094,Manish Nair,Class 12,Term 3,2025-01-31,History,57
+S2094,Manish Nair,Class 12,Term 3,2025-01-31,Computer Science,83
+S2094,Manish Nair,Class 12,Term 4,2025-03-31,Mathematics,41
+S2094,Manish Nair,Class 12,Term 4,2025-03-31,Science,61
+S2094,Manish Nair,Class 12,Term 4,2025-03-31,English,51
+S2094,Manish Nair,Class 12,Term 4,2025-03-31,History,65
+S2094,Manish Nair,Class 12,Term 4,2025-03-31,Computer Science,78
+S2095,Amit Rao,Class 11,Term 1,2024-07-31,Mathematics,52
+S2095,Amit Rao,Class 11,Term 1,2024-07-31,Science,66
+S2095,Amit Rao,Class 11,Term 1,2024-07-31,English,61
+S2095,Amit Rao,Class 11,Term 1,2024-07-31,History,56
+S2095,Amit Rao,Class 11,Term 1,2024-07-31,Computer Science,76
+S2095,Amit Rao,Class 11,Term 2,2024-10-31,Mathematics,33
+S2095,Amit Rao,Class 11,Term 2,2024-10-31,Science,53
+S2095,Amit Rao,Class 11,Term 2,2024-10-31,English,60
+S2095,Amit Rao,Class 11,Term 2,2024-10-31,History,51
+S2095,Amit Rao,Class 11,Term 2,2024-10-31,Computer Science,75
+S2095,Amit Rao,Class 11,Term 3,2025-01-31,Mathematics,43
+S2095,Amit Rao,Class 11,Term 3,2025-01-31,Science,51
+S2095,Amit Rao,Class 11,Term 3,2025-01-31,English,58
+S2095,Amit Rao,Class 11,Term 3,2025-01-31,History,50
+S2095,Amit Rao,Class 11,Term 3,2025-01-31,Computer Science,78
+S2095,Amit Rao,Class 11,Term 4,2025-03-31,Mathematics,48
+S2095,Amit Rao,Class 11,Term 4,2025-03-31,Science,69
+S2095,Amit Rao,Class 11,Term 4,2025-03-31,English,58
+S2095,Amit Rao,Class 11,Term 4,2025-03-31,History,56
+S2095,Amit Rao,Class 11,Term 4,2025-03-31,Computer Science,77
+S2096,Pooja Khan,Class 12,Term 1,2024-07-31,Mathematics,49
+S2096,Pooja Khan,Class 12,Term 1,2024-07-31,Science,58
+S2096,Pooja Khan,Class 12,Term 1,2024-07-31,English,50
+S2096,Pooja Khan,Class 12,Term 1,2024-07-31,History,47
+S2096,Pooja Khan,Class 12,Term 1,2024-07-31,Computer Science,49
+S2096,Pooja Khan,Class 12,Term 2,2024-10-31,Mathematics,37
+S2096,Pooja Khan,Class 12,Term 2,2024-10-31,Science,50
+S2096,Pooja Khan,Class 12,Term 2,2024-10-31,English,44
+S2096,Pooja Khan,Class 12,Term 2,2024-10-31,History,51
+S2096,Pooja Khan,Class 12,Term 2,2024-10-31,Computer Science,42
+S2096,Pooja Khan,Class 12,Term 3,2025-01-31,Mathematics,52
+S2096,Pooja Khan,Class 12,Term 3,2025-01-31,Science,63
+S2096,Pooja Khan,Class 12,Term 3,2025-01-31,English,56
+S2096,Pooja Khan,Class 12,Term 3,2025-01-31,History,55
+S2096,Pooja Khan,Class 12,Term 3,2025-01-31,Computer Science,50
+S2096,Pooja Khan,Class 12,Term 4,2025-03-31,Mathematics,58
+S2096,Pooja Khan,Class 12,Term 4,2025-03-31,Science,63
+S2096,Pooja Khan,Class 12,Term 4,2025-03-31,English,50
+S2096,Pooja Khan,Class 12,Term 4,2025-03-31,History,57
+S2096,Pooja Khan,Class 12,Term 4,2025-03-31,Computer Science,49
+S2097,Simran Bose,Class 10,Term 1,2024-07-31,Mathematics,62
+S2097,Simran Bose,Class 10,Term 1,2024-07-31,Science,68
+S2097,Simran Bose,Class 10,Term 1,2024-07-31,English,65
+S2097,Simran Bose,Class 10,Term 1,2024-07-31,History,56
+S2097,Simran Bose,Class 10,Term 1,2024-07-31,Computer Science,60
+S2097,Simran Bose,Class 10,Term 2,2024-10-31,Mathematics,67
+S2097,Simran Bose,Class 10,Term 2,2024-10-31,Science,72
+S2097,Simran Bose,Class 10,Term 2,2024-10-31,English,78
+S2097,Simran Bose,Class 10,Term 2,2024-10-31,History,52
+S2097,Simran Bose,Class 10,Term 2,2024-10-31,Computer Science,60
+S2097,Simran Bose,Class 10,Term 3,2025-01-31,Mathematics,65
+S2097,Simran Bose,Class 10,Term 3,2025-01-31,Science,69
+S2097,Simran Bose,Class 10,Term 3,2025-01-31,English,75
+S2097,Simran Bose,Class 10,Term 3,2025-01-31,History,67
+S2097,Simran Bose,Class 10,Term 3,2025-01-31,Computer Science,56
+S2097,Simran Bose,Class 10,Term 4,2025-03-31,Mathematics,70
+S2097,Simran Bose,Class 10,Term 4,2025-03-31,Science,87
+S2097,Simran Bose,Class 10,Term 4,2025-03-31,English,77
+S2097,Simran Bose,Class 10,Term 4,2025-03-31,History,77
+S2097,Simran Bose,Class 10,Term 4,2025-03-31,Computer Science,56
+S2098,Vikram Agarwal,Class 10,Term 1,2024-07-31,Mathematics,58
+S2098,Vikram Agarwal,Class 10,Term 1,2024-07-31,Science,56
+S2098,Vikram Agarwal,Class 10,Term 1,2024-07-31,English,77
+S2098,Vikram Agarwal,Class 10,Term 1,2024-07-31,History,53
+S2098,Vikram Agarwal,Class 10,Term 1,2024-07-31,Computer Science,75
+S2098,Vikram Agarwal,Class 10,Term 2,2024-10-31,Mathematics,56
+S2098,Vikram Agarwal,Class 10,Term 2,2024-10-31,Science,50
+S2098,Vikram Agarwal,Class 10,Term 2,2024-10-31,English,71
+S2098,Vikram Agarwal,Class 10,Term 2,2024-10-31,History,57
+S2098,Vikram Agarwal,Class 10,Term 2,2024-10-31,Computer Science,74
+S2098,Vikram Agarwal,Class 10,Term 3,2025-01-31,Mathematics,70
+S2098,Vikram Agarwal,Class 10,Term 3,2025-01-31,Science,61
+S2098,Vikram Agarwal,Class 10,Term 3,2025-01-31,English,75
+S2098,Vikram Agarwal,Class 10,Term 3,2025-01-31,History,50
+S2098,Vikram Agarwal,Class 10,Term 3,2025-01-31,Computer Science,77
+S2098,Vikram Agarwal,Class 10,Term 4,2025-03-31,Mathematics,61
+S2098,Vikram Agarwal,Class 10,Term 4,2025-03-31,Science,71
+S2098,Vikram Agarwal,Class 10,Term 4,2025-03-31,English,75
+S2098,Vikram Agarwal,Class 10,Term 4,2025-03-31,History,53
+S2098,Vikram Agarwal,Class 10,Term 4,2025-03-31,Computer Science,75
+S2099,Aadhya Mehta,Class 12,Term 1,2024-07-31,Mathematics,71
+S2099,Aadhya Mehta,Class 12,Term 1,2024-07-31,Science,68
+S2099,Aadhya Mehta,Class 12,Term 1,2024-07-31,English,74
+S2099,Aadhya Mehta,Class 12,Term 1,2024-07-31,History,71
+S2099,Aadhya Mehta,Class 12,Term 1,2024-07-31,Computer Science,83
+S2099,Aadhya Mehta,Class 12,Term 2,2024-10-31,Mathematics,76
+S2099,Aadhya Mehta,Class 12,Term 2,2024-10-31,Science,62
+S2099,Aadhya Mehta,Class 12,Term 2,2024-10-31,English,81
+S2099,Aadhya Mehta,Class 12,Term 2,2024-10-31,History,70
+S2099,Aadhya Mehta,Class 12,Term 2,2024-10-31,Computer Science,91
+S2099,Aadhya Mehta,Class 12,Term 3,2025-01-31,Mathematics,81
+S2099,Aadhya Mehta,Class 12,Term 3,2025-01-31,Science,58
+S2099,Aadhya Mehta,Class 12,Term 3,2025-01-31,English,65
+S2099,Aadhya Mehta,Class 12,Term 3,2025-01-31,History,74
+S2099,Aadhya Mehta,Class 12,Term 3,2025-01-31,Computer Science,84
+S2099,Aadhya Mehta,Class 12,Term 4,2025-03-31,Mathematics,80
+S2099,Aadhya Mehta,Class 12,Term 4,2025-03-31,Science,63
+S2099,Aadhya Mehta,Class 12,Term 4,2025-03-31,English,75
+S2099,Aadhya Mehta,Class 12,Term 4,2025-03-31,History,75
+S2099,Aadhya Mehta,Class 12,Term 4,2025-03-31,Computer Science,85
+S2100,Sandeep Pillai,Class 9,Term 1,2024-07-31,Mathematics,59
+S2100,Sandeep Pillai,Class 9,Term 1,2024-07-31,Science,80
+S2100,Sandeep Pillai,Class 9,Term 1,2024-07-31,English,64
+S2100,Sandeep Pillai,Class 9,Term 1,2024-07-31,History,68
+S2100,Sandeep Pillai,Class 9,Term 1,2024-07-31,Computer Science,65
+S2100,Sandeep Pillai,Class 9,Term 2,2024-10-31,Mathematics,64
+S2100,Sandeep Pillai,Class 9,Term 2,2024-10-31,Science,81
+S2100,Sandeep Pillai,Class 9,Term 2,2024-10-31,English,66
+S2100,Sandeep Pillai,Class 9,Term 2,2024-10-31,History,69
+S2100,Sandeep Pillai,Class 9,Term 2,2024-10-31,Computer Science,78
+S2100,Sandeep Pillai,Class 9,Term 3,2025-01-31,Mathematics,68
+S2100,Sandeep Pillai,Class 9,Term 3,2025-01-31,Science,87
+S2100,Sandeep Pillai,Class 9,Term 3,2025-01-31,English,76
+S2100,Sandeep Pillai,Class 9,Term 3,2025-01-31,History,76
+S2100,Sandeep Pillai,Class 9,Term 3,2025-01-31,Computer Science,81
+S2100,Sandeep Pillai,Class 9,Term 4,2025-03-31,Mathematics,66
+S2100,Sandeep Pillai,Class 9,Term 4,2025-03-31,Science,83
+S2100,Sandeep Pillai,Class 9,Term 4,2025-03-31,English,74
+S2100,Sandeep Pillai,Class 9,Term 4,2025-03-31,History,84
+S2100,Sandeep Pillai,Class 9,Term 4,2025-03-31,Computer Science,76
+S2101,Vivaan Desai,Class 10,Term 1,2024-07-31,Mathematics,78
+S2101,Vivaan Desai,Class 10,Term 1,2024-07-31,Science,75
+S2101,Vivaan Desai,Class 10,Term 1,2024-07-31,English,99
+S2101,Vivaan Desai,Class 10,Term 1,2024-07-31,History,89
+S2101,Vivaan Desai,Class 10,Term 1,2024-07-31,Computer Science,85
+S2101,Vivaan Desai,Class 10,Term 2,2024-10-31,Mathematics,83
+S2101,Vivaan Desai,Class 10,Term 2,2024-10-31,Science,69
+S2101,Vivaan Desai,Class 10,Term 2,2024-10-31,English,99
+S2101,Vivaan Desai,Class 10,Term 2,2024-10-31,History,71
+S2101,Vivaan Desai,Class 10,Term 2,2024-10-31,Computer Science,79
+S2101,Vivaan Desai,Class 10,Term 3,2025-01-31,Mathematics,79
+S2101,Vivaan Desai,Class 10,Term 3,2025-01-31,Science,85
+S2101,Vivaan Desai,Class 10,Term 3,2025-01-31,English,96
+S2101,Vivaan Desai,Class 10,Term 3,2025-01-31,History,80
+S2101,Vivaan Desai,Class 10,Term 3,2025-01-31,Computer Science,94
+S2101,Vivaan Desai,Class 10,Term 4,2025-03-31,Mathematics,82
+S2101,Vivaan Desai,Class 10,Term 4,2025-03-31,Science,83
+S2101,Vivaan Desai,Class 10,Term 4,2025-03-31,English,92
+S2101,Vivaan Desai,Class 10,Term 4,2025-03-31,History,82
+S2101,Vivaan Desai,Class 10,Term 4,2025-03-31,Computer Science,95
+S2102,Rahul Nair,Class 11,Term 1,2024-07-31,Mathematics,54
+S2102,Rahul Nair,Class 11,Term 1,2024-07-31,Science,59
+S2102,Rahul Nair,Class 11,Term 1,2024-07-31,English,67
+S2102,Rahul Nair,Class 11,Term 1,2024-07-31,History,69
+S2102,Rahul Nair,Class 11,Term 1,2024-07-31,Computer Science,56
+S2102,Rahul Nair,Class 11,Term 2,2024-10-31,Mathematics,61
+S2102,Rahul Nair,Class 11,Term 2,2024-10-31,Science,58
+S2102,Rahul Nair,Class 11,Term 2,2024-10-31,English,70
+S2102,Rahul Nair,Class 11,Term 2,2024-10-31,History,71
+S2102,Rahul Nair,Class 11,Term 2,2024-10-31,Computer Science,58
+S2102,Rahul Nair,Class 11,Term 3,2025-01-31,Mathematics,75
+S2102,Rahul Nair,Class 11,Term 3,2025-01-31,Science,61
+S2102,Rahul Nair,Class 11,Term 3,2025-01-31,English,70
+S2102,Rahul Nair,Class 11,Term 3,2025-01-31,History,82
+S2102,Rahul Nair,Class 11,Term 3,2025-01-31,Computer Science,66
+S2102,Rahul Nair,Class 11,Term 4,2025-03-31,Mathematics,67
+S2102,Rahul Nair,Class 11,Term 4,2025-03-31,Science,69
+S2102,Rahul Nair,Class 11,Term 4,2025-03-31,English,69
+S2102,Rahul Nair,Class 11,Term 4,2025-03-31,History,75
+S2102,Rahul Nair,Class 11,Term 4,2025-03-31,Computer Science,71
+S2103,Kritika Singh,Class 11,Term 1,2024-07-31,Mathematics,40
+S2103,Kritika Singh,Class 11,Term 1,2024-07-31,Science,54
+S2103,Kritika Singh,Class 11,Term 1,2024-07-31,English,41
+S2103,Kritika Singh,Class 11,Term 1,2024-07-31,History,37
+S2103,Kritika Singh,Class 11,Term 1,2024-07-31,Computer Science,52
+S2103,Kritika Singh,Class 11,Term 2,2024-10-31,Mathematics,46
+S2103,Kritika Singh,Class 11,Term 2,2024-10-31,Science,70
+S2103,Kritika Singh,Class 11,Term 2,2024-10-31,English,43
+S2103,Kritika Singh,Class 11,Term 2,2024-10-31,History,40
+S2103,Kritika Singh,Class 11,Term 2,2024-10-31,Computer Science,57
+S2103,Kritika Singh,Class 11,Term 3,2025-01-31,Mathematics,54
+S2103,Kritika Singh,Class 11,Term 3,2025-01-31,Science,48
+S2103,Kritika Singh,Class 11,Term 3,2025-01-31,English,47
+S2103,Kritika Singh,Class 11,Term 3,2025-01-31,History,45
+S2103,Kritika Singh,Class 11,Term 3,2025-01-31,Computer Science,57
+S2103,Kritika Singh,Class 11,Term 4,2025-03-31,Mathematics,49
+S2103,Kritika Singh,Class 11,Term 4,2025-03-31,Science,56
+S2103,Kritika Singh,Class 11,Term 4,2025-03-31,English,53
+S2103,Kritika Singh,Class 11,Term 4,2025-03-31,History,51
+S2103,Kritika Singh,Class 11,Term 4,2025-03-31,Computer Science,63
+S2104,Harsh Gupta,Class 11,Term 1,2024-07-31,Mathematics,61
+S2104,Harsh Gupta,Class 11,Term 1,2024-07-31,Science,77
+S2104,Harsh Gupta,Class 11,Term 1,2024-07-31,English,79
+S2104,Harsh Gupta,Class 11,Term 1,2024-07-31,History,62
+S2104,Harsh Gupta,Class 11,Term 1,2024-07-31,Computer Science,61
+S2104,Harsh Gupta,Class 11,Term 2,2024-10-31,Mathematics,57
+S2104,Harsh Gupta,Class 11,Term 2,2024-10-31,Science,74
+S2104,Harsh Gupta,Class 11,Term 2,2024-10-31,English,78
+S2104,Harsh Gupta,Class 11,Term 2,2024-10-31,History,73
+S2104,Harsh Gupta,Class 11,Term 2,2024-10-31,Computer Science,68
+S2104,Harsh Gupta,Class 11,Term 3,2025-01-31,Mathematics,63
+S2104,Harsh Gupta,Class 11,Term 3,2025-01-31,Science,74
+S2104,Harsh Gupta,Class 11,Term 3,2025-01-31,English,82
+S2104,Harsh Gupta,Class 11,Term 3,2025-01-31,History,57
+S2104,Harsh Gupta,Class 11,Term 3,2025-01-31,Computer Science,71
+S2104,Harsh Gupta,Class 11,Term 4,2025-03-31,Mathematics,61
+S2104,Harsh Gupta,Class 11,Term 4,2025-03-31,Science,80
+S2104,Harsh Gupta,Class 11,Term 4,2025-03-31,English,90
+S2104,Harsh Gupta,Class 11,Term 4,2025-03-31,History,76
+S2104,Harsh Gupta,Class 11,Term 4,2025-03-31,Computer Science,71
+S2105,Ravi Agarwal,Class 9,Term 1,2024-07-31,Mathematics,77
+S2105,Ravi Agarwal,Class 9,Term 1,2024-07-31,Science,65
+S2105,Ravi Agarwal,Class 9,Term 1,2024-07-31,English,58
+S2105,Ravi Agarwal,Class 9,Term 1,2024-07-31,History,75
+S2105,Ravi Agarwal,Class 9,Term 1,2024-07-31,Computer Science,57
+S2105,Ravi Agarwal,Class 9,Term 2,2024-10-31,Mathematics,91
+S2105,Ravi Agarwal,Class 9,Term 2,2024-10-31,Science,58
+S2105,Ravi Agarwal,Class 9,Term 2,2024-10-31,English,66
+S2105,Ravi Agarwal,Class 9,Term 2,2024-10-31,History,69
+S2105,Ravi Agarwal,Class 9,Term 2,2024-10-31,Computer Science,62
+S2105,Ravi Agarwal,Class 9,Term 3,2025-01-31,Mathematics,87
+S2105,Ravi Agarwal,Class 9,Term 3,2025-01-31,Science,66
+S2105,Ravi Agarwal,Class 9,Term 3,2025-01-31,English,58
+S2105,Ravi Agarwal,Class 9,Term 3,2025-01-31,History,73
+S2105,Ravi Agarwal,Class 9,Term 3,2025-01-31,Computer Science,65
+S2105,Ravi Agarwal,Class 9,Term 4,2025-03-31,Mathematics,74
+S2105,Ravi Agarwal,Class 9,Term 4,2025-03-31,Science,67
+S2105,Ravi Agarwal,Class 9,Term 4,2025-03-31,English,60
+S2105,Ravi Agarwal,Class 9,Term 4,2025-03-31,History,77
+S2105,Ravi Agarwal,Class 9,Term 4,2025-03-31,Computer Science,61
+S2106,Shreya Sharma,Class 10,Term 1,2024-07-31,Mathematics,35
+S2106,Shreya Sharma,Class 10,Term 1,2024-07-31,Science,41
+S2106,Shreya Sharma,Class 10,Term 1,2024-07-31,English,49
+S2106,Shreya Sharma,Class 10,Term 1,2024-07-31,History,54
+S2106,Shreya Sharma,Class 10,Term 1,2024-07-31,Computer Science,35
+S2106,Shreya Sharma,Class 10,Term 2,2024-10-31,Mathematics,35
+S2106,Shreya Sharma,Class 10,Term 2,2024-10-31,Science,44
+S2106,Shreya Sharma,Class 10,Term 2,2024-10-31,English,47
+S2106,Shreya Sharma,Class 10,Term 2,2024-10-31,History,60
+S2106,Shreya Sharma,Class 10,Term 2,2024-10-31,Computer Science,45
+S2106,Shreya Sharma,Class 10,Term 3,2025-01-31,Mathematics,34
+S2106,Shreya Sharma,Class 10,Term 3,2025-01-31,Science,46
+S2106,Shreya Sharma,Class 10,Term 3,2025-01-31,English,55
+S2106,Shreya Sharma,Class 10,Term 3,2025-01-31,History,64
+S2106,Shreya Sharma,Class 10,Term 3,2025-01-31,Computer Science,47
+S2106,Shreya Sharma,Class 10,Term 4,2025-03-31,Mathematics,41
+S2106,Shreya Sharma,Class 10,Term 4,2025-03-31,Science,36
+S2106,Shreya Sharma,Class 10,Term 4,2025-03-31,English,45
+S2106,Shreya Sharma,Class 10,Term 4,2025-03-31,History,59
+S2106,Shreya Sharma,Class 10,Term 4,2025-03-31,Computer Science,52
+S2107,Meera Chopra,Class 12,Term 1,2024-07-31,Mathematics,52
+S2107,Meera Chopra,Class 12,Term 1,2024-07-31,Science,56
+S2107,Meera Chopra,Class 12,Term 1,2024-07-31,English,61
+S2107,Meera Chopra,Class 12,Term 1,2024-07-31,History,52
+S2107,Meera Chopra,Class 12,Term 1,2024-07-31,Computer Science,53
+S2107,Meera Chopra,Class 12,Term 2,2024-10-31,Mathematics,51
+S2107,Meera Chopra,Class 12,Term 2,2024-10-31,Science,57
+S2107,Meera Chopra,Class 12,Term 2,2024-10-31,English,60
+S2107,Meera Chopra,Class 12,Term 2,2024-10-31,History,56
+S2107,Meera Chopra,Class 12,Term 2,2024-10-31,Computer Science,57
+S2107,Meera Chopra,Class 12,Term 3,2025-01-31,Mathematics,56
+S2107,Meera Chopra,Class 12,Term 3,2025-01-31,Science,71
+S2107,Meera Chopra,Class 12,Term 3,2025-01-31,English,52
+S2107,Meera Chopra,Class 12,Term 3,2025-01-31,History,61
+S2107,Meera Chopra,Class 12,Term 3,2025-01-31,Computer Science,48
+S2107,Meera Chopra,Class 12,Term 4,2025-03-31,Mathematics,55
+S2107,Meera Chopra,Class 12,Term 4,2025-03-31,Science,68
+S2107,Meera Chopra,Class 12,Term 4,2025-03-31,English,61
+S2107,Meera Chopra,Class 12,Term 4,2025-03-31,History,59
+S2107,Meera Chopra,Class 12,Term 4,2025-03-31,Computer Science,44
+S2108,Yash Chopra,Class 11,Term 1,2024-07-31,Mathematics,38
+S2108,Yash Chopra,Class 11,Term 1,2024-07-31,Science,31
+S2108,Yash Chopra,Class 11,Term 1,2024-07-31,English,29
+S2108,Yash Chopra,Class 11,Term 1,2024-07-31,History,15
+S2108,Yash Chopra,Class 11,Term 1,2024-07-31,Computer Science,14
+S2108,Yash Chopra,Class 11,Term 2,2024-10-31,Mathematics,30
+S2108,Yash Chopra,Class 11,Term 2,2024-10-31,Science,25
+S2108,Yash Chopra,Class 11,Term 2,2024-10-31,English,27
+S2108,Yash Chopra,Class 11,Term 2,2024-10-31,History,24
+S2108,Yash Chopra,Class 11,Term 2,2024-10-31,Computer Science,14
+S2108,Yash Chopra,Class 11,Term 3,2025-01-31,Mathematics,32
+S2108,Yash Chopra,Class 11,Term 3,2025-01-31,Science,23
+S2108,Yash Chopra,Class 11,Term 3,2025-01-31,English,30
+S2108,Yash Chopra,Class 11,Term 3,2025-01-31,History,26
+S2108,Yash Chopra,Class 11,Term 3,2025-01-31,Computer Science,19
+S2108,Yash Chopra,Class 11,Term 4,2025-03-31,Mathematics,37
+S2108,Yash Chopra,Class 11,Term 4,2025-03-31,Science,28
+S2108,Yash Chopra,Class 11,Term 4,2025-03-31,English,30
+S2108,Yash Chopra,Class 11,Term 4,2025-03-31,History,28
+S2108,Yash Chopra,Class 11,Term 4,2025-03-31,Computer Science,18
+S2109,Deepak Rao,Class 9,Term 1,2024-07-31,Mathematics,55
+S2109,Deepak Rao,Class 9,Term 1,2024-07-31,Science,55
+S2109,Deepak Rao,Class 9,Term 1,2024-07-31,English,58
+S2109,Deepak Rao,Class 9,Term 1,2024-07-31,History,41
+S2109,Deepak Rao,Class 9,Term 1,2024-07-31,Computer Science,62
+S2109,Deepak Rao,Class 9,Term 2,2024-10-31,Mathematics,68
+S2109,Deepak Rao,Class 9,Term 2,2024-10-31,Science,47
+S2109,Deepak Rao,Class 9,Term 2,2024-10-31,English,54
+S2109,Deepak Rao,Class 9,Term 2,2024-10-31,History,51
+S2109,Deepak Rao,Class 9,Term 2,2024-10-31,Computer Science,66
+S2109,Deepak Rao,Class 9,Term 3,2025-01-31,Mathematics,57
+S2109,Deepak Rao,Class 9,Term 3,2025-01-31,Science,66
+S2109,Deepak Rao,Class 9,Term 3,2025-01-31,English,52
+S2109,Deepak Rao,Class 9,Term 3,2025-01-31,History,49
+S2109,Deepak Rao,Class 9,Term 3,2025-01-31,Computer Science,71
+S2109,Deepak Rao,Class 9,Term 4,2025-03-31,Mathematics,72
+S2109,Deepak Rao,Class 9,Term 4,2025-03-31,Science,49
+S2109,Deepak Rao,Class 9,Term 4,2025-03-31,English,63
+S2109,Deepak Rao,Class 9,Term 4,2025-03-31,History,44
+S2109,Deepak Rao,Class 9,Term 4,2025-03-31,Computer Science,66
+S2110,Shreya Bose,Class 12,Term 1,2024-07-31,Mathematics,71
+S2110,Shreya Bose,Class 12,Term 1,2024-07-31,Science,61
+S2110,Shreya Bose,Class 12,Term 1,2024-07-31,English,64
+S2110,Shreya Bose,Class 12,Term 1,2024-07-31,History,39
+S2110,Shreya Bose,Class 12,Term 1,2024-07-31,Computer Science,51
+S2110,Shreya Bose,Class 12,Term 2,2024-10-31,Mathematics,74
+S2110,Shreya Bose,Class 12,Term 2,2024-10-31,Science,64
+S2110,Shreya Bose,Class 12,Term 2,2024-10-31,English,62
+S2110,Shreya Bose,Class 12,Term 2,2024-10-31,History,46
+S2110,Shreya Bose,Class 12,Term 2,2024-10-31,Computer Science,55
+S2110,Shreya Bose,Class 12,Term 3,2025-01-31,Mathematics,74
+S2110,Shreya Bose,Class 12,Term 3,2025-01-31,Science,61
+S2110,Shreya Bose,Class 12,Term 3,2025-01-31,English,67
+S2110,Shreya Bose,Class 12,Term 3,2025-01-31,History,55
+S2110,Shreya Bose,Class 12,Term 3,2025-01-31,Computer Science,56
+S2110,Shreya Bose,Class 12,Term 4,2025-03-31,Mathematics,78
+S2110,Shreya Bose,Class 12,Term 4,2025-03-31,Science,72
+S2110,Shreya Bose,Class 12,Term 4,2025-03-31,English,57
+S2110,Shreya Bose,Class 12,Term 4,2025-03-31,History,40
+S2110,Shreya Bose,Class 12,Term 4,2025-03-31,Computer Science,52
+S2111,Divya Iyer,Class 10,Term 1,2024-07-31,Mathematics,59
+S2111,Divya Iyer,Class 10,Term 1,2024-07-31,Science,50
+S2111,Divya Iyer,Class 10,Term 1,2024-07-31,English,78
+S2111,Divya Iyer,Class 10,Term 1,2024-07-31,History,79
+S2111,Divya Iyer,Class 10,Term 1,2024-07-31,Computer Science,78
+S2111,Divya Iyer,Class 10,Term 2,2024-10-31,Mathematics,60
+S2111,Divya Iyer,Class 10,Term 2,2024-10-31,Science,50
+S2111,Divya Iyer,Class 10,Term 2,2024-10-31,English,76
+S2111,Divya Iyer,Class 10,Term 2,2024-10-31,History,78
+S2111,Divya Iyer,Class 10,Term 2,2024-10-31,Computer Science,80
+S2111,Divya Iyer,Class 10,Term 3,2025-01-31,Mathematics,67
+S2111,Divya Iyer,Class 10,Term 3,2025-01-31,Science,55
+S2111,Divya Iyer,Class 10,Term 3,2025-01-31,English,75
+S2111,Divya Iyer,Class 10,Term 3,2025-01-31,History,87
+S2111,Divya Iyer,Class 10,Term 3,2025-01-31,Computer Science,78
+S2111,Divya Iyer,Class 10,Term 4,2025-03-31,Mathematics,67
+S2111,Divya Iyer,Class 10,Term 4,2025-03-31,Science,62
+S2111,Divya Iyer,Class 10,Term 4,2025-03-31,English,71
+S2111,Divya Iyer,Class 10,Term 4,2025-03-31,History,85
+S2111,Divya Iyer,Class 10,Term 4,2025-03-31,Computer Science,91
+S2112,Priya Reddy,Class 10,Term 1,2024-07-31,Mathematics,42
+S2112,Priya Reddy,Class 10,Term 1,2024-07-31,Science,65
+S2112,Priya Reddy,Class 10,Term 1,2024-07-31,English,57
+S2112,Priya Reddy,Class 10,Term 1,2024-07-31,History,71
+S2112,Priya Reddy,Class 10,Term 1,2024-07-31,Computer Science,68
+S2112,Priya Reddy,Class 10,Term 2,2024-10-31,Mathematics,47
+S2112,Priya Reddy,Class 10,Term 2,2024-10-31,Science,48
+S2112,Priya Reddy,Class 10,Term 2,2024-10-31,English,48
+S2112,Priya Reddy,Class 10,Term 2,2024-10-31,History,75
+S2112,Priya Reddy,Class 10,Term 2,2024-10-31,Computer Science,68
+S2112,Priya Reddy,Class 10,Term 3,2025-01-31,Mathematics,47
+S2112,Priya Reddy,Class 10,Term 3,2025-01-31,Science,61
+S2112,Priya Reddy,Class 10,Term 3,2025-01-31,English,55
+S2112,Priya Reddy,Class 10,Term 3,2025-01-31,History,79
+S2112,Priya Reddy,Class 10,Term 3,2025-01-31,Computer Science,61
+S2112,Priya Reddy,Class 10,Term 4,2025-03-31,Mathematics,50
+S2112,Priya Reddy,Class 10,Term 4,2025-03-31,Science,56
+S2112,Priya Reddy,Class 10,Term 4,2025-03-31,English,56
+S2112,Priya Reddy,Class 10,Term 4,2025-03-31,History,79
+S2112,Priya Reddy,Class 10,Term 4,2025-03-31,Computer Science,78
+S2113,Ananya Shah,Class 12,Term 1,2024-07-31,Mathematics,75
+S2113,Ananya Shah,Class 12,Term 1,2024-07-31,Science,86
+S2113,Ananya Shah,Class 12,Term 1,2024-07-31,English,80
+S2113,Ananya Shah,Class 12,Term 1,2024-07-31,History,65
+S2113,Ananya Shah,Class 12,Term 1,2024-07-31,Computer Science,100
+S2113,Ananya Shah,Class 12,Term 2,2024-10-31,Mathematics,73
+S2113,Ananya Shah,Class 12,Term 2,2024-10-31,Science,72
+S2113,Ananya Shah,Class 12,Term 2,2024-10-31,English,84
+S2113,Ananya Shah,Class 12,Term 2,2024-10-31,History,63
+S2113,Ananya Shah,Class 12,Term 2,2024-10-31,Computer Science,100
+S2113,Ananya Shah,Class 12,Term 3,2025-01-31,Mathematics,75
+S2113,Ananya Shah,Class 12,Term 3,2025-01-31,Science,78
+S2113,Ananya Shah,Class 12,Term 3,2025-01-31,English,87
+S2113,Ananya Shah,Class 12,Term 3,2025-01-31,History,79
+S2113,Ananya Shah,Class 12,Term 3,2025-01-31,Computer Science,89
+S2113,Ananya Shah,Class 12,Term 4,2025-03-31,Mathematics,75
+S2113,Ananya Shah,Class 12,Term 4,2025-03-31,Science,86
+S2113,Ananya Shah,Class 12,Term 4,2025-03-31,English,94
+S2113,Ananya Shah,Class 12,Term 4,2025-03-31,History,79
+S2113,Ananya Shah,Class 12,Term 4,2025-03-31,Computer Science,93
+S2114,Deepak Kapoor,Class 11,Term 1,2024-07-31,Mathematics,68
+S2114,Deepak Kapoor,Class 11,Term 1,2024-07-31,Science,78
+S2114,Deepak Kapoor,Class 11,Term 1,2024-07-31,English,73
+S2114,Deepak Kapoor,Class 11,Term 1,2024-07-31,History,65
+S2114,Deepak Kapoor,Class 11,Term 1,2024-07-31,Computer Science,81
+S2114,Deepak Kapoor,Class 11,Term 2,2024-10-31,Mathematics,70
+S2114,Deepak Kapoor,Class 11,Term 2,2024-10-31,Science,75
+S2114,Deepak Kapoor,Class 11,Term 2,2024-10-31,English,73
+S2114,Deepak Kapoor,Class 11,Term 2,2024-10-31,History,64
+S2114,Deepak Kapoor,Class 11,Term 2,2024-10-31,Computer Science,82
+S2114,Deepak Kapoor,Class 11,Term 3,2025-01-31,Mathematics,69
+S2114,Deepak Kapoor,Class 11,Term 3,2025-01-31,Science,81
+S2114,Deepak Kapoor,Class 11,Term 3,2025-01-31,English,69
+S2114,Deepak Kapoor,Class 11,Term 3,2025-01-31,History,72
+S2114,Deepak Kapoor,Class 11,Term 3,2025-01-31,Computer Science,77
+S2114,Deepak Kapoor,Class 11,Term 4,2025-03-31,Mathematics,80
+S2114,Deepak Kapoor,Class 11,Term 4,2025-03-31,Science,78
+S2114,Deepak Kapoor,Class 11,Term 4,2025-03-31,English,91
+S2114,Deepak Kapoor,Class 11,Term 4,2025-03-31,History,70
+S2114,Deepak Kapoor,Class 11,Term 4,2025-03-31,Computer Science,72
+S2115,Simran Iyer,Class 12,Term 1,2024-07-31,Mathematics,54
+S2115,Simran Iyer,Class 12,Term 1,2024-07-31,Science,58
+S2115,Simran Iyer,Class 12,Term 1,2024-07-31,English,55
+S2115,Simran Iyer,Class 12,Term 1,2024-07-31,History,54
+S2115,Simran Iyer,Class 12,Term 1,2024-07-31,Computer Science,68
+S2115,Simran Iyer,Class 12,Term 2,2024-10-31,Mathematics,55
+S2115,Simran Iyer,Class 12,Term 2,2024-10-31,Science,58
+S2115,Simran Iyer,Class 12,Term 2,2024-10-31,English,58
+S2115,Simran Iyer,Class 12,Term 2,2024-10-31,History,72
+S2115,Simran Iyer,Class 12,Term 2,2024-10-31,Computer Science,70
+S2115,Simran Iyer,Class 12,Term 3,2025-01-31,Mathematics,54
+S2115,Simran Iyer,Class 12,Term 3,2025-01-31,Science,65
+S2115,Simran Iyer,Class 12,Term 3,2025-01-31,English,63
+S2115,Simran Iyer,Class 12,Term 3,2025-01-31,History,65
+S2115,Simran Iyer,Class 12,Term 3,2025-01-31,Computer Science,72
+S2115,Simran Iyer,Class 12,Term 4,2025-03-31,Mathematics,65
+S2115,Simran Iyer,Class 12,Term 4,2025-03-31,Science,62
+S2115,Simran Iyer,Class 12,Term 4,2025-03-31,English,57
+S2115,Simran Iyer,Class 12,Term 4,2025-03-31,History,72
+S2115,Simran Iyer,Class 12,Term 4,2025-03-31,Computer Science,70
+S2116,Pooja Joshi,Class 9,Term 1,2024-07-31,Mathematics,64
+S2116,Pooja Joshi,Class 9,Term 1,2024-07-31,Science,88
+S2116,Pooja Joshi,Class 9,Term 1,2024-07-31,English,74
+S2116,Pooja Joshi,Class 9,Term 1,2024-07-31,History,67
+S2116,Pooja Joshi,Class 9,Term 1,2024-07-31,Computer Science,82
+S2116,Pooja Joshi,Class 9,Term 2,2024-10-31,Mathematics,57
+S2116,Pooja Joshi,Class 9,Term 2,2024-10-31,Science,90
+S2116,Pooja Joshi,Class 9,Term 2,2024-10-31,English,72
+S2116,Pooja Joshi,Class 9,Term 2,2024-10-31,History,65
+S2116,Pooja Joshi,Class 9,Term 2,2024-10-31,Computer Science,77
+S2116,Pooja Joshi,Class 9,Term 3,2025-01-31,Mathematics,62
+S2116,Pooja Joshi,Class 9,Term 3,2025-01-31,Science,92
+S2116,Pooja Joshi,Class 9,Term 3,2025-01-31,English,74
+S2116,Pooja Joshi,Class 9,Term 3,2025-01-31,History,74
+S2116,Pooja Joshi,Class 9,Term 3,2025-01-31,Computer Science,79
+S2116,Pooja Joshi,Class 9,Term 4,2025-03-31,Mathematics,63
+S2116,Pooja Joshi,Class 9,Term 4,2025-03-31,Science,98
+S2116,Pooja Joshi,Class 9,Term 4,2025-03-31,English,74
+S2116,Pooja Joshi,Class 9,Term 4,2025-03-31,History,67
+S2116,Pooja Joshi,Class 9,Term 4,2025-03-31,Computer Science,78
+S2117,Vivaan Shah,Class 11,Term 1,2024-07-31,Mathematics,27
+S2117,Vivaan Shah,Class 11,Term 1,2024-07-31,Science,38
+S2117,Vivaan Shah,Class 11,Term 1,2024-07-31,English,45
+S2117,Vivaan Shah,Class 11,Term 1,2024-07-31,History,29
+S2117,Vivaan Shah,Class 11,Term 1,2024-07-31,Computer Science,54
+S2117,Vivaan Shah,Class 11,Term 2,2024-10-31,Mathematics,28
+S2117,Vivaan Shah,Class 11,Term 2,2024-10-31,Science,40
+S2117,Vivaan Shah,Class 11,Term 2,2024-10-31,English,49
+S2117,Vivaan Shah,Class 11,Term 2,2024-10-31,History,37
+S2117,Vivaan Shah,Class 11,Term 2,2024-10-31,Computer Science,57
+S2117,Vivaan Shah,Class 11,Term 3,2025-01-31,Mathematics,32
+S2117,Vivaan Shah,Class 11,Term 3,2025-01-31,Science,43
+S2117,Vivaan Shah,Class 11,Term 3,2025-01-31,English,53
+S2117,Vivaan Shah,Class 11,Term 3,2025-01-31,History,48
+S2117,Vivaan Shah,Class 11,Term 3,2025-01-31,Computer Science,59
+S2117,Vivaan Shah,Class 11,Term 4,2025-03-31,Mathematics,35
+S2117,Vivaan Shah,Class 11,Term 4,2025-03-31,Science,43
+S2117,Vivaan Shah,Class 11,Term 4,2025-03-31,English,47
+S2117,Vivaan Shah,Class 11,Term 4,2025-03-31,History,41
+S2117,Vivaan Shah,Class 11,Term 4,2025-03-31,Computer Science,74
+S2118,Harsh Reddy,Class 12,Term 1,2024-07-31,Mathematics,56
+S2118,Harsh Reddy,Class 12,Term 1,2024-07-31,Science,69
+S2118,Harsh Reddy,Class 12,Term 1,2024-07-31,English,37
+S2118,Harsh Reddy,Class 12,Term 1,2024-07-31,History,69
+S2118,Harsh Reddy,Class 12,Term 1,2024-07-31,Computer Science,42
+S2118,Harsh Reddy,Class 12,Term 2,2024-10-31,Mathematics,68
+S2118,Harsh Reddy,Class 12,Term 2,2024-10-31,Science,67
+S2118,Harsh Reddy,Class 12,Term 2,2024-10-31,English,39
+S2118,Harsh Reddy,Class 12,Term 2,2024-10-31,History,63
+S2118,Harsh Reddy,Class 12,Term 2,2024-10-31,Computer Science,41
+S2118,Harsh Reddy,Class 12,Term 3,2025-01-31,Mathematics,52
+S2118,Harsh Reddy,Class 12,Term 3,2025-01-31,Science,70
+S2118,Harsh Reddy,Class 12,Term 3,2025-01-31,English,41
+S2118,Harsh Reddy,Class 12,Term 3,2025-01-31,History,63
+S2118,Harsh Reddy,Class 12,Term 3,2025-01-31,Computer Science,48
+S2118,Harsh Reddy,Class 12,Term 4,2025-03-31,Mathematics,63
+S2118,Harsh Reddy,Class 12,Term 4,2025-03-31,Science,70
+S2118,Harsh Reddy,Class 12,Term 4,2025-03-31,English,37
+S2118,Harsh Reddy,Class 12,Term 4,2025-03-31,History,68
+S2118,Harsh Reddy,Class 12,Term 4,2025-03-31,Computer Science,51
+S2119,Swati Shah,Class 11,Term 1,2024-07-31,Mathematics,57
+S2119,Swati Shah,Class 11,Term 1,2024-07-31,Science,46
+S2119,Swati Shah,Class 11,Term 1,2024-07-31,English,37
+S2119,Swati Shah,Class 11,Term 1,2024-07-31,History,61
+S2119,Swati Shah,Class 11,Term 1,2024-07-31,Computer Science,60
+S2119,Swati Shah,Class 11,Term 2,2024-10-31,Mathematics,62
+S2119,Swati Shah,Class 11,Term 2,2024-10-31,Science,49
+S2119,Swati Shah,Class 11,Term 2,2024-10-31,English,44
+S2119,Swati Shah,Class 11,Term 2,2024-10-31,History,53
+S2119,Swati Shah,Class 11,Term 2,2024-10-31,Computer Science,71
+S2119,Swati Shah,Class 11,Term 3,2025-01-31,Mathematics,56
+S2119,Swati Shah,Class 11,Term 3,2025-01-31,Science,51
+S2119,Swati Shah,Class 11,Term 3,2025-01-31,English,47
+S2119,Swati Shah,Class 11,Term 3,2025-01-31,History,67
+S2119,Swati Shah,Class 11,Term 3,2025-01-31,Computer Science,68
+S2119,Swati Shah,Class 11,Term 4,2025-03-31,Mathematics,75
+S2119,Swati Shah,Class 11,Term 4,2025-03-31,Science,55
+S2119,Swati Shah,Class 11,Term 4,2025-03-31,English,46
+S2119,Swati Shah,Class 11,Term 4,2025-03-31,History,59
+S2119,Swati Shah,Class 11,Term 4,2025-03-31,Computer Science,64
+S2120,Meera Kumar,Class 11,Term 1,2024-07-31,Mathematics,52
+S2120,Meera Kumar,Class 11,Term 1,2024-07-31,Science,52
+S2120,Meera Kumar,Class 11,Term 1,2024-07-31,English,62
+S2120,Meera Kumar,Class 11,Term 1,2024-07-31,History,71
+S2120,Meera Kumar,Class 11,Term 1,2024-07-31,Computer Science,72
+S2120,Meera Kumar,Class 11,Term 2,2024-10-31,Mathematics,51
+S2120,Meera Kumar,Class 11,Term 2,2024-10-31,Science,50
+S2120,Meera Kumar,Class 11,Term 2,2024-10-31,English,57
+S2120,Meera Kumar,Class 11,Term 2,2024-10-31,History,75
+S2120,Meera Kumar,Class 11,Term 2,2024-10-31,Computer Science,66
+S2120,Meera Kumar,Class 11,Term 3,2025-01-31,Mathematics,65
+S2120,Meera Kumar,Class 11,Term 3,2025-01-31,Science,60
+S2120,Meera Kumar,Class 11,Term 3,2025-01-31,English,70
+S2120,Meera Kumar,Class 11,Term 3,2025-01-31,History,69
+S2120,Meera Kumar,Class 11,Term 3,2025-01-31,Computer Science,82
+S2120,Meera Kumar,Class 11,Term 4,2025-03-31,Mathematics,51
+S2120,Meera Kumar,Class 11,Term 4,2025-03-31,Science,53
+S2120,Meera Kumar,Class 11,Term 4,2025-03-31,English,75
+S2120,Meera Kumar,Class 11,Term 4,2025-03-31,History,81
+S2120,Meera Kumar,Class 11,Term 4,2025-03-31,Computer Science,75

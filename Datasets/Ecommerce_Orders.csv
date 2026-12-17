@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,ProductCategory,ProductName,DeviceType,TrafficSource,PaymentMethod,Quantity,UnitPrice,ShippingCost,OrderValue,CouponUsed,DeliveryDays,OrderStatus,CustomerRating,City,State
+EC-500001,2025-01-01,C0084,Electronics,Power Bank,Mobile,Paid Search,UPI,2,1540.0,99,3179.0,No,5,Delivered,4,Pune,Maharashtra
+EC-500002,2025-01-02,C0275,Home & Kitchen,Bedsheet Set,Mobile,Paid Search,Wallet,1,830.0,40,870.0,No,2,Delivered,3,Lucknow,Uttar Pradesh
+EC-500003,2025-01-02,C0100,Home & Kitchen,Cookware Set,Mobile,Paid Search,Debit Card,1,4280.0,0,4280.0,No,9,Delivered,3,Chennai,Tamil Nadu
+EC-500004,2025-01-02,C0082,Beauty,Perfume,Mobile,Organic Search,UPI,2,1740.0,99,3579.0,No,9,In Transit,,Ahmedabad,Gujarat
+EC-500005,2025-01-02,C0250,Electronics,Wireless Earbuds,Mobile,Direct,UPI,2,1810.0,99,3719.0,No,8,Delivered,4,Kolkata,West Bengal
+EC-500006,2025-01-02,C0082,Electronics,Wireless Earbuds,Mobile,Paid Search,Debit Card,2,3430.0,40,6214.0,Yes,5,Delivered,3,Bengaluru,Karnataka
+EC-500007,2025-01-03,C0373,Sports,Cricket Bat,Desktop,Paid Search,Cash on Delivery,2,3360.0,0,6720.0,No,7,Delivered,3,Bengaluru,Karnataka
+EC-500008,2025-01-03,C0081,Home & Kitchen,LED Lamp,Mobile,Social Media,Net Banking,2,1480.0,99,3059.0,No,7,Delivered,4,Kolkata,West Bengal
+EC-500009,2025-01-03,C0296,Home & Kitchen,Bedsheet Set,Mobile,Paid Search,Wallet,1,1580.0,99,1679.0,No,3,Returned,,Hyderabad,Telangana
+EC-500010,2025-01-03,C0310,Electronics,Power Bank,Mobile,Email,UPI,2,1060.0,99,2219.0,No,5,Delivered,4,Bengaluru,Karnataka
+EC-500011,2025-01-03,C0188,Fashion,Handbag,Mobile,Organic Search,Credit Card,1,2540.0,0,2286.0,Yes,2,Cancelled,,Delhi,Delhi
+EC-500012,2025-01-03,C0203,Electronics,Wireless Earbuds,Mobile,Email,UPI,1,1770.0,0,1593.0,Yes,2,Delivered,3,Bengaluru,Karnataka
+EC-500013,2025-01-06,C0348,Beauty,Perfume,Mobile,Paid Search,UPI,3,1420.0,99,3933.0,Yes,4,Delivered,5,Delhi,Delhi
+EC-500014,2025-01-07,C0370,Fashion,Cotton T-Shirt,Desktop,Organic Search,UPI,1,900.0,0,810.0,Yes,5,Delivered,3,Delhi,Delhi
+EC-500015,2025-01-07,C0329,Electronics,Smart Watch,Mobile,Organic Search,Credit Card,1,7050.0,40,6385.0,Yes,2,Delivered,5,Hyderabad,Telangana
+EC-500016,2025-01-07,C0137,Fashion,Handbag,Desktop,Referral,Debit Card,3,1060.0,40,3220.0,No,3,Delivered,4,Lucknow,Uttar Pradesh
+EC-500017,2025-01-08,C0183,Fashion,Handbag,Desktop,Email,Credit Card,1,2800.0,60,2860.0,No,2,Delivered,4,Lucknow,Uttar Pradesh
+EC-500018,2025-01-08,C0020,Home & Kitchen,Air Fryer,Mobile,Organic Search,Debit Card,2,5630.0,99,11359.0,No,9,Returned,,Mumbai,Maharashtra
+EC-500019,2025-01-08,C0332,Electronics,Smart Watch,Desktop,Email,UPI,2,8720.0,0,15696.0,Yes,4,Delivered,5,Bengaluru,Karnataka
+EC-500020,2025-01-09,C0361,Home & Kitchen,LED Lamp,Tablet,Paid Search,UPI,1,1130.0,60,1077.0,Yes,8,Delivered,5,Bengaluru,Karnataka
+EC-500021,2025-01-09,C0347,Electronics,Bluetooth Speaker,Desktop,Organic Search,UPI,2,2220.0,60,4056.0,Yes,4,Returned,,Hyderabad,Telangana
+EC-500022,2025-01-09,C0257,Home & Kitchen,Air Fryer,Mobile,Organic Search,Debit Card,1,7180.0,99,6561.0,Yes,7,Delivered,5,Mumbai,Maharashtra
+EC-500023,2025-01-10,C0114,Sports,Yoga Mat,Tablet,Organic Search,Cash on Delivery,1,820.0,60,880.0,No,5,Delivered,4,Chennai,Tamil Nadu
+EC-500024,2025-01-11,C0049,Sports,Yoga Mat,Mobile,Paid Search,UPI,1,1650.0,60,1710.0,No,9,Delivered,4,Hyderabad,Telangana
+EC-500025,2025-01-11,C0076,Sports,Yoga Mat,Mobile,Paid Search,Credit Card,1,1220.0,0,1220.0,No,4,Delivered,3,Delhi,Delhi
+EC-500026,2025-01-11,C0153,Electronics,Smart Watch,Mobile,Paid Search,Credit Card,1,2580.0,0,2580.0,No,6,Delivered,4,Hyderabad,Telangana
+EC-500027,2025-01-12,C0101,Electronics,Power Bank,Tablet,Social Media,Credit Card,1,2150.0,99,2034.0,Yes,7,Delivered,3,Ahmedabad,Gujarat
+EC-500028,2025-01-12,C0017,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Net Banking,2,2490.0,60,4542.0,Yes,5,Delivered,4,Jaipur,Rajasthan
+EC-500029,2025-01-12,C0326,Fashion,Running Shoes,Desktop,Social Media,UPI,3,2670.0,0,7209.0,Yes,4,Delivered,5,Lucknow,Uttar Pradesh
+EC-500030,2025-01-12,C0056,Home & Kitchen,LED Lamp,Mobile,Paid Search,Net Banking,1,680.0,0,612.0,Yes,6,Delivered,4,Chennai,Tamil Nadu
+EC-500031,2025-01-13,C0114,Home & Kitchen,Cookware Set,Mobile,Organic Search,UPI,1,5200.0,0,5200.0,No,6,Cancelled,,Kolkata,West Bengal
+EC-500032,2025-01-13,C0207,Electronics,Bluetooth Speaker,Mobile,Direct,Credit Card,1,2900.0,40,2940.0,No,3,Delivered,5,Jaipur,Rajasthan
+EC-500033,2025-01-13,C0048,Fashion,Denim Jacket,Desktop,Social Media,UPI,2,3530.0,99,6453.0,Yes,5,Delivered,3,Lucknow,Uttar Pradesh
+EC-500034,2025-01-14,C0333,Books & Stationery,Notebook Pack,Mobile,Social Media,Cash on Delivery,2,410.0,60,880.0,No,2,Cancelled,,Bengaluru,Karnataka
+EC-500035,2025-01-14,C0344,Fashion,Running Shoes,Tablet,Organic Search,Net Banking,1,5920.0,99,6019.0,No,3,Returned,,Lucknow,Uttar Pradesh
+EC-500036,2025-01-16,C0318,Fashion,Running Shoes,Desktop,Email,Net Banking,1,4270.0,99,4369.0,No,2,Delivered,4,Hyderabad,Telangana
+EC-500037,2025-01-16,C0219,Electronics,Smart Watch,Mobile,Organic Search,Debit Card,1,4390.0,60,4450.0,No,8,Delivered,4,Mumbai,Maharashtra
+EC-500038,2025-01-16,C0225,Fashion,Running Shoes,Mobile,Organic Search,Credit Card,1,3620.0,99,3719.0,No,5,Delivered,2,Jaipur,Rajasthan
+EC-500039,2025-01-16,C0184,Electronics,Bluetooth Speaker,Desktop,Paid Search,Credit Card,2,3690.0,0,7380.0,No,7,Delivered,5,Lucknow,Uttar Pradesh
+EC-500040,2025-01-16,C0129,Sports,Dumbbell Set,Mobile,Social Media,Credit Card,1,2570.0,0,2570.0,No,9,Delivered,5,Mumbai,Maharashtra
+EC-500041,2025-01-16,C0262,Beauty,Hair Dryer,Mobile,Email,UPI,4,2560.0,99,9315.0,Yes,9,Delivered,5,Lucknow,Uttar Pradesh
+EC-500042,2025-01-17,C0092,Electronics,Wireless Earbuds,Mobile,Paid Search,Wallet,1,1880.0,99,1791.0,Yes,5,Delivered,3,Kolkata,West Bengal
+EC-500043,2025-01-17,C0287,Sports,Yoga Mat,Mobile,Social Media,UPI,1,880.0,99,979.0,No,4,Cancelled,,Lucknow,Uttar Pradesh
+EC-500044,2025-01-17,C0190,Fashion,Cotton T-Shirt,Desktop,Paid Search,Wallet,1,1180.0,40,1220.0,No,7,Delivered,5,Hyderabad,Telangana
+EC-500045,2025-01-18,C0217,Electronics,Power Bank,Mobile,Organic Search,UPI,2,2100.0,60,3840.0,Yes,2,Delivered,5,Kolkata,West Bengal
+EC-500046,2025-01-18,C0378,Fashion,Handbag,Mobile,Organic Search,Wallet,3,3660.0,60,11040.0,No,7,Delivered,4,Chennai,Tamil Nadu
+EC-500047,2025-01-20,C0319,Beauty,Perfume,Mobile,Paid Search,UPI,2,2980.0,40,6000.0,No,4,Delivered,4,Pune,Maharashtra
+EC-500048,2025-01-20,C0374,Electronics,Bluetooth Speaker,Mobile,Paid Search,UPI,1,3610.0,60,3309.0,Yes,4,Delivered,5,Pune,Maharashtra
+EC-500049,2025-01-21,C0279,Electronics,Bluetooth Speaker,Mobile,Email,UPI,1,4660.0,40,4234.0,Yes,4,Delivered,4,Jaipur,Rajasthan
+EC-500050,2025-01-21,C0292,Sports,Cricket Bat,Mobile,Organic Search,Wallet,2,3170.0,60,6400.0,No,9,Delivered,3,Pune,Maharashtra
+EC-500051,2025-01-21,C0130,Books & Stationery,Novel Bestseller,Mobile,Paid Search,Net Banking,1,520.0,40,508.0,Yes,3,Delivered,5,Jaipur,Rajasthan
+EC-500052,2025-01-21,C0229,Fashion,Denim Jacket,Desktop,Organic Search,UPI,2,3700.0,60,7460.0,No,8,Delivered,4,Pune,Maharashtra
+EC-500053,2025-01-22,C0251,Home & Kitchen,LED Lamp,Desktop,Social Media,Credit Card,2,1680.0,99,3459.0,No,8,Delivered,4,Lucknow,Uttar Pradesh
+EC-500054,2025-01-22,C0374,Sports,Cricket Bat,Tablet,Social Media,Cash on Delivery,2,3050.0,99,6199.0,No,4,Returned,,Lucknow,Uttar Pradesh
+EC-500055,2025-01-23,C0265,Fashion,Running Shoes,Desktop,Email,UPI,1,6070.0,40,6110.0,No,9,In Transit,,Chennai,Tamil Nadu
+EC-500056,2025-01-23,C0290,Fashion,Denim Jacket,Tablet,Paid Search,Credit Card,2,4420.0,60,8900.0,No,7,In Transit,,Lucknow,Uttar Pradesh
+EC-500057,2025-01-23,C0384,Home & Kitchen,Cookware Set,Desktop,Email,Cash on Delivery,1,5370.0,40,4873.0,Yes,2,Delivered,4,Pune,Maharashtra
+EC-500058,2025-01-23,C0234,Home & Kitchen,Cookware Set,Mobile,Organic Search,UPI,1,3050.0,0,2745.0,Yes,9,Delivered,4,Jaipur,Rajasthan
+EC-500059,2025-01-23,C0350,Books & Stationery,Planner Diary,Desktop,Paid Search,Credit Card,1,750.0,99,774.0,Yes,6,Delivered,4,Ahmedabad,Gujarat
+EC-500060,2025-01-23,C0102,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Net Banking,1,1350.0,40,1390.0,No,9,Delivered,5,Bengaluru,Karnataka
+EC-500061,2025-01-23,C0008,Fashion,Cotton T-Shirt,Mobile,Direct,UPI,3,620.0,40,1714.0,Yes,4,Returned,,Mumbai,Maharashtra
+EC-500062,2025-01-25,C0129,Electronics,Wireless Earbuds,Mobile,Social Media,UPI,2,3290.0,40,6620.0,No,3,Delivered,3,Hyderabad,Telangana
+EC-500063,2025-01-25,C0033,Beauty,Perfume,Mobile,Social Media,UPI,3,2970.0,40,8950.0,No,3,Returned,,Pune,Maharashtra
+EC-500064,2025-01-25,C0258,Sports,Dumbbell Set,Mobile,Organic Search,Credit Card,1,2750.0,40,2790.0,No,3,Cancelled,,Mumbai,Maharashtra
+EC-500065,2025-01-26,C0194,Fashion,Cotton T-Shirt,Desktop,Social Media,Credit Card,2,560.0,60,1180.0,No,8,Delivered,4,Lucknow,Uttar Pradesh
+EC-500066,2025-01-26,C0358,Books & Stationery,Novel Bestseller,Mobile,Organic Search,UPI,2,420.0,99,939.0,No,9,In Transit,,Bengaluru,Karnataka
+EC-500067,2025-01-27,C0288,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,1,5010.0,40,5050.0,No,8,Delivered,4,Mumbai,Maharashtra
+EC-500068,2025-01-27,C0305,Home & Kitchen,Air Fryer,Mobile,Organic Search,UPI,2,8160.0,40,16360.0,No,4,Delivered,5,Delhi,Delhi
+EC-500069,2025-01-29,C0331,Home & Kitchen,Bedsheet Set,Desktop,Paid Search,UPI,1,2260.0,0,2260.0,No,9,Delivered,4,Lucknow,Uttar Pradesh
+EC-500070,2025-01-30,C0340,Beauty,Face Serum,Mobile,Organic Search,Wallet,4,1380.0,60,5580.0,No,3,Delivered,4,Bengaluru,Karnataka
+EC-500071,2025-01-30,C0156,Electronics,Power Bank,Mobile,Paid Search,Cash on Delivery,1,2030.0,0,1827.0,Yes,6,Delivered,3,Lucknow,Uttar Pradesh
+EC-500072,2025-01-31,C0048,Sports,Dumbbell Set,Desktop,Organic Search,UPI,1,3000.0,0,2700.0,Yes,6,Delivered,3,Hyderabad,Telangana
+EC-500073,2025-01-31,C0004,Sports,Yoga Mat,Desktop,Social Media,Credit Card,1,1340.0,0,1206.0,Yes,3,Returned,,Hyderabad,Telangana
+EC-500074,2025-02-01,C0393,Sports,Yoga Mat,Mobile,Social Media,Credit Card,1,810.0,60,870.0,No,8,In Transit,,Ahmedabad,Gujarat
+EC-500075,2025-02-01,C0140,Home & Kitchen,Air Fryer,Mobile,Organic Search,UPI,2,7840.0,99,14211.0,Yes,7,Delivered,5,Mumbai,Maharashtra
+EC-500076,2025-02-02,C0051,Sports,Cricket Bat,Mobile,Organic Search,UPI,1,5960.0,60,5424.0,Yes,4,In Transit,,Chennai,Tamil Nadu
+EC-500077,2025-02-02,C0315,Sports,Cricket Bat,Tablet,Direct,Cash on Delivery,1,6240.0,0,6240.0,No,5,Delivered,5,Lucknow,Uttar Pradesh
+EC-500078,2025-02-02,C0059,Fashion,Handbag,Mobile,Organic Search,Net Banking,1,1690.0,60,1581.0,Yes,9,Delivered,2,Mumbai,Maharashtra
+EC-500079,2025-02-03,C0329,Beauty,Face Serum,Desktop,Social Media,Debit Card,1,1270.0,99,1242.0,Yes,4,Delivered,4,Mumbai,Maharashtra
+EC-500080,2025-02-03,C0020,Fashion,Cotton T-Shirt,Mobile,Social Media,UPI,1,410.0,40,409.0,Yes,7,Delivered,4,Jaipur,Rajasthan
+EC-500081,2025-02-04,C0143,Sports,Cricket Bat,Mobile,Organic Search,Credit Card,1,5100.0,60,5160.0,No,5,Cancelled,,Mumbai,Maharashtra
+EC-500082,2025-02-05,C0284,Electronics,Smart Watch,Mobile,Referral,Debit Card,4,11870.0,60,47540.0,No,6,Delivered,5,Pune,Maharashtra
+EC-500083,2025-02-07,C0226,Electronics,Bluetooth Speaker,Mobile,Social Media,Credit Card,2,6900.0,0,12420.0,Yes,2,Delivered,5,Jaipur,Rajasthan
+EC-500084,2025-02-08,C0332,Sports,Yoga Mat,Mobile,Direct,UPI,2,550.0,0,1100.0,No,5,In Transit,,Lucknow,Uttar Pradesh
+EC-500085,2025-02-09,C0094,Beauty,Perfume,Mobile,Social Media,Net Banking,2,2090.0,60,4240.0,No,2,Delivered,3,Jaipur,Rajasthan
+EC-500086,2025-02-09,C0159,Fashion,Cotton T-Shirt,Tablet,Paid Search,Cash on Delivery,1,860.0,40,900.0,No,9,Delivered,5,Pune,Maharashtra
+EC-500087,2025-02-09,C0255,Home & Kitchen,Air Fryer,Mobile,Organic Search,UPI,2,7590.0,99,15279.0,No,4,Delivered,4,Kolkata,West Bengal
+EC-500088,2025-02-10,C0247,Sports,Yoga Mat,Desktop,Organic Search,UPI,1,530.0,99,576.0,Yes,5,In Transit,,Jaipur,Rajasthan
+EC-500089,2025-02-10,C0261,Electronics,Wireless Earbuds,Desktop,Organic Search,UPI,1,4350.0,0,4350.0,No,7,In Transit,,Delhi,Delhi
+EC-500090,2025-02-11,C0271,Sports,Cricket Bat,Desktop,Social Media,UPI,1,5790.0,0,5211.0,Yes,7,Delivered,3,Kolkata,West Bengal
+EC-500091,2025-02-11,C0092,Home & Kitchen,Bedsheet Set,Mobile,Direct,Wallet,1,1710.0,40,1750.0,No,9,Delivered,4,Bengaluru,Karnataka
+EC-500092,2025-02-11,C0091,Fashion,Denim Jacket,Mobile,Direct,Credit Card,1,2830.0,0,2830.0,No,9,Delivered,4,Chennai,Tamil Nadu
+EC-500093,2025-02-12,C0208,Beauty,Hair Dryer,Mobile,Organic Search,UPI,2,2630.0,60,5320.0,No,8,Returned,,Delhi,Delhi
+EC-500094,2025-02-12,C0198,Home & Kitchen,Cookware Set,Mobile,Social Media,Cash on Delivery,2,4300.0,40,8640.0,No,7,Delivered,5,Ahmedabad,Gujarat
+EC-500095,2025-02-12,C0181,Books & Stationery,Novel Bestseller,Desktop,Organic Search,UPI,1,540.0,60,600.0,No,5,In Transit,,Bengaluru,Karnataka
+EC-500096,2025-02-12,C0307,Fashion,Cotton T-Shirt,Mobile,Organic Search,Credit Card,3,1000.0,40,2740.0,Yes,5,Delivered,3,Jaipur,Rajasthan
+EC-500097,2025-02-13,C0281,Fashion,Running Shoes,Desktop,Social Media,UPI,1,3350.0,60,3410.0,No,7,Delivered,4,Ahmedabad,Gujarat
+EC-500098,2025-02-14,C0031,Electronics,Wireless Earbuds,Mobile,Organic Search,UPI,1,3300.0,99,3399.0,No,9,Delivered,3,Delhi,Delhi
+EC-500099,2025-02-14,C0247,Home & Kitchen,Cookware Set,Desktop,Social Media,UPI,1,2300.0,0,2300.0,No,7,Delivered,4,Pune,Maharashtra
+EC-500100,2025-02-14,C0192,Electronics,Wireless Earbuds,Mobile,Organic Search,Credit Card,2,3370.0,99,6839.0,No,7,Delivered,4,Bengaluru,Karnataka
+EC-500101,2025-02-16,C0064,Sports,Yoga Mat,Mobile,Organic Search,Debit Card,1,750.0,99,774.0,Yes,3,Delivered,5,Lucknow,Uttar Pradesh
+EC-500102,2025-02-16,C0309,Books & Stationery,Novel Bestseller,Mobile,Organic Search,Debit Card,1,410.0,99,509.0,No,5,Delivered,3,Ahmedabad,Gujarat
+EC-500103,2025-02-16,C0021,Electronics,Bluetooth Speaker,Desktop,Social Media,Debit Card,1,6890.0,99,6989.0,No,9,In Transit,,Bengaluru,Karnataka
+EC-500104,2025-02-16,C0098,Sports,Dumbbell Set,Mobile,Email,Debit Card,1,3920.0,40,3960.0,No,3,Delivered,5,Pune,Maharashtra
+EC-500105,2025-02-17,C0380,Electronics,Smart Watch,Mobile,Email,UPI,1,3890.0,40,3541.0,Yes,3,Delivered,3,Pune,Maharashtra
+EC-500106,2025-02-17,C0109,Electronics,Wireless Earbuds,Mobile,Referral,UPI,2,5220.0,0,10440.0,No,6,Delivered,5,Ahmedabad,Gujarat
+EC-500107,2025-02-17,C0102,Home & Kitchen,Bedsheet Set,Mobile,Email,UPI,3,2380.0,99,7239.0,No,5,Delivered,4,Bengaluru,Karnataka
+EC-500108,2025-02-17,C0222,Electronics,Smart Watch,Desktop,Organic Search,UPI,1,14950.0,0,13455.0,Yes,9,Delivered,4,Bengaluru,Karnataka
+EC-500109,2025-02-19,C0327,Electronics,Bluetooth Speaker,Mobile,Organic Search,Cash on Delivery,1,2830.0,60,2890.0,No,4,Delivered,2,Hyderabad,Telangana
+EC-500110,2025-02-20,C0249,Electronics,Power Bank,Desktop,Direct,Debit Card,2,1020.0,99,1935.0,Yes,2,Cancelled,,Chennai,Tamil Nadu
+EC-500111,2025-02-20,C0172,Electronics,Wireless Earbuds,Mobile,Organic Search,Debit Card,1,2620.0,0,2620.0,No,7,Delivered,3,Ahmedabad,Gujarat
+EC-500112,2025-02-23,C0237,Electronics,Bluetooth Speaker,Desktop,Social Media,Net Banking,1,6350.0,40,6390.0,No,2,Delivered,3,Hyderabad,Telangana
+EC-500113,2025-02-23,C0021,Home & Kitchen,Air Fryer,Desktop,Direct,Wallet,1,8530.0,0,8530.0,No,8,Delivered,4,Jaipur,Rajasthan
+EC-500114,2025-02-23,C0207,Books & Stationery,Planner Diary,Desktop,Organic Search,Cash on Delivery,3,860.0,60,2640.0,No,6,In Transit,,Lucknow,Uttar Pradesh
+EC-500115,2025-02-24,C0300,Electronics,Smart Watch,Mobile,Organic Search,Cash on Delivery,1,12450.0,0,11205.0,Yes,9,Delivered,5,Chennai,Tamil Nadu
+EC-500116,2025-02-24,C0346,Fashion,Running Shoes,Mobile,Paid Search,Cash on Delivery,1,4160.0,40,3784.0,Yes,9,Delivered,5,Mumbai,Maharashtra
+EC-500117,2025-02-26,C0261,Beauty,Perfume,Mobile,Social Media,UPI,1,2970.0,60,3030.0,No,6,Delivered,2,Hyderabad,Telangana
+EC-500118,2025-02-26,C0370,Sports,Cricket Bat,Mobile,Social Media,Cash on Delivery,2,5670.0,99,10305.0,Yes,2,Returned,,Lucknow,Uttar Pradesh
+EC-500119,2025-02-26,C0234,Electronics,Wireless Earbuds,Mobile,Organic Search,UPI,1,4720.0,40,4288.0,Yes,4,Delivered,4,Chennai,Tamil Nadu
+EC-500120,2025-02-27,C0354,Sports,Yoga Mat,Desktop,Email,UPI,2,750.0,99,1599.0,No,6,Delivered,4,Hyderabad,Telangana
+EC-500121,2025-02-27,C0227,Electronics,Bluetooth Speaker,Mobile,Social Media,Net Banking,1,4600.0,40,4180.0,Yes,5,Returned,,Kolkata,West Bengal
+EC-500122,2025-02-27,C0299,Home & Kitchen,Air Fryer,Mobile,Organic Search,UPI,1,5330.0,0,5330.0,No,2,Delivered,3,Kolkata,West Bengal
+EC-500123,2025-03-02,C0175,Beauty,Face Serum,Mobile,Social Media,Credit Card,3,610.0,99,1746.0,Yes,9,Delivered,5,Chennai,Tamil Nadu
+EC-500124,2025-03-02,C0222,Electronics,Bluetooth Speaker,Mobile,Paid Search,Wallet,4,2310.0,0,9240.0,No,4,Delivered,4,Pune,Maharashtra
+EC-500125,2025-03-02,C0100,Home & Kitchen,Bedsheet Set,Desktop,Paid Search,Credit Card,1,1450.0,60,1365.0,Yes,4,Delivered,3,Delhi,Delhi
+EC-500126,2025-03-02,C0172,Electronics,Wireless Earbuds,Mobile,Organic Search,Credit Card,1,3570.0,99,3669.0,No,4,Delivered,3,Lucknow,Uttar Pradesh
+EC-500127,2025-03-03,C0358,Fashion,Running Shoes,Mobile,Social Media,Debit Card,1,6500.0,60,5910.0,Yes,6,Delivered,5,Delhi,Delhi
+EC-500128,2025-03-03,C0079,Electronics,Bluetooth Speaker,Mobile,Paid Search,Credit Card,1,5940.0,99,5445.0,Yes,9,Delivered,3,Lucknow,Uttar Pradesh
+EC-500129,2025-03-03,C0250,Beauty,Perfume,Desktop,Email,Cash on Delivery,1,2530.0,60,2590.0,No,6,Delivered,5,Jaipur,Rajasthan
+EC-500130,2025-03-04,C0134,Electronics,Power Bank,Desktop,Social Media,Credit Card,1,1670.0,99,1769.0,No,4,Delivered,3,Hyderabad,Telangana
+EC-500131,2025-03-04,C0127,Electronics,Wireless Earbuds,Mobile,Direct,UPI,4,5340.0,0,21360.0,No,2,Delivered,2,Lucknow,Uttar Pradesh
+EC-500132,2025-03-04,C0318,Books & Stationery,Novel Bestseller,Tablet,Organic Search,UPI,3,290.0,99,969.0,No,5,Cancelled,,Delhi,Delhi
+EC-500133,2025-03-05,C0184,Electronics,Smart Watch,Mobile,Email,Credit Card,2,13530.0,60,27120.0,No,9,Delivered,4,Chennai,Tamil Nadu
+EC-500134,2025-03-06,C0354,Fashion,Cotton T-Shirt,Mobile,Organic Search,UPI,1,920.0,0,920.0,No,2,Delivered,3,Bengaluru,Karnataka
+EC-500135,2025-03-06,C0250,Home & Kitchen,Bedsheet Set,Desktop,Social Media,UPI,1,1790.0,99,1889.0,No,5,Delivered,4,Pune,Maharashtra
+EC-500136,2025-03-06,C0068,Electronics,Wireless Earbuds,Mobile,Paid Search,Credit Card,1,2260.0,40,2300.0,No,3,Cancelled,,Hyderabad,Telangana
+EC-500137,2025-03-07,C0191,Beauty,Perfume,Mobile,Organic Search,UPI,1,1350.0,0,1350.0,No,4,Delivered,4,Mumbai,Maharashtra
+EC-500138,2025-03-07,C0107,Fashion,Denim Jacket,Mobile,Paid Search,UPI,2,3490.0,60,7040.0,No,4,In Transit,,Delhi,Delhi
+EC-500139,2025-03-08,C0238,Home & Kitchen,Air Fryer,Tablet,Social Media,UPI,2,6720.0,99,13539.0,No,8,Delivered,4,Chennai,Tamil Nadu
+EC-500140,2025-03-08,C0371,Electronics,Smart Watch,Desktop,Direct,Cash on Delivery,1,11560.0,40,10444.0,Yes,8,Returned,,Lucknow,Uttar Pradesh
+EC-500141,2025-03-08,C0091,Sports,Dumbbell Set,Desktop,Email,Credit Card,3,2300.0,0,6210.0,Yes,6,Delivered,4,Delhi,Delhi
+EC-500142,2025-03-09,C0371,Fashion,Running Shoes,Mobile,Paid Search,Debit Card,1,2060.0,40,2100.0,No,9,Cancelled,,Ahmedabad,Gujarat
+EC-500143,2025-03-10,C0037,Electronics,Wireless Earbuds,Mobile,Social Media,UPI,4,3250.0,0,13000.0,No,6,Delivered,3,Ahmedabad,Gujarat
+EC-500144,2025-03-10,C0371,Sports,Yoga Mat,Mobile,Paid Search,UPI,3,1020.0,99,3159.0,No,7,Delivered,4,Kolkata,West Bengal
+EC-500145,2025-03-10,C0354,Electronics,Smart Watch,Tablet,Paid Search,UPI,3,8610.0,0,23247.0,Yes,7,Delivered,5,Chennai,Tamil Nadu
+EC-500146,2025-03-10,C0180,Home & Kitchen,Bedsheet Set,Desktop,Paid Search,UPI,1,2370.0,0,2133.0,Yes,6,Delivered,4,Pune,Maharashtra
+EC-500147,2025-03-10,C0199,Electronics,Wireless Earbuds,Mobile,Paid Search,Credit Card,1,5250.0,99,5349.0,No,6,Delivered,5,Hyderabad,Telangana
+EC-500148,2025-03-10,C0377,Home & Kitchen,Cookware Set,Mobile,Social Media,Net Banking,1,3820.0,40,3860.0,No,6,Delivered,3,Delhi,Delhi
+EC-500149,2025-03-11,C0275,Home & Kitchen,Bedsheet Set,Mobile,Direct,Cash on Delivery,1,820.0,0,738.0,Yes,9,Delivered,4,Ahmedabad,Gujarat
+EC-500150,2025-03-11,C0092,Fashion,Denim Jacket,Tablet,Referral,Credit Card,2,2490.0,0,4482.0,Yes,8,Delivered,3,Pune,Maharashtra
+EC-500151,2025-03-11,C0354,Sports,Yoga Mat,Desktop,Direct,Wallet,1,1020.0,40,958.0,Yes,4,Delivered,4,Chennai,Tamil Nadu
+EC-500152,2025-03-11,C0065,Beauty,Face Serum,Desktop,Organic Search,Debit Card,1,1660.0,99,1593.0,Yes,2,Delivered,4,Pune,Maharashtra
+EC-500153,2025-03-11,C0159,Books & Stationery,Notebook Pack,Mobile,Social Media,UPI,1,400.0,99,499.0,No,5,Returned,,Ahmedabad,Gujarat
+EC-500154,2025-03-12,C0353,Home & Kitchen,Cookware Set,Desktop,Paid Search,UPI,2,1830.0,40,3700.0,No,7,Delivered,5,Kolkata,West Bengal
+EC-500155,2025-03-12,C0131,Sports,Yoga Mat,Desktop,Paid Search,UPI,1,730.0,60,790.0,No,7,Returned,,Chennai,Tamil Nadu
+EC-500156,2025-03-12,C0067,Beauty,Perfume,Desktop,Social Media,UPI,1,2520.0,60,2328.0,Yes,2,Delivered,4,Pune,Maharashtra
+EC-500157,2025-03-12,C0030,Electronics,Bluetooth Speaker,Mobile,Email,UPI,1,6100.0,40,6140.0,No,3,Delivered,2,Jaipur,Rajasthan
+EC-500158,2025-03-13,C0329,Books & Stationery,Planner Diary,Desktop,Social Media,Cash on Delivery,2,420.0,99,939.0,No,6,Delivered,5,Chennai,Tamil Nadu
+EC-500159,2025-03-13,C0032,Books & Stationery,Planner Diary,Mobile,Direct,Cash on Delivery,1,410.0,99,468.0,Yes,5,Cancelled,,Jaipur,Rajasthan
+EC-500160,2025-03-14,C0335,Home & Kitchen,LED Lamp,Desktop,Organic Search,UPI,2,620.0,99,1339.0,No,6,Delivered,3,Jaipur,Rajasthan
+EC-500161,2025-03-14,C0311,Beauty,Perfume,Mobile,Paid Search,UPI,1,3260.0,40,3300.0,No,5,Delivered,4,Mumbai,Maharashtra
+EC-500162,2025-03-14,C0262,Sports,Dumbbell Set,Mobile,Direct,Cash on Delivery,2,4370.0,60,8800.0,No,7,Delivered,4,Kolkata,West Bengal
+EC-500163,2025-03-14,C0367,Fashion,Handbag,Mobile,Social Media,UPI,1,3440.0,40,3136.0,Yes,7,Delivered,2,Delhi,Delhi
+EC-500164,2025-03-15,C0005,Sports,Cricket Bat,Mobile,Email,UPI,1,5460.0,99,5559.0,No,6,Delivered,3,Delhi,Delhi
+EC-500165,2025-03-15,C0205,Home & Kitchen,LED Lamp,Mobile,Direct,Cash on Delivery,2,490.0,40,1020.0,No,5,Delivered,5,Mumbai,Maharashtra
+EC-500166,2025-03-15,C0195,Beauty,Perfume,Mobile,Organic Search,UPI,1,2410.0,40,2450.0,No,9,Cancelled,,Delhi,Delhi
+EC-500167,2025-03-15,C0379,Beauty,Face Serum,Mobile,Organic Search,Credit Card,2,1920.0,60,3516.0,Yes,2,Delivered,5,Lucknow,Uttar Pradesh
+EC-500168,2025-03-16,C0294,Electronics,Smart Watch,Desktop,Paid Search,Net Banking,4,14590.0,99,58459.0,No,3,In Transit,,Kolkata,West Bengal
+EC-500169,2025-03-17,C0157,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,1,3690.0,99,3789.0,No,4,Cancelled,,Lucknow,Uttar Pradesh
+EC-500170,2025-03-17,C0061,Home & Kitchen,LED Lamp,Mobile,Direct,Cash on Delivery,1,910.0,40,950.0,No,8,Delivered,4,Lucknow,Uttar Pradesh
+EC-500171,2025-03-18,C0104,Electronics,Bluetooth Speaker,Mobile,Organic Search,Net Banking,2,2630.0,40,5300.0,No,4,Returned,,Bengaluru,Karnataka
+EC-500172,2025-03-19,C0214,Electronics,Power Bank,Mobile,Referral,Credit Card,2,1870.0,40,3780.0,No,8,Delivered,4,Bengaluru,Karnataka
+EC-500173,2025-03-19,C0033,Fashion,Running Shoes,Tablet,Social Media,UPI,1,4020.0,99,4119.0,No,4,Delivered,4,Jaipur,Rajasthan
+EC-500174,2025-03-20,C0004,Sports,Yoga Mat,Mobile,Organic Search,Cash on Delivery,1,760.0,60,744.0,Yes,4,Delivered,3,Jaipur,Rajasthan
+EC-500175,2025-03-20,C0253,Sports,Cricket Bat,Mobile,Referral,Debit Card,1,5080.0,60,5140.0,No,3,Returned,,Ahmedabad,Gujarat
+EC-500176,2025-03-20,C0128,Home & Kitchen,Air Fryer,Desktop,Direct,Cash on Delivery,1,4310.0,99,3978.0,Yes,2,Delivered,3,Chennai,Tamil Nadu
+EC-500177,2025-03-21,C0385,Home & Kitchen,Air Fryer,Mobile,Social Media,UPI,3,5930.0,0,16011.0,Yes,6,Returned,,Pune,Maharashtra
+EC-500178,2025-03-22,C0202,Home & Kitchen,Cookware Set,Mobile,Direct,UPI,1,5900.0,0,5900.0,No,8,Delivered,3,Kolkata,West Bengal
+EC-500179,2025-03-22,C0116,Beauty,Hair Dryer,Desktop,Social Media,Wallet,4,2370.0,0,8532.0,Yes,3,Delivered,3,Lucknow,Uttar Pradesh
+EC-500180,2025-03-22,C0123,Electronics,Bluetooth Speaker,Desktop,Direct,UPI,1,5110.0,40,4639.0,Yes,9,Delivered,4,Bengaluru,Karnataka
+EC-500181,2025-03-22,C0141,Fashion,Handbag,Desktop,Direct,UPI,1,960.0,40,904.0,Yes,3,Delivered,4,Delhi,Delhi
+EC-500182,2025-03-22,C0350,Fashion,Cotton T-Shirt,Mobile,Paid Search,Wallet,2,840.0,40,1720.0,No,9,Delivered,3,Bengaluru,Karnataka
+EC-500183,2025-03-23,C0141,Electronics,Power Bank,Tablet,Referral,Cash on Delivery,2,1620.0,0,2916.0,Yes,2,Delivered,4,Chennai,Tamil Nadu
+EC-500184,2025-03-23,C0106,Electronics,Wireless Earbuds,Desktop,Social Media,Debit Card,1,1760.0,60,1644.0,Yes,2,Delivered,5,Lucknow,Uttar Pradesh
+EC-500185,2025-03-24,C0187,Books & Stationery,Novel Bestseller,Mobile,Organic Search,UPI,1,430.0,99,529.0,No,6,Cancelled,,Ahmedabad,Gujarat
+EC-500186,2025-03-25,C0068,Fashion,Cotton T-Shirt,Mobile,Direct,UPI,1,1110.0,60,1170.0,No,8,Delivered,3,Pune,Maharashtra
+EC-500187,2025-03-25,C0256,Electronics,Bluetooth Speaker,Mobile,Social Media,Wallet,1,5160.0,99,5259.0,No,6,Delivered,4,Chennai,Tamil Nadu
+EC-500188,2025-03-26,C0017,Electronics,Wireless Earbuds,Mobile,Organic Search,Cash on Delivery,1,5550.0,40,5590.0,No,2,Delivered,4,Kolkata,West Bengal
+EC-500189,2025-03-26,C0294,Beauty,Hair Dryer,Mobile,Organic Search,Cash on Delivery,3,2500.0,60,7560.0,No,4,Delivered,2,Pune,Maharashtra
+EC-500190,2025-03-26,C0129,Books & Stationery,Notebook Pack,Desktop,Paid Search,UPI,1,360.0,40,400.0,No,5,Delivered,4,Chennai,Tamil Nadu
+EC-500191,2025-03-27,C0006,Fashion,Denim Jacket,Mobile,Organic Search,Credit Card,1,4110.0,60,4170.0,No,5,Delivered,3,Delhi,Delhi
+EC-500192,2025-03-27,C0115,Home & Kitchen,Air Fryer,Desktop,Organic Search,Credit Card,1,6260.0,99,5733.0,Yes,9,Delivered,5,Chennai,Tamil Nadu
+EC-500193,2025-03-28,C0226,Sports,Cricket Bat,Mobile,Organic Search,Cash on Delivery,2,2200.0,40,4440.0,No,6,Delivered,3,Mumbai,Maharashtra
+EC-500194,2025-03-28,C0276,Home & Kitchen,Cookware Set,Desktop,Organic Search,UPI,2,4780.0,40,8644.0,Yes,4,In Transit,,Bengaluru,Karnataka
+EC-500195,2025-03-30,C0086,Fashion,Running Shoes,Mobile,Direct,Credit Card,3,2440.0,60,6648.0,Yes,8,Cancelled,,Ahmedabad,Gujarat
+EC-500196,2025-03-30,C0189,Beauty,Perfume,Mobile,Paid Search,Net Banking,1,3170.0,99,3269.0,No,5,In Transit,,Pune,Maharashtra
+EC-500197,2025-03-31,C0286,Electronics,Power Bank,Desktop,Direct,Debit Card,1,2040.0,60,2100.0,No,2,Delivered,4,Delhi,Delhi
+EC-500198,2025-03-31,C0022,Fashion,Denim Jacket,Mobile,Email,Cash on Delivery,1,4050.0,40,4090.0,No,2,Delivered,4,Chennai,Tamil Nadu
+EC-500199,2025-04-01,C0048,Electronics,Bluetooth Speaker,Desktop,Social Media,UPI,1,1630.0,60,1527.0,Yes,4,Delivered,4,Pune,Maharashtra
+EC-500200,2025-04-01,C0129,Sports,Yoga Mat,Mobile,Organic Search,Net Banking,4,670.0,60,2472.0,Yes,7,In Transit,,Kolkata,West Bengal
+EC-500201,2025-04-01,C0012,Electronics,Wireless Earbuds,Mobile,Email,Wallet,1,4740.0,0,4266.0,Yes,6,Delivered,4,Delhi,Delhi
+EC-500202,2025-04-01,C0038,Electronics,Smart Watch,Mobile,Paid Search,UPI,2,8670.0,99,17439.0,No,6,Delivered,4,Mumbai,Maharashtra
+EC-500203,2025-04-01,C0389,Electronics,Smart Watch,Desktop,Social Media,UPI,1,2960.0,0,2960.0,No,2,Delivered,5,Mumbai,Maharashtra
+EC-500204,2025-04-01,C0004,Electronics,Power Bank,Tablet,Direct,UPI,1,2520.0,40,2560.0,No,4,Cancelled,,Delhi,Delhi
+EC-500205,2025-04-02,C0010,Fashion,Handbag,Mobile,Organic Search,Cash on Delivery,1,3480.0,40,3520.0,No,3,Delivered,3,Lucknow,Uttar Pradesh
+EC-500206,2025-04-02,C0231,Sports,Yoga Mat,Mobile,Direct,Debit Card,2,1450.0,0,2900.0,No,6,Delivered,4,Kolkata,West Bengal
+EC-500207,2025-04-03,C0086,Beauty,Perfume,Desktop,Email,UPI,1,2790.0,40,2830.0,No,6,Delivered,5,Lucknow,Uttar Pradesh
+EC-500208,2025-04-04,C0366,Electronics,Wireless Earbuds,Tablet,Direct,UPI,1,4030.0,40,4070.0,No,2,In Transit,,Delhi,Delhi
+EC-500209,2025-04-05,C0258,Fashion,Cotton T-Shirt,Mobile,Organic Search,Wallet,1,560.0,60,620.0,No,7,Delivered,5,Jaipur,Rajasthan
+EC-500210,2025-04-05,C0384,Electronics,Wireless Earbuds,Mobile,Organic Search,Wallet,2,2630.0,0,5260.0,No,5,Delivered,5,Kolkata,West Bengal
+EC-500211,2025-04-06,C0378,Books & Stationery,Novel Bestseller,Mobile,Email,UPI,1,350.0,99,414.0,Yes,4,Delivered,4,Lucknow,Uttar Pradesh
+EC-500212,2025-04-07,C0234,Home & Kitchen,Bedsheet Set,Desktop,Social Media,Cash on Delivery,1,1800.0,60,1860.0,No,2,Delivered,5,Delhi,Delhi
+EC-500213,2025-04-08,C0245,Beauty,Perfume,Mobile,Paid Search,UPI,2,2020.0,60,3696.0,Yes,6,Delivered,3,Bengaluru,Karnataka
+EC-500214,2025-04-09,C0030,Fashion,Denim Jacket,Mobile,Organic Search,Net Banking,1,3620.0,40,3298.0,Yes,7,Delivered,4,Bengaluru,Karnataka
+EC-500215,2025-04-10,C0315,Beauty,Perfume,Desktop,Email,UPI,2,3110.0,40,6260.0,No,2,Delivered,3,Hyderabad,Telangana
+EC-500216,2025-04-10,C0080,Home & Kitchen,Cookware Set,Mobile,Direct,Debit Card,1,5130.0,40,5170.0,No,3,Cancelled,,Chennai,Tamil Nadu
+EC-500217,2025-04-10,C0185,Sports,Cricket Bat,Mobile,Organic Search,UPI,2,5060.0,40,10160.0,No,3,Delivered,3,Bengaluru,Karnataka
+EC-500218,2025-04-10,C0201,Fashion,Handbag,Mobile,Social Media,UPI,2,2300.0,40,4180.0,Yes,9,Delivered,4,Lucknow,Uttar Pradesh
+EC-500219,2025-04-11,C0304,Electronics,Power Bank,Mobile,Social Media,Wallet,1,1620.0,99,1557.0,Yes,8,Delivered,2,Mumbai,Maharashtra
+EC-500220,2025-04-11,C0274,Sports,Dumbbell Set,Mobile,Social Media,UPI,4,4360.0,99,15795.0,Yes,3,Delivered,3,Hyderabad,Telangana
+EC-500221,2025-04-12,C0188,Home & Kitchen,Bedsheet Set,Tablet,Paid Search,Credit Card,1,2300.0,99,2399.0,No,2,Delivered,4,Hyderabad,Telangana
+EC-500222,2025-04-12,C0043,Beauty,Face Serum,Desktop,Social Media,Debit Card,1,1550.0,0,1395.0,Yes,6,Returned,,Lucknow,Uttar Pradesh
+EC-500223,2025-04-12,C0073,Electronics,Smart Watch,Mobile,Paid Search,UPI,3,3310.0,0,9930.0,No,8,Delivered,5,Jaipur,Rajasthan
+EC-500224,2025-04-12,C0174,Sports,Yoga Mat,Mobile,Direct,Credit Card,1,510.0,60,570.0,No,9,Delivered,3,Lucknow,Uttar Pradesh
+EC-500225,2025-04-12,C0236,Fashion,Handbag,Mobile,Referral,Cash on Delivery,4,1220.0,40,4920.0,No,5,Delivered,3,Ahmedabad,Gujarat
+EC-500226,2025-04-12,C0183,Home & Kitchen,Air Fryer,Mobile,Social Media,Credit Card,4,4880.0,99,19619.0,No,2,Delivered,5,Bengaluru,Karnataka
+EC-500227,2025-04-13,C0190,Sports,Dumbbell Set,Desktop,Referral,Wallet,1,4100.0,99,4199.0,No,9,Delivered,3,Jaipur,Rajasthan
+EC-500228,2025-04-13,C0260,Electronics,Wireless Earbuds,Desktop,Social Media,Net Banking,4,3700.0,40,14840.0,No,5,Cancelled,,Chennai,Tamil Nadu
+EC-500229,2025-04-13,C0020,Electronics,Bluetooth Speaker,Desktop,Paid Search,Debit Card,3,6470.0,40,19450.0,No,8,Delivered,5,Mumbai,Maharashtra
+EC-500230,2025-04-14,C0290,Fashion,Denim Jacket,Desktop,Organic Search,Wallet,2,1730.0,99,3559.0,No,6,Delivered,4,Jaipur,Rajasthan
+EC-500231,2025-04-16,C0058,Home & Kitchen,Air Fryer,Mobile,Paid Search,Credit Card,1,4900.0,0,4900.0,No,7,Delivered,3,Pune,Maharashtra
+EC-500232,2025-04-16,C0204,Electronics,Smart Watch,Desktop,Social Media,UPI,3,7810.0,0,23430.0,No,3,Returned,,Bengaluru,Karnataka
+EC-500233,2025-04-16,C0141,Electronics,Power Bank,Desktop,Paid Search,Credit Card,1,1940.0,0,1940.0,No,4,Delivered,4,Mumbai,Maharashtra
+EC-500234,2025-04-16,C0283,Beauty,Hair Dryer,Mobile,Paid Search,Credit Card,2,1890.0,40,3820.0,No,3,Delivered,5,Mumbai,Maharashtra
+EC-500235,2025-04-16,C0127,Sports,Cricket Bat,Mobile,Email,UPI,3,2440.0,99,7419.0,No,5,Delivered,4,Chennai,Tamil Nadu
+EC-500236,2025-04-16,C0268,Electronics,Smart Watch,Desktop,Organic Search,UPI,4,13950.0,60,55860.0,No,2,Delivered,4,Pune,Maharashtra
+EC-500237,2025-04-16,C0210,Electronics,Wireless Earbuds,Desktop,Paid Search,Cash on Delivery,1,3610.0,99,3348.0,Yes,5,Delivered,3,Lucknow,Uttar Pradesh
+EC-500238,2025-04-17,C0324,Home & Kitchen,LED Lamp,Mobile,Organic Search,Debit Card,2,730.0,0,1460.0,No,9,Delivered,3,Bengaluru,Karnataka
+EC-500239,2025-04-17,C0062,Fashion,Denim Jacket,Desktop,Paid Search,Net Banking,3,2070.0,60,6270.0,No,9,Delivered,4,Hyderabad,Telangana
+EC-500240,2025-04-17,C0256,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,2,3630.0,60,7320.0,No,4,Delivered,5,Delhi,Delhi
+EC-500241,2025-04-18,C0007,Fashion,Handbag,Mobile,Paid Search,UPI,1,1720.0,40,1760.0,No,6,In Transit,,Lucknow,Uttar Pradesh
+EC-500242,2025-04-18,C0360,Sports,Dumbbell Set,Mobile,Social Media,UPI,2,4190.0,40,8420.0,No,6,Delivered,4,Lucknow,Uttar Pradesh
+EC-500243,2025-04-18,C0015,Electronics,Power Bank,Mobile,Email,Credit Card,1,2210.0,60,2270.0,No,4,Delivered,5,Delhi,Delhi
+EC-500244,2025-04-19,C0069,Books & Stationery,Planner Diary,Mobile,Organic Search,UPI,2,780.0,99,1659.0,No,9,Delivered,4,Hyderabad,Telangana
+EC-500245,2025-04-19,C0052,Electronics,Smart Watch,Mobile,Social Media,UPI,1,5220.0,99,5319.0,No,7,Delivered,3,Pune,Maharashtra
+EC-500246,2025-04-19,C0332,Home & Kitchen,LED Lamp,Mobile,Organic Search,UPI,1,1410.0,40,1309.0,Yes,7,Delivered,3,Mumbai,Maharashtra
+EC-500247,2025-04-20,C0040,Fashion,Handbag,Mobile,Paid Search,Cash on Delivery,1,2900.0,99,2709.0,Yes,5,Cancelled,,Kolkata,West Bengal
+EC-500248,2025-04-20,C0297,Home & Kitchen,Bedsheet Set,Mobile,Paid Search,Credit Card,1,2450.0,40,2245.0,Yes,4,Delivered,4,Bengaluru,Karnataka
+EC-500249,2025-04-20,C0219,Electronics,Smart Watch,Mobile,Organic Search,Credit Card,1,5910.0,99,6009.0,No,5,Delivered,4,Hyderabad,Telangana
+EC-500250,2025-04-20,C0284,Books & Stationery,Notebook Pack,Desktop,Organic Search,Debit Card,2,600.0,0,1200.0,No,7,Cancelled,,Lucknow,Uttar Pradesh
+EC-500251,2025-04-21,C0335,Home & Kitchen,Cookware Set,Mobile,Social Media,UPI,1,4350.0,40,3955.0,Yes,5,Delivered,3,Bengaluru,Karnataka
+EC-500252,2025-04-21,C0333,Sports,Dumbbell Set,Mobile,Email,UPI,1,2460.0,60,2520.0,No,5,Delivered,4,Jaipur,Rajasthan
+EC-500253,2025-04-21,C0234,Beauty,Face Serum,Mobile,Paid Search,Net Banking,1,1180.0,0,1180.0,No,6,Delivered,4,Chennai,Tamil Nadu
+EC-500254,2025-04-21,C0089,Sports,Yoga Mat,Desktop,Organic Search,UPI,2,620.0,40,1156.0,Yes,8,Delivered,4,Pune,Maharashtra
+EC-500255,2025-04-22,C0326,Electronics,Power Bank,Mobile,Email,Cash on Delivery,3,1160.0,40,3520.0,No,4,Cancelled,,Hyderabad,Telangana
+EC-500256,2025-04-22,C0284,Books & Stationery,Notebook Pack,Mobile,Paid Search,Credit Card,1,450.0,60,465.0,Yes,5,Delivered,4,Delhi,Delhi
+EC-500257,2025-04-22,C0362,Home & Kitchen,Air Fryer,Desktop,Organic Search,UPI,1,7020.0,99,6417.0,Yes,7,Delivered,4,Ahmedabad,Gujarat
+EC-500258,2025-04-23,C0279,Electronics,Power Bank,Tablet,Email,UPI,1,2730.0,0,2730.0,No,3,In Transit,,Delhi,Delhi
+EC-500259,2025-04-23,C0337,Electronics,Power Bank,Mobile,Social Media,Debit Card,2,2450.0,40,4450.0,Yes,2,Delivered,5,Delhi,Delhi
+EC-500260,2025-04-23,C0021,Home & Kitchen,Bedsheet Set,Mobile,Social Media,Debit Card,1,1050.0,0,1050.0,No,7,Cancelled,,Hyderabad,Telangana
+EC-500261,2025-04-23,C0319,Fashion,Handbag,Desktop,Social Media,UPI,1,1640.0,40,1516.0,Yes,3,Delivered,3,Chennai,Tamil Nadu
+EC-500262,2025-04-23,C0131,Fashion,Running Shoes,Mobile,Email,Wallet,2,2860.0,40,5188.0,Yes,4,Delivered,4,Jaipur,Rajasthan
+EC-500263,2025-04-23,C0349,Sports,Cricket Bat,Mobile,Social Media,UPI,2,2030.0,0,3654.0,Yes,5,Delivered,5,Delhi,Delhi
+EC-500264,2025-04-23,C0218,Fashion,Cotton T-Shirt,Desktop,Social Media,Credit Card,1,510.0,99,558.0,Yes,8,Delivered,4,Bengaluru,Karnataka
+EC-500265,2025-04-23,C0278,Beauty,Hair Dryer,Mobile,Referral,Cash on Delivery,1,1170.0,99,1152.0,Yes,4,Delivered,4,Jaipur,Rajasthan
+EC-500266,2025-04-24,C0084,Electronics,Wireless Earbuds,Tablet,Paid Search,Cash on Delivery,3,2710.0,0,8130.0,No,9,Delivered,4,Delhi,Delhi
+EC-500267,2025-04-24,C0008,Sports,Yoga Mat,Mobile,Email,UPI,1,930.0,0,930.0,No,2,Delivered,5,Chennai,Tamil Nadu
+EC-500268,2025-04-24,C0345,Fashion,Denim Jacket,Desktop,Paid Search,Cash on Delivery,1,3860.0,99,3959.0,No,7,Delivered,4,Chennai,Tamil Nadu
+EC-500269,2025-04-25,C0083,Sports,Cricket Bat,Mobile,Organic Search,UPI,1,3420.0,99,3177.0,Yes,8,In Transit,,Kolkata,West Bengal
+EC-500270,2025-04-25,C0303,Electronics,Bluetooth Speaker,Mobile,Paid Search,UPI,3,4330.0,40,11731.0,Yes,3,Delivered,3,Mumbai,Maharashtra
+EC-500271,2025-04-26,C0130,Fashion,Denim Jacket,Mobile,Direct,Debit Card,2,2470.0,99,5039.0,No,3,Delivered,5,Pune,Maharashtra
+EC-500272,2025-04-27,C0105,Electronics,Smart Watch,Mobile,Organic Search,Credit Card,1,8730.0,60,7917.0,Yes,5,Returned,,Jaipur,Rajasthan
+EC-500273,2025-04-27,C0160,Fashion,Handbag,Tablet,Direct,Credit Card,1,1810.0,60,1870.0,No,3,Delivered,4,Bengaluru,Karnataka
+EC-500274,2025-04-28,C0168,Fashion,Running Shoes,Mobile,Email,UPI,2,4260.0,99,8619.0,No,9,Delivered,4,Pune,Maharashtra
+EC-500275,2025-04-28,C0340,Electronics,Bluetooth Speaker,Mobile,Paid Search,UPI,2,3610.0,60,7280.0,No,8,Delivered,5,Jaipur,Rajasthan
+EC-500276,2025-04-29,C0203,Sports,Cricket Bat,Tablet,Direct,Credit Card,1,5070.0,60,4623.0,Yes,3,Delivered,4,Delhi,Delhi
+EC-500277,2025-04-29,C0309,Home & Kitchen,Bedsheet Set,Mobile,Direct,Cash on Delivery,1,830.0,99,929.0,No,3,Delivered,4,Bengaluru,Karnataka
+EC-500278,2025-04-29,C0091,Electronics,Smart Watch,Mobile,Direct,Cash on Delivery,1,11470.0,99,11569.0,No,9,In Transit,,Ahmedabad,Gujarat
+EC-500279,2025-04-30,C0142,Electronics,Bluetooth Speaker,Mobile,Organic Search,Wallet,3,4310.0,99,13029.0,No,6,Delivered,5,Kolkata,West Bengal
+EC-500280,2025-04-30,C0290,Beauty,Face Serum,Mobile,Paid Search,Credit Card,1,1520.0,40,1560.0,No,4,Returned,,Pune,Maharashtra
+EC-500281,2025-04-30,C0113,Fashion,Cotton T-Shirt,Desktop,Referral,Cash on Delivery,1,830.0,60,890.0,No,4,Delivered,4,Bengaluru,Karnataka
+EC-500282,2025-04-30,C0027,Beauty,Face Serum,Mobile,Direct,Cash on Delivery,3,670.0,0,2010.0,No,3,Delivered,5,Pune,Maharashtra
+EC-500283,2025-04-30,C0370,Beauty,Face Serum,Mobile,Organic Search,Cash on Delivery,4,1790.0,99,7259.0,No,8,Delivered,3,Pune,Maharashtra
+EC-500284,2025-04-30,C0108,Home & Kitchen,Cookware Set,Mobile,Social Media,UPI,2,5220.0,40,9436.0,Yes,9,Delivered,5,Chennai,Tamil Nadu
+EC-500285,2025-05-01,C0194,Sports,Dumbbell Set,Mobile,Email,Debit Card,2,3230.0,40,5854.0,Yes,6,Delivered,4,Bengaluru,Karnataka
+EC-500286,2025-05-01,C0110,Electronics,Smart Watch,Tablet,Paid Search,Credit Card,2,14080.0,0,25344.0,Yes,2,Delivered,4,Ahmedabad,Gujarat
+EC-500287,2025-05-01,C0040,Fashion,Handbag,Desktop,Paid Search,Debit Card,1,3490.0,99,3589.0,No,3,Delivered,5,Mumbai,Maharashtra
+EC-500288,2025-05-02,C0345,Fashion,Cotton T-Shirt,Desktop,Social Media,UPI,2,620.0,99,1215.0,Yes,4,Delivered,3,Chennai,Tamil Nadu
+EC-500289,2025-05-02,C0321,Electronics,Smart Watch,Desktop,Paid Search,UPI,1,8380.0,60,7602.0,Yes,4,Delivered,3,Hyderabad,Telangana
+EC-500290,2025-05-02,C0177,Home & Kitchen,LED Lamp,Mobile,Direct,Credit Card,2,1320.0,99,2739.0,No,4,Delivered,5,Lucknow,Uttar Pradesh
+EC-500291,2025-05-02,C0382,Fashion,Cotton T-Shirt,Mobile,Direct,Cash on Delivery,1,560.0,40,600.0,No,3,Delivered,4,Chennai,Tamil Nadu
+EC-500292,2025-05-03,C0225,Fashion,Denim Jacket,Mobile,Paid Search,Credit Card,2,3350.0,0,6700.0,No,2,Returned,,Mumbai,Maharashtra
+EC-500293,2025-05-03,C0211,Home & Kitchen,Cookware Set,Mobile,Paid Search,Debit Card,4,2430.0,99,9819.0,No,7,Cancelled,,Hyderabad,Telangana
+EC-500294,2025-05-03,C0063,Fashion,Handbag,Desktop,Paid Search,Net Banking,2,1340.0,60,2740.0,No,8,Delivered,4,Chennai,Tamil Nadu
+EC-500295,2025-05-03,C0131,Home & Kitchen,Bedsheet Set,Desktop,Paid Search,Wallet,2,1800.0,99,3699.0,No,6,In Transit,,Hyderabad,Telangana
+EC-500296,2025-05-05,C0361,Fashion,Running Shoes,Desktop,Direct,UPI,2,2270.0,0,4540.0,No,9,Delivered,4,Kolkata,West Bengal
+EC-500297,2025-05-06,C0233,Fashion,Denim Jacket,Mobile,Paid Search,Credit Card,1,3240.0,40,3280.0,No,6,Delivered,5,Chennai,Tamil Nadu
+EC-500298,2025-05-06,C0378,Beauty,Face Serum,Tablet,Paid Search,UPI,1,1620.0,60,1680.0,No,7,Cancelled,,Hyderabad,Telangana
+EC-500299,2025-05-07,C0236,Beauty,Hair Dryer,Mobile,Direct,Cash on Delivery,1,2660.0,40,2434.0,Yes,8,Delivered,5,Chennai,Tamil Nadu
+EC-500300,2025-05-07,C0307,Sports,Cricket Bat,Mobile,Social Media,Debit Card,1,5110.0,99,5209.0,No,7,Delivered,5,Chennai,Tamil Nadu
+EC-500301,2025-05-08,C0255,Electronics,Smart Watch,Desktop,Email,Cash on Delivery,3,3660.0,40,11020.0,No,5,Delivered,5,Bengaluru,Karnataka
+EC-500302,2025-05-08,C0041,Home & Kitchen,Air Fryer,Desktop,Organic Search,Credit Card,1,4610.0,0,4149.0,Yes,7,Delivered,5,Pune,Maharashtra
+EC-500303,2025-05-08,C0027,Electronics,Power Bank,Desktop,Email,Debit Card,2,2050.0,99,4199.0,No,9,Delivered,5,Chennai,Tamil Nadu
+EC-500304,2025-05-08,C0255,Home & Kitchen,LED Lamp,Mobile,Email,Credit Card,1,1130.0,40,1057.0,Yes,4,Delivered,3,Hyderabad,Telangana
+EC-500305,2025-05-09,C0380,Home & Kitchen,Bedsheet Set,Mobile,Social Media,Wallet,1,2480.0,60,2540.0,No,5,Delivered,4,Jaipur,Rajasthan
+EC-500306,2025-05-09,C0089,Fashion,Denim Jacket,Mobile,Paid Search,Credit Card,2,3040.0,0,6080.0,No,3,Delivered,3,Kolkata,West Bengal
+EC-500307,2025-05-09,C0261,Electronics,Wireless Earbuds,Mobile,Direct,Cash on Delivery,1,2740.0,99,2839.0,No,7,Delivered,4,Pune,Maharashtra
+EC-500308,2025-05-10,C0102,Home & Kitchen,LED Lamp,Desktop,Organic Search,Net Banking,1,1340.0,0,1206.0,Yes,6,Delivered,3,Lucknow,Uttar Pradesh
+EC-500309,2025-05-11,C0024,Fashion,Handbag,Mobile,Referral,Credit Card,1,1820.0,0,1820.0,No,7,Delivered,4,Delhi,Delhi
+EC-500310,2025-05-11,C0249,Fashion,Cotton T-Shirt,Desktop,Email,Cash on Delivery,2,1070.0,99,2239.0,No,8,Delivered,5,Lucknow,Uttar Pradesh
+EC-500311,2025-05-11,C0163,Electronics,Bluetooth Speaker,Desktop,Email,UPI,2,6740.0,40,13520.0,No,5,Cancelled,,Kolkata,West Bengal
+EC-500312,2025-05-11,C0048,Electronics,Wireless Earbuds,Mobile,Social Media,UPI,1,3530.0,0,3530.0,No,8,Delivered,5,Jaipur,Rajasthan
+EC-500313,2025-05-11,C0295,Electronics,Smart Watch,Mobile,Organic Search,UPI,2,5040.0,40,10120.0,No,8,Delivered,4,Ahmedabad,Gujarat
+EC-500314,2025-05-11,C0384,Beauty,Face Serum,Mobile,Email,UPI,4,850.0,99,3159.0,Yes,6,In Transit,,Kolkata,West Bengal
+EC-500315,2025-05-11,C0359,Electronics,Wireless Earbuds,Mobile,Paid Search,Credit Card,1,4220.0,60,4280.0,No,7,Delivered,5,Chennai,Tamil Nadu
+EC-500316,2025-05-12,C0119,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,1,5550.0,60,5610.0,No,7,Cancelled,,Chennai,Tamil Nadu
+EC-500317,2025-05-12,C0333,Beauty,Hair Dryer,Tablet,Paid Search,UPI,3,3010.0,0,9030.0,No,5,Returned,,Bengaluru,Karnataka
+EC-500318,2025-05-12,C0030,Electronics,Bluetooth Speaker,Mobile,Social Media,Cash on Delivery,1,5270.0,0,5270.0,No,4,Delivered,3,Ahmedabad,Gujarat
+EC-500319,2025-05-13,C0185,Fashion,Cotton T-Shirt,Desktop,Email,Wallet,1,670.0,40,643.0,Yes,5,Cancelled,,Lucknow,Uttar Pradesh
+EC-500320,2025-05-14,C0240,Fashion,Handbag,Desktop,Paid Search,Net Banking,1,1860.0,99,1959.0,No,8,Delivered,2,Delhi,Delhi
+EC-500321,2025-05-14,C0204,Home & Kitchen,Cookware Set,Mobile,Organic Search,UPI,2,2160.0,40,4360.0,No,8,Delivered,4,Pune,Maharashtra
+EC-500322,2025-05-14,C0063,Fashion,Denim Jacket,Desktop,Social Media,UPI,1,2800.0,40,2840.0,No,8,Cancelled,,Bengaluru,Karnataka
+EC-500323,2025-05-15,C0179,Electronics,Smart Watch,Mobile,Direct,Debit Card,2,8520.0,0,17040.0,No,8,Delivered,3,Delhi,Delhi
+EC-500324,2025-05-17,C0036,Fashion,Handbag,Mobile,Organic Search,Credit Card,1,1820.0,99,1919.0,No,4,Delivered,3,Hyderabad,Telangana
+EC-500325,2025-05-17,C0352,Electronics,Bluetooth Speaker,Desktop,Direct,UPI,3,6990.0,40,18913.0,Yes,9,Delivered,4,Mumbai,Maharashtra
+EC-500326,2025-05-17,C0131,Electronics,Power Bank,Mobile,Direct,Cash on Delivery,1,2640.0,40,2680.0,No,5,Delivered,5,Jaipur,Rajasthan
+EC-500327,2025-05-18,C0014,Electronics,Smart Watch,Mobile,Social Media,Cash on Delivery,1,13630.0,0,12267.0,Yes,9,Delivered,4,Lucknow,Uttar Pradesh
+EC-500328,2025-05-18,C0176,Fashion,Running Shoes,Mobile,Social Media,UPI,1,3960.0,60,3624.0,Yes,3,Delivered,4,Jaipur,Rajasthan
+EC-500329,2025-05-19,C0047,Beauty,Hair Dryer,Desktop,Direct,Credit Card,1,2170.0,60,2230.0,No,2,Delivered,3,Chennai,Tamil Nadu
+EC-500330,2025-05-19,C0124,Fashion,Running Shoes,Tablet,Paid Search,Debit Card,2,5520.0,60,11100.0,No,4,Cancelled,,Delhi,Delhi
+EC-500331,2025-05-20,C0214,Books & Stationery,Novel Bestseller,Mobile,Organic Search,UPI,2,520.0,40,1080.0,No,4,Returned,,Mumbai,Maharashtra
+EC-500332,2025-05-20,C0266,Fashion,Handbag,Desktop,Organic Search,Cash on Delivery,2,3360.0,40,6760.0,No,7,Delivered,5,Pune,Maharashtra
+EC-500333,2025-05-21,C0255,Fashion,Cotton T-Shirt,Mobile,Organic Search,Debit Card,2,840.0,0,1680.0,No,6,Delivered,5,Hyderabad,Telangana
+EC-500334,2025-05-21,C0235,Home & Kitchen,Bedsheet Set,Mobile,Referral,UPI,1,950.0,40,990.0,No,5,Delivered,3,Hyderabad,Telangana
+EC-500335,2025-05-21,C0111,Beauty,Perfume,Mobile,Social Media,UPI,3,1130.0,0,3390.0,No,5,Delivered,3,Pune,Maharashtra
+EC-500336,2025-05-22,C0146,Fashion,Running Shoes,Desktop,Organic Search,Debit Card,2,3800.0,60,7660.0,No,6,Returned,,Mumbai,Maharashtra
+EC-500337,2025-05-22,C0268,Fashion,Denim Jacket,Mobile,Email,UPI,2,3630.0,0,6534.0,Yes,6,Delivered,5,Lucknow,Uttar Pradesh
+EC-500338,2025-05-22,C0359,Beauty,Face Serum,Mobile,Email,UPI,1,820.0,40,860.0,No,6,Delivered,5,Kolkata,West Bengal
+EC-500339,2025-05-23,C0149,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Cash on Delivery,2,1800.0,0,3600.0,No,9,Delivered,5,Ahmedabad,Gujarat
+EC-500340,2025-05-23,C0148,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Cash on Delivery,1,2160.0,99,2043.0,Yes,8,Delivered,4,Kolkata,West Bengal
+EC-500341,2025-05-23,C0152,Home & Kitchen,Cookware Set,Mobile,Organic Search,Credit Card,4,5540.0,0,22160.0,No,4,Delivered,4,Delhi,Delhi
+EC-500342,2025-05-24,C0044,Fashion,Handbag,Mobile,Organic Search,Wallet,1,2030.0,0,2030.0,No,6,Delivered,4,Hyderabad,Telangana
+EC-500343,2025-05-24,C0038,Books & Stationery,Novel Bestseller,Tablet,Organic Search,UPI,2,350.0,99,799.0,No,7,Delivered,3,Delhi,Delhi
+EC-500344,2025-05-24,C0393,Fashion,Handbag,Mobile,Paid Search,UPI,1,3120.0,0,2808.0,Yes,5,Delivered,4,Ahmedabad,Gujarat
+EC-500345,2025-05-24,C0011,Electronics,Smart Watch,Mobile,Organic Search,UPI,1,4280.0,60,4340.0,No,5,Delivered,4,Pune,Maharashtra
+EC-500346,2025-05-25,C0253,Fashion,Running Shoes,Desktop,Email,Cash on Delivery,1,3670.0,40,3710.0,No,9,Delivered,3,Bengaluru,Karnataka
+EC-500347,2025-05-25,C0390,Electronics,Smart Watch,Mobile,Paid Search,Credit Card,1,3570.0,40,3610.0,No,9,Delivered,5,Ahmedabad,Gujarat
+EC-500348,2025-05-26,C0235,Books & Stationery,Novel Bestseller,Desktop,Paid Search,Credit Card,2,320.0,60,636.0,Yes,7,Delivered,5,Ahmedabad,Gujarat
+EC-500349,2025-05-26,C0199,Beauty,Face Serum,Mobile,Paid Search,Credit Card,1,1240.0,60,1300.0,No,6,Delivered,3,Lucknow,Uttar Pradesh
+EC-500350,2025-05-26,C0103,Fashion,Handbag,Mobile,Paid Search,Cash on Delivery,2,1590.0,0,2862.0,Yes,3,Delivered,4,Jaipur,Rajasthan
+EC-500351,2025-05-26,C0332,Fashion,Running Shoes,Mobile,Organic Search,Cash on Delivery,1,5190.0,40,4711.0,Yes,2,Delivered,3,Hyderabad,Telangana
+EC-500352,2025-05-27,C0098,Fashion,Handbag,Mobile,Direct,Debit Card,3,3190.0,99,9669.0,No,4,Cancelled,,Jaipur,Rajasthan
+EC-500353,2025-05-27,C0308,Home & Kitchen,Cookware Set,Mobile,Social Media,UPI,1,5880.0,60,5352.0,Yes,7,Delivered,3,Ahmedabad,Gujarat
+EC-500354,2025-05-27,C0121,Sports,Dumbbell Set,Tablet,Direct,Credit Card,1,4160.0,99,4259.0,No,3,Delivered,3,Pune,Maharashtra
+EC-500355,2025-05-28,C0126,Fashion,Handbag,Desktop,Organic Search,UPI,1,3120.0,0,3120.0,No,2,Delivered,3,Hyderabad,Telangana
+EC-500356,2025-05-28,C0284,Books & Stationery,Planner Diary,Mobile,Social Media,Cash on Delivery,1,810.0,99,909.0,No,3,Delivered,5,Lucknow,Uttar Pradesh
+EC-500357,2025-05-28,C0384,Fashion,Handbag,Mobile,Social Media,Credit Card,2,2360.0,60,4308.0,Yes,8,Delivered,3,Chennai,Tamil Nadu
+EC-500358,2025-05-28,C0336,Home & Kitchen,Air Fryer,Mobile,Organic Search,Debit Card,2,8330.0,99,16759.0,No,4,Delivered,5,Lucknow,Uttar Pradesh
+EC-500359,2025-05-29,C0399,Sports,Yoga Mat,Mobile,Organic Search,Credit Card,3,1480.0,40,4480.0,No,9,Delivered,5,Pune,Maharashtra
+EC-500360,2025-05-29,C0126,Fashion,Running Shoes,Mobile,Social Media,UPI,1,1960.0,60,2020.0,No,7,Cancelled,,Mumbai,Maharashtra
+EC-500361,2025-05-29,C0031,Fashion,Cotton T-Shirt,Mobile,Social Media,UPI,1,740.0,60,800.0,No,9,Delivered,4,Pune,Maharashtra
+EC-500362,2025-05-29,C0189,Fashion,Cotton T-Shirt,Mobile,Referral,Cash on Delivery,1,550.0,0,550.0,No,2,Delivered,4,Bengaluru,Karnataka
+EC-500363,2025-05-31,C0322,Electronics,Smart Watch,Mobile,Email,Credit Card,1,2760.0,40,2524.0,Yes,6,Delivered,3,Hyderabad,Telangana
+EC-500364,2025-05-31,C0069,Electronics,Power Bank,Mobile,Referral,Debit Card,1,2140.0,60,2200.0,No,2,Delivered,3,Lucknow,Uttar Pradesh
+EC-500365,2025-05-31,C0207,Home & Kitchen,Air Fryer,Desktop,Referral,Debit Card,3,6070.0,99,18309.0,No,9,Delivered,4,Hyderabad,Telangana
+EC-500366,2025-05-31,C0062,Electronics,Power Bank,Desktop,Paid Search,Wallet,1,920.0,99,1019.0,No,6,Delivered,5,Bengaluru,Karnataka
+EC-500367,2025-06-01,C0329,Beauty,Hair Dryer,Mobile,Organic Search,UPI,1,2020.0,40,2060.0,No,3,Returned,,Hyderabad,Telangana
+EC-500368,2025-06-01,C0331,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Net Banking,1,1140.0,40,1066.0,Yes,4,In Transit,,Hyderabad,Telangana
+EC-500369,2025-06-01,C0203,Electronics,Smart Watch,Desktop,Social Media,Credit Card,2,5490.0,0,10980.0,No,2,Delivered,3,Jaipur,Rajasthan
+EC-500370,2025-06-02,C0054,Electronics,Bluetooth Speaker,Mobile,Direct,Cash on Delivery,1,2210.0,0,1989.0,Yes,2,Delivered,4,Pune,Maharashtra
+EC-500371,2025-06-02,C0250,Sports,Yoga Mat,Mobile,Social Media,UPI,2,1530.0,0,3060.0,No,2,Delivered,5,Ahmedabad,Gujarat
+EC-500372,2025-06-03,C0202,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Cash on Delivery,1,1670.0,60,1730.0,No,6,Delivered,4,Chennai,Tamil Nadu
+EC-500373,2025-06-03,C0279,Fashion,Handbag,Mobile,Paid Search,UPI,1,3960.0,60,4020.0,No,9,Returned,,Ahmedabad,Gujarat
+EC-500374,2025-06-03,C0026,Fashion,Denim Jacket,Mobile,Direct,Credit Card,2,1680.0,0,3360.0,No,7,In Transit,,Ahmedabad,Gujarat
+EC-500375,2025-06-03,C0047,Fashion,Cotton T-Shirt,Mobile,Social Media,Debit Card,1,700.0,99,799.0,No,7,Delivered,5,Mumbai,Maharashtra
+EC-500376,2025-06-04,C0337,Electronics,Power Bank,Desktop,Paid Search,Debit Card,1,2220.0,40,2038.0,Yes,7,Delivered,5,Kolkata,West Bengal
+EC-500377,2025-06-04,C0323,Fashion,Cotton T-Shirt,Tablet,Social Media,Wallet,2,760.0,60,1580.0,No,4,Delivered,3,Ahmedabad,Gujarat
+EC-500378,2025-06-04,C0007,Fashion,Handbag,Desktop,Organic Search,Net Banking,2,1630.0,40,3300.0,No,9,Delivered,3,Lucknow,Uttar Pradesh
+EC-500379,2025-06-04,C0068,Books & Stationery,Novel Bestseller,Desktop,Direct,UPI,1,540.0,0,486.0,Yes,8,Delivered,4,Bengaluru,Karnataka
+EC-500380,2025-06-04,C0036,Electronics,Bluetooth Speaker,Mobile,Paid Search,UPI,2,6340.0,60,11472.0,Yes,5,Delivered,3,Lucknow,Uttar Pradesh
+EC-500381,2025-06-05,C0248,Home & Kitchen,Cookware Set,Desktop,Paid Search,UPI,1,3450.0,99,3549.0,No,3,Delivered,3,Chennai,Tamil Nadu
+EC-500382,2025-06-06,C0048,Fashion,Cotton T-Shirt,Mobile,Social Media,Credit Card,1,880.0,60,940.0,No,9,Returned,,Ahmedabad,Gujarat
+EC-500383,2025-06-06,C0375,Electronics,Power Bank,Tablet,Social Media,Cash on Delivery,2,1850.0,40,3370.0,Yes,9,Delivered,5,Lucknow,Uttar Pradesh
+EC-500384,2025-06-07,C0215,Home & Kitchen,Cookware Set,Mobile,Social Media,Cash on Delivery,2,4140.0,40,8320.0,No,3,Delivered,4,Kolkata,West Bengal
+EC-500385,2025-06-07,C0396,Sports,Yoga Mat,Mobile,Paid Search,Net Banking,1,870.0,40,823.0,Yes,3,Delivered,3,Lucknow,Uttar Pradesh
+EC-500386,2025-06-08,C0357,Fashion,Running Shoes,Mobile,Social Media,UPI,3,2890.0,0,8670.0,No,5,Delivered,4,Chennai,Tamil Nadu
+EC-500387,2025-06-08,C0072,Home & Kitchen,Bedsheet Set,Mobile,Paid Search,Cash on Delivery,3,2320.0,0,6960.0,No,8,Delivered,4,Ahmedabad,Gujarat
+EC-500388,2025-06-08,C0064,Home & Kitchen,LED Lamp,Mobile,Social Media,Credit Card,3,1710.0,60,5190.0,No,9,Delivered,5,Jaipur,Rajasthan
+EC-500389,2025-06-09,C0046,Electronics,Power Bank,Mobile,Organic Search,Credit Card,4,1490.0,60,6020.0,No,7,Delivered,3,Hyderabad,Telangana
+EC-500390,2025-06-09,C0180,Beauty,Hair Dryer,Desktop,Paid Search,Debit Card,2,940.0,40,1920.0,No,8,Delivered,2,Jaipur,Rajasthan
+EC-500391,2025-06-09,C0035,Sports,Yoga Mat,Mobile,Organic Search,Credit Card,1,800.0,60,860.0,No,8,Delivered,5,Jaipur,Rajasthan
+EC-500392,2025-06-10,C0386,Fashion,Running Shoes,Mobile,Direct,Cash on Delivery,1,3440.0,60,3156.0,Yes,7,Delivered,5,Delhi,Delhi
+EC-500393,2025-06-11,C0274,Home & Kitchen,Cookware Set,Mobile,Email,UPI,1,5230.0,0,5230.0,No,9,Delivered,5,Jaipur,Rajasthan
+EC-500394,2025-06-11,C0039,Fashion,Running Shoes,Tablet,Email,Cash on Delivery,3,5430.0,40,14701.0,Yes,9,Delivered,4,Mumbai,Maharashtra
+EC-500395,2025-06-12,C0338,Books & Stationery,Notebook Pack,Mobile,Social Media,UPI,1,260.0,99,359.0,No,7,Delivered,5,Bengaluru,Karnataka
+EC-500396,2025-06-13,C0135,Fashion,Running Shoes,Mobile,Organic Search,UPI,1,6170.0,0,6170.0,No,4,Delivered,4,Kolkata,West Bengal
+EC-500397,2025-06-14,C0136,Electronics,Power Bank,Mobile,Direct,Net Banking,1,1560.0,60,1620.0,No,9,Delivered,3,Mumbai,Maharashtra
+EC-500398,2025-06-14,C0348,Electronics,Smart Watch,Desktop,Social Media,UPI,1,6230.0,40,6270.0,No,3,Delivered,5,Ahmedabad,Gujarat
+EC-500399,2025-06-16,C0015,Fashion,Cotton T-Shirt,Mobile,Referral,UPI,1,910.0,40,950.0,No,5,Delivered,3,Mumbai,Maharashtra
+EC-500400,2025-06-17,C0356,Beauty,Perfume,Mobile,Email,UPI,2,760.0,40,1560.0,No,5,Delivered,4,Hyderabad,Telangana
+EC-500401,2025-06-17,C0205,Electronics,Power Bank,Mobile,Organic Search,Cash on Delivery,1,940.0,60,1000.0,No,3,Delivered,5,Kolkata,West Bengal
+EC-500402,2025-06-18,C0009,Electronics,Wireless Earbuds,Mobile,Organic Search,UPI,2,2590.0,99,4761.0,Yes,3,Delivered,3,Delhi,Delhi
+EC-500403,2025-06-19,C0151,Home & Kitchen,Cookware Set,Mobile,Email,UPI,2,4650.0,60,9360.0,No,4,Delivered,5,Lucknow,Uttar Pradesh
+EC-500404,2025-06-19,C0091,Sports,Dumbbell Set,Mobile,Direct,UPI,1,2110.0,40,1939.0,Yes,7,Delivered,3,Chennai,Tamil Nadu
+EC-500405,2025-06-19,C0282,Electronics,Smart Watch,Tablet,Organic Search,Credit Card,1,13290.0,0,13290.0,No,3,Delivered,5,Kolkata,West Bengal
+EC-500406,2025-06-19,C0361,Beauty,Perfume,Mobile,Direct,UPI,2,1090.0,40,2002.0,Yes,5,Delivered,4,Delhi,Delhi
+EC-500407,2025-06-20,C0336,Books & Stationery,Novel Bestseller,Mobile,Paid Search,Cash on Delivery,2,590.0,0,1180.0,No,8,Returned,,Jaipur,Rajasthan
+EC-500408,2025-06-20,C0096,Electronics,Bluetooth Speaker,Tablet,Social Media,Credit Card,1,4720.0,0,4720.0,No,4,Delivered,4,Ahmedabad,Gujarat
+EC-500409,2025-06-20,C0222,Fashion,Denim Jacket,Mobile,Organic Search,Cash on Delivery,1,3780.0,99,3879.0,No,4,Delivered,3,Pune,Maharashtra
+EC-500410,2025-06-20,C0031,Electronics,Wireless Earbuds,Mobile,Email,Wallet,1,5370.0,0,5370.0,No,4,Cancelled,,Chennai,Tamil Nadu
+EC-500411,2025-06-20,C0282,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,2,1410.0,99,2919.0,No,6,Delivered,4,Lucknow,Uttar Pradesh
+EC-500412,2025-06-20,C0215,Fashion,Running Shoes,Desktop,Paid Search,UPI,1,3180.0,99,2961.0,Yes,9,Delivered,5,Kolkata,West Bengal
+EC-500413,2025-06-21,C0051,Electronics,Bluetooth Speaker,Mobile,Direct,Net Banking,4,4050.0,60,14640.0,Yes,7,Delivered,3,Chennai,Tamil Nadu
+EC-500414,2025-06-21,C0160,Sports,Cricket Bat,Mobile,Paid Search,Net Banking,1,2580.0,0,2580.0,No,9,Delivered,5,Bengaluru,Karnataka
+EC-500415,2025-06-22,C0355,Home & Kitchen,Bedsheet Set,Mobile,Social Media,Wallet,2,1120.0,60,2300.0,No,8,Delivered,5,Delhi,Delhi
+EC-500416,2025-06-23,C0028,Fashion,Denim Jacket,Mobile,Social Media,UPI,3,1930.0,40,5830.0,No,5,Delivered,4,Kolkata,West Bengal
+EC-500417,2025-06-23,C0170,Books & Stationery,Planner Diary,Desktop,Direct,Cash on Delivery,1,590.0,0,590.0,No,7,Delivered,5,Bengaluru,Karnataka
+EC-500418,2025-06-24,C0091,Home & Kitchen,Cookware Set,Tablet,Paid Search,Net Banking,4,4030.0,99,16219.0,No,6,Delivered,5,Ahmedabad,Gujarat
+EC-500419,2025-06-24,C0395,Home & Kitchen,LED Lamp,Mobile,Organic Search,Net Banking,2,480.0,99,963.0,Yes,7,Delivered,5,Jaipur,Rajasthan
+EC-500420,2025-06-24,C0288,Books & Stationery,Novel Bestseller,Mobile,Direct,Credit Card,2,500.0,40,940.0,Yes,6,Delivered,4,Bengaluru,Karnataka
+EC-500421,2025-06-24,C0118,Beauty,Perfume,Mobile,Social Media,UPI,2,2790.0,60,5640.0,No,7,Cancelled,,Kolkata,West Bengal
+EC-500422,2025-06-25,C0053,Electronics,Wireless Earbuds,Mobile,Organic Search,UPI,4,5040.0,99,20259.0,No,7,Delivered,4,Chennai,Tamil Nadu
+EC-500423,2025-06-25,C0384,Sports,Dumbbell Set,Tablet,Email,Credit Card,3,4230.0,99,12789.0,No,4,Delivered,4,Ahmedabad,Gujarat
+EC-500424,2025-06-26,C0220,Fashion,Handbag,Mobile,Social Media,UPI,1,3660.0,99,3393.0,Yes,9,Delivered,4,Ahmedabad,Gujarat
+EC-500425,2025-06-27,C0065,Sports,Yoga Mat,Desktop,Organic Search,UPI,1,1540.0,0,1540.0,No,5,Delivered,4,Bengaluru,Karnataka
+EC-500426,2025-06-27,C0185,Books & Stationery,Planner Diary,Mobile,Paid Search,UPI,1,350.0,40,390.0,No,4,Delivered,5,Chennai,Tamil Nadu
+EC-500427,2025-06-27,C0212,Electronics,Wireless Earbuds,Mobile,Paid Search,Cash on Delivery,1,5090.0,60,4641.0,Yes,7,Delivered,4,Kolkata,West Bengal
+EC-500428,2025-06-27,C0108,Electronics,Bluetooth Speaker,Mobile,Paid Search,Credit Card,1,3550.0,0,3195.0,Yes,3,Returned,,Pune,Maharashtra
+EC-500429,2025-06-27,C0109,Electronics,Power Bank,Mobile,Organic Search,Net Banking,2,1180.0,60,2184.0,Yes,9,Delivered,4,Lucknow,Uttar Pradesh
+EC-500430,2025-06-28,C0149,Books & Stationery,Planner Diary,Desktop,Social Media,Cash on Delivery,1,410.0,99,468.0,Yes,6,Cancelled,,Jaipur,Rajasthan
+EC-500431,2025-06-28,C0276,Electronics,Wireless Earbuds,Mobile,Organic Search,Cash on Delivery,1,3530.0,40,3217.0,Yes,2,Delivered,4,Hyderabad,Telangana
+EC-500432,2025-06-30,C0191,Electronics,Smart Watch,Mobile,Social Media,UPI,1,2980.0,99,3079.0,No,4,Delivered,4,Mumbai,Maharashtra
+EC-500433,2025-06-30,C0054,Electronics,Bluetooth Speaker,Mobile,Paid Search,Credit Card,2,6770.0,0,13540.0,No,3,Returned,,Ahmedabad,Gujarat
+EC-500434,2025-06-30,C0256,Fashion,Running Shoes,Mobile,Paid Search,Credit Card,1,1930.0,0,1930.0,No,9,Returned,,Hyderabad,Telangana
+EC-500435,2025-06-30,C0071,Beauty,Hair Dryer,Desktop,Organic Search,Wallet,3,1530.0,60,4650.0,No,6,Delivered,5,Lucknow,Uttar Pradesh
+EC-500436,2025-07-02,C0128,Home & Kitchen,LED Lamp,Mobile,Social Media,Cash on Delivery,2,1790.0,40,3620.0,No,2,Delivered,5,Mumbai,Maharashtra
+EC-500437,2025-07-02,C0097,Beauty,Hair Dryer,Mobile,Organic Search,Credit Card,1,1370.0,99,1332.0,Yes,9,Delivered,4,Kolkata,West Bengal
+EC-500438,2025-07-02,C0161,Beauty,Face Serum,Desktop,Paid Search,Cash on Delivery,2,1020.0,0,2040.0,No,2,Cancelled,,Delhi,Delhi
+EC-500439,2025-07-02,C0297,Sports,Cricket Bat,Desktop,Referral,UPI,2,6410.0,40,12860.0,No,9,Delivered,3,Jaipur,Rajasthan
+EC-500440,2025-07-03,C0162,Sports,Dumbbell Set,Mobile,Organic Search,UPI,1,2730.0,40,2770.0,No,3,Delivered,2,Jaipur,Rajasthan
+EC-500441,2025-07-03,C0052,Fashion,Cotton T-Shirt,Mobile,Organic Search,Cash on Delivery,1,470.0,60,530.0,No,8,In Transit,,Bengaluru,Karnataka
+EC-500442,2025-07-05,C0158,Fashion,Handbag,Mobile,Social Media,Cash on Delivery,3,2520.0,0,7560.0,No,4,Delivered,5,Lucknow,Uttar Pradesh
+EC-500443,2025-07-05,C0224,Fashion,Denim Jacket,Mobile,Paid Search,Cash on Delivery,2,3730.0,99,7559.0,No,2,Cancelled,,Hyderabad,Telangana
+EC-500444,2025-07-06,C0214,Electronics,Power Bank,Mobile,Paid Search,Cash on Delivery,1,2800.0,60,2860.0,No,9,In Transit,,Chennai,Tamil Nadu
+EC-500445,2025-07-06,C0081,Fashion,Cotton T-Shirt,Mobile,Social Media,Credit Card,1,400.0,0,400.0,No,5,Delivered,4,Pune,Maharashtra
+EC-500446,2025-07-06,C0010,Electronics,Power Bank,Desktop,Social Media,Wallet,2,1770.0,0,3540.0,No,3,Delivered,3,Mumbai,Maharashtra
+EC-500447,2025-07-06,C0267,Books & Stationery,Planner Diary,Mobile,Organic Search,Net Banking,3,430.0,0,1161.0,Yes,4,Delivered,5,Hyderabad,Telangana
+EC-500448,2025-07-06,C0142,Electronics,Bluetooth Speaker,Mobile,Social Media,Debit Card,1,3970.0,99,4069.0,No,6,Cancelled,,Kolkata,West Bengal
+EC-500449,2025-07-07,C0335,Fashion,Running Shoes,Mobile,Referral,Cash on Delivery,2,4790.0,40,9620.0,No,4,Delivered,5,Mumbai,Maharashtra
+EC-500450,2025-07-07,C0207,Fashion,Handbag,Mobile,Social Media,Cash on Delivery,1,2670.0,0,2403.0,Yes,3,Cancelled,,Pune,Maharashtra
+EC-500451,2025-07-07,C0022,Beauty,Hair Dryer,Tablet,Direct,Credit Card,1,1440.0,0,1296.0,Yes,3,Returned,,Chennai,Tamil Nadu
+EC-500452,2025-07-08,C0053,Electronics,Smart Watch,Tablet,Organic Search,Debit Card,2,5530.0,0,11060.0,No,5,Delivered,4,Jaipur,Rajasthan
+EC-500453,2025-07-08,C0052,Fashion,Running Shoes,Mobile,Organic Search,Credit Card,3,4230.0,99,12789.0,No,7,Cancelled,,Pune,Maharashtra
+EC-500454,2025-07-08,C0233,Home & Kitchen,LED Lamp,Mobile,Direct,Cash on Delivery,1,1320.0,40,1360.0,No,6,Delivered,4,Ahmedabad,Gujarat
+EC-500455,2025-07-08,C0346,Books & Stationery,Notebook Pack,Mobile,Organic Search,UPI,2,660.0,0,1188.0,Yes,4,Cancelled,,Ahmedabad,Gujarat
+EC-500456,2025-07-09,C0277,Home & Kitchen,Air Fryer,Mobile,Paid Search,Credit Card,3,8500.0,0,25500.0,No,5,Delivered,5,Pune,Maharashtra
+EC-500457,2025-07-09,C0002,Sports,Cricket Bat,Desktop,Paid Search,Credit Card,2,6810.0,99,13719.0,No,3,Delivered,5,Mumbai,Maharashtra
+EC-500458,2025-07-09,C0361,Home & Kitchen,Air Fryer,Mobile,Email,Net Banking,2,5650.0,99,11399.0,No,5,Delivered,4,Chennai,Tamil Nadu
+EC-500459,2025-07-09,C0223,Fashion,Cotton T-Shirt,Desktop,Organic Search,Cash on Delivery,1,440.0,0,396.0,Yes,3,Delivered,3,Delhi,Delhi
+EC-500460,2025-07-09,C0080,Sports,Dumbbell Set,Mobile,Direct,Debit Card,2,3730.0,60,7520.0,No,3,Delivered,5,Delhi,Delhi
+EC-500461,2025-07-10,C0269,Electronics,Power Bank,Mobile,Organic Search,Credit Card,1,2280.0,40,2092.0,Yes,5,Delivered,4,Hyderabad,Telangana
+EC-500462,2025-07-10,C0185,Sports,Dumbbell Set,Desktop,Referral,UPI,1,3000.0,40,3040.0,No,9,Returned,,Bengaluru,Karnataka
+EC-500463,2025-07-10,C0248,Beauty,Face Serum,Mobile,Direct,Credit Card,1,2060.0,0,2060.0,No,7,Delivered,5,Pune,Maharashtra
+EC-500464,2025-07-10,C0146,Beauty,Face Serum,Desktop,Organic Search,Wallet,2,1200.0,99,2259.0,Yes,6,Delivered,4,Kolkata,West Bengal
+EC-500465,2025-07-11,C0312,Electronics,Smart Watch,Desktop,Paid Search,Debit Card,1,6980.0,60,6342.0,Yes,7,Delivered,3,Delhi,Delhi
+EC-500466,2025-07-11,C0260,Fashion,Handbag,Mobile,Organic Search,UPI,1,2670.0,0,2670.0,No,5,Delivered,4,Lucknow,Uttar Pradesh
+EC-500467,2025-07-11,C0387,Books & Stationery,Planner Diary,Mobile,Direct,Net Banking,1,410.0,99,509.0,No,5,Delivered,3,Delhi,Delhi
+EC-500468,2025-07-12,C0275,Beauty,Hair Dryer,Mobile,Paid Search,UPI,1,2950.0,99,3049.0,No,4,Delivered,3,Jaipur,Rajasthan
+EC-500469,2025-07-12,C0360,Home & Kitchen,LED Lamp,Mobile,Email,Credit Card,1,1490.0,60,1550.0,No,4,Delivered,4,Delhi,Delhi
+EC-500470,2025-07-12,C0306,Books & Stationery,Notebook Pack,Mobile,Organic Search,UPI,1,270.0,0,270.0,No,4,In Transit,,Delhi,Delhi
+EC-500471,2025-07-13,C0326,Home & Kitchen,Cookware Set,Mobile,Email,Cash on Delivery,3,5950.0,0,16065.0,Yes,2,Returned,,Lucknow,Uttar Pradesh
+EC-500472,2025-07-13,C0326,Beauty,Hair Dryer,Desktop,Organic Search,UPI,1,3200.0,60,2940.0,Yes,2,Returned,,Jaipur,Rajasthan
+EC-500473,2025-07-13,C0123,Electronics,Bluetooth Speaker,Mobile,Direct,UPI,1,6040.0,40,6080.0,No,4,Delivered,5,Hyderabad,Telangana
+EC-500474,2025-07-14,C0129,Sports,Dumbbell Set,Mobile,Email,UPI,1,3890.0,60,3950.0,No,2,Cancelled,,Chennai,Tamil Nadu
+EC-500475,2025-07-15,C0311,Fashion,Cotton T-Shirt,Mobile,Organic Search,Debit Card,2,550.0,0,1100.0,No,8,Delivered,4,Lucknow,Uttar Pradesh
+EC-500476,2025-07-15,C0337,Home & Kitchen,Air Fryer,Mobile,Social Media,UPI,2,6440.0,40,12920.0,No,6,Cancelled,,Ahmedabad,Gujarat
+EC-500477,2025-07-15,C0023,Electronics,Smart Watch,Mobile,Organic Search,Credit Card,1,5570.0,0,5570.0,No,7,Delivered,5,Ahmedabad,Gujarat
+EC-500478,2025-07-16,C0033,Fashion,Running Shoes,Desktop,Social Media,Net Banking,1,2810.0,60,2589.0,Yes,9,Delivered,5,Kolkata,West Bengal
+EC-500479,2025-07-17,C0391,Electronics,Power Bank,Mobile,Organic Search,Cash on Delivery,4,900.0,99,3699.0,No,9,Cancelled,,Delhi,Delhi
+EC-500480,2025-07-17,C0268,Home & Kitchen,Air Fryer,Desktop,Organic Search,Credit Card,1,5770.0,99,5869.0,No,9,Delivered,3,Jaipur,Rajasthan
+EC-500481,2025-07-17,C0277,Home & Kitchen,LED Lamp,Mobile,Organic Search,Cash on Delivery,1,1680.0,40,1720.0,No,3,In Transit,,Jaipur,Rajasthan
+EC-500482,2025-07-18,C0381,Books & Stationery,Novel Bestseller,Mobile,Organic Search,UPI,2,380.0,40,800.0,No,7,Delivered,5,Kolkata,West Bengal
+EC-500483,2025-07-18,C0247,Fashion,Cotton T-Shirt,Desktop,Organic Search,UPI,1,490.0,60,550.0,No,9,Delivered,5,Pune,Maharashtra
+EC-500484,2025-07-18,C0318,Beauty,Perfume,Mobile,Paid Search,UPI,2,3160.0,99,6419.0,No,7,Returned,,Ahmedabad,Gujarat
+EC-500485,2025-07-19,C0252,Fashion,Handbag,Mobile,Social Media,Net Banking,1,1080.0,40,1012.0,Yes,5,Cancelled,,Jaipur,Rajasthan
+EC-500486,2025-07-19,C0047,Electronics,Bluetooth Speaker,Mobile,Organic Search,Credit Card,1,2990.0,99,3089.0,No,9,Delivered,3,Bengaluru,Karnataka
+EC-500487,2025-07-19,C0268,Fashion,Handbag,Mobile,Direct,Debit Card,2,2550.0,60,5160.0,No,8,Delivered,4,Pune,Maharashtra
+EC-500488,2025-07-19,C0060,Fashion,Cotton T-Shirt,Mobile,Social Media,Cash on Delivery,2,510.0,60,978.0,Yes,4,Returned,,Pune,Maharashtra
+EC-500489,2025-07-19,C0151,Electronics,Bluetooth Speaker,Mobile,Organic Search,Credit Card,2,6150.0,60,11130.0,Yes,2,In Transit,,Bengaluru,Karnataka
+EC-500490,2025-07-20,C0257,Fashion,Cotton T-Shirt,Mobile,Organic Search,UPI,1,950.0,60,915.0,Yes,2,Delivered,3,Delhi,Delhi
+EC-500491,2025-07-20,C0335,Fashion,Denim Jacket,Desktop,Social Media,Debit Card,1,4210.0,0,4210.0,No,7,Delivered,5,Chennai,Tamil Nadu
+EC-500492,2025-07-21,C0315,Fashion,Running Shoes,Mobile,Paid Search,Debit Card,3,2000.0,40,6040.0,No,2,Delivered,4,Delhi,Delhi
+EC-500493,2025-07-21,C0030,Electronics,Bluetooth Speaker,Desktop,Organic Search,Credit Card,1,4600.0,60,4660.0,No,6,In Transit,,Jaipur,Rajasthan
+EC-500494,2025-07-21,C0347,Electronics,Power Bank,Mobile,Organic Search,Debit Card,1,830.0,60,890.0,No,5,Cancelled,,Chennai,Tamil Nadu
+EC-500495,2025-07-22,C0234,Home & Kitchen,LED Lamp,Desktop,Organic Search,UPI,1,1380.0,99,1479.0,No,2,Returned,,Jaipur,Rajasthan
+EC-500496,2025-07-22,C0116,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,3,4290.0,40,12910.0,No,8,Delivered,4,Bengaluru,Karnataka
+EC-500497,2025-07-23,C0051,Fashion,Denim Jacket,Desktop,Organic Search,Credit Card,1,3250.0,40,3290.0,No,9,Delivered,5,Kolkata,West Bengal
+EC-500498,2025-07-23,C0235,Electronics,Wireless Earbuds,Mobile,Email,UPI,1,5710.0,99,5809.0,No,8,Delivered,5,Bengaluru,Karnataka
+EC-500499,2025-07-23,C0051,Home & Kitchen,Cookware Set,Mobile,Social Media,Debit Card,1,5570.0,60,5630.0,No,7,Returned,,Pune,Maharashtra
+EC-500500,2025-07-24,C0167,Beauty,Hair Dryer,Mobile,Organic Search,Debit Card,1,1310.0,40,1350.0,No,4,Delivered,4,Kolkata,West Bengal
+EC-500501,2025-07-24,C0082,Electronics,Wireless Earbuds,Mobile,Direct,Net Banking,1,5690.0,60,5750.0,No,4,Returned,,Lucknow,Uttar Pradesh
+EC-500502,2025-07-25,C0284,Fashion,Denim Jacket,Mobile,Organic Search,Net Banking,1,3570.0,99,3669.0,No,7,Delivered,4,Chennai,Tamil Nadu
+EC-500503,2025-07-25,C0252,Electronics,Wireless Earbuds,Desktop,Referral,Debit Card,2,1510.0,60,2778.0,Yes,3,Delivered,5,Mumbai,Maharashtra
+EC-500504,2025-07-25,C0261,Electronics,Power Bank,Mobile,Paid Search,Credit Card,2,1910.0,0,3820.0,No,9,Delivered,5,Hyderabad,Telangana
+EC-500505,2025-07-26,C0017,Sports,Yoga Mat,Tablet,Email,UPI,1,1020.0,99,1017.0,Yes,4,Delivered,5,Bengaluru,Karnataka
+EC-500506,2025-07-27,C0014,Fashion,Cotton T-Shirt,Mobile,Organic Search,Wallet,1,470.0,40,463.0,Yes,3,Delivered,3,Bengaluru,Karnataka
+EC-500507,2025-07-28,C0321,Beauty,Hair Dryer,Mobile,Social Media,UPI,1,1980.0,0,1782.0,Yes,3,Delivered,4,Delhi,Delhi
+EC-500508,2025-07-29,C0030,Electronics,Power Bank,Mobile,Paid Search,Debit Card,1,1510.0,0,1510.0,No,7,Delivered,3,Ahmedabad,Gujarat
+EC-500509,2025-07-30,C0145,Home & Kitchen,Cookware Set,Mobile,Paid Search,UPI,2,2340.0,60,4272.0,Yes,6,Delivered,4,Hyderabad,Telangana
+EC-500510,2025-07-30,C0373,Electronics,Smart Watch,Desktop,Organic Search,Wallet,1,8320.0,40,8360.0,No,7,Delivered,5,Mumbai,Maharashtra
+EC-500511,2025-07-30,C0083,Fashion,Denim Jacket,Desktop,Paid Search,Net Banking,1,3020.0,0,3020.0,No,6,Delivered,4,Pune,Maharashtra
+EC-500512,2025-07-30,C0335,Fashion,Handbag,Mobile,Paid Search,Credit Card,1,2880.0,60,2940.0,No,7,Delivered,5,Delhi,Delhi
+EC-500513,2025-07-31,C0163,Fashion,Handbag,Mobile,Paid Search,UPI,1,2550.0,60,2610.0,No,8,Delivered,4,Jaipur,Rajasthan
+EC-500514,2025-07-31,C0206,Sports,Dumbbell Set,Mobile,Direct,UPI,4,1510.0,40,6080.0,No,9,Delivered,4,Kolkata,West Bengal
+EC-500515,2025-08-01,C0156,Sports,Yoga Mat,Mobile,Paid Search,Credit Card,2,1460.0,99,2727.0,Yes,3,Delivered,5,Delhi,Delhi
+EC-500516,2025-08-02,C0132,Sports,Cricket Bat,Mobile,Paid Search,Cash on Delivery,1,3280.0,99,3379.0,No,3,Delivered,4,Lucknow,Uttar Pradesh
+EC-500517,2025-08-02,C0313,Home & Kitchen,Cookware Set,Mobile,Organic Search,Credit Card,1,4180.0,60,3822.0,Yes,9,Delivered,2,Mumbai,Maharashtra
+EC-500518,2025-08-02,C0013,Beauty,Face Serum,Tablet,Email,UPI,1,1300.0,99,1399.0,No,3,Delivered,5,Lucknow,Uttar Pradesh
+EC-500519,2025-08-03,C0104,Home & Kitchen,Air Fryer,Mobile,Organic Search,Debit Card,4,5550.0,60,22260.0,No,7,Delivered,5,Kolkata,West Bengal
+EC-500520,2025-08-04,C0185,Beauty,Perfume,Mobile,Referral,Wallet,1,780.0,99,879.0,No,5,Delivered,5,Delhi,Delhi
+EC-500521,2025-08-04,C0261,Fashion,Denim Jacket,Desktop,Direct,Credit Card,1,2710.0,60,2770.0,No,3,Delivered,4,Pune,Maharashtra
+EC-500522,2025-08-04,C0383,Fashion,Running Shoes,Mobile,Social Media,Cash on Delivery,1,5580.0,60,5082.0,Yes,5,Delivered,4,Mumbai,Maharashtra
+EC-500523,2025-08-05,C0203,Beauty,Face Serum,Mobile,Social Media,Credit Card,3,1080.0,40,3280.0,No,7,Cancelled,,Jaipur,Rajasthan
+EC-500524,2025-08-06,C0386,Fashion,Running Shoes,Mobile,Direct,UPI,1,2260.0,0,2034.0,Yes,3,Delivered,3,Pune,Maharashtra
+EC-500525,2025-08-06,C0018,Sports,Cricket Bat,Mobile,Referral,Debit Card,1,5810.0,99,5328.0,Yes,6,Delivered,2,Kolkata,West Bengal
+EC-500526,2025-08-07,C0019,Electronics,Bluetooth Speaker,Desktop,Organic Search,UPI,1,5120.0,99,4707.0,Yes,3,Delivered,4,Kolkata,West Bengal
+EC-500527,2025-08-07,C0189,Sports,Yoga Mat,Mobile,Direct,Debit Card,1,500.0,99,599.0,No,4,Returned,,Lucknow,Uttar Pradesh
+EC-500528,2025-08-07,C0070,Fashion,Denim Jacket,Desktop,Paid Search,Cash on Delivery,2,4080.0,60,7404.0,Yes,9,Delivered,3,Jaipur,Rajasthan
+EC-500529,2025-08-08,C0153,Fashion,Handbag,Tablet,Paid Search,UPI,2,3510.0,99,7119.0,No,8,Delivered,4,Lucknow,Uttar Pradesh
+EC-500530,2025-08-08,C0137,Books & Stationery,Novel Bestseller,Desktop,Email,Cash on Delivery,1,390.0,99,450.0,Yes,4,Cancelled,,Pune,Maharashtra
+EC-500531,2025-08-09,C0026,Sports,Yoga Mat,Mobile,Social Media,Credit Card,2,1610.0,99,2997.0,Yes,2,Delivered,3,Jaipur,Rajasthan
+EC-500532,2025-08-09,C0328,Electronics,Bluetooth Speaker,Mobile,Email,Credit Card,1,3890.0,40,3541.0,Yes,7,Delivered,4,Ahmedabad,Gujarat
+EC-500533,2025-08-09,C0282,Home & Kitchen,Air Fryer,Mobile,Organic Search,UPI,4,8150.0,60,32660.0,No,5,Delivered,3,Pune,Maharashtra
+EC-500534,2025-08-09,C0323,Beauty,Hair Dryer,Mobile,Paid Search,Wallet,1,3010.0,0,2709.0,Yes,3,Delivered,4,Mumbai,Maharashtra
+EC-500535,2025-08-09,C0039,Electronics,Bluetooth Speaker,Mobile,Organic Search,Cash on Delivery,3,6470.0,0,19410.0,No,6,Delivered,4,Ahmedabad,Gujarat
+EC-500536,2025-08-09,C0254,Fashion,Running Shoes,Mobile,Organic Search,UPI,2,3840.0,0,7680.0,No,6,Delivered,5,Pune,Maharashtra
+EC-500537,2025-08-10,C0005,Fashion,Denim Jacket,Mobile,Organic Search,UPI,1,2130.0,0,2130.0,No,3,Delivered,3,Chennai,Tamil Nadu
+EC-500538,2025-08-10,C0172,Electronics,Smart Watch,Mobile,Organic Search,UPI,1,6950.0,60,7010.0,No,6,Delivered,5,Pune,Maharashtra
+EC-500539,2025-08-10,C0095,Electronics,Smart Watch,Desktop,Paid Search,Cash on Delivery,2,7880.0,40,14224.0,Yes,5,Delivered,4,Kolkata,West Bengal
+EC-500540,2025-08-11,C0129,Fashion,Denim Jacket,Mobile,Organic Search,UPI,1,1640.0,40,1680.0,No,2,Delivered,4,Ahmedabad,Gujarat
+EC-500541,2025-08-11,C0009,Fashion,Cotton T-Shirt,Desktop,Social Media,Net Banking,2,420.0,40,880.0,No,7,Delivered,5,Ahmedabad,Gujarat
+EC-500542,2025-08-11,C0325,Beauty,Hair Dryer,Mobile,Email,UPI,1,1950.0,60,1815.0,Yes,7,Returned,,Mumbai,Maharashtra
+EC-500543,2025-08-12,C0007,Electronics,Power Bank,Desktop,Paid Search,Credit Card,3,2910.0,60,7917.0,Yes,2,Returned,,Ahmedabad,Gujarat
+EC-500544,2025-08-13,C0378,Electronics,Bluetooth Speaker,Mobile,Email,Debit Card,1,6870.0,60,6930.0,No,7,Delivered,4,Mumbai,Maharashtra
+EC-500545,2025-08-13,C0364,Fashion,Denim Jacket,Mobile,Social Media,Credit Card,1,2200.0,40,2020.0,Yes,4,Delivered,5,Ahmedabad,Gujarat
+EC-500546,2025-08-13,C0306,Home & Kitchen,Air Fryer,Desktop,Social Media,Debit Card,2,5130.0,40,10300.0,No,5,Cancelled,,Mumbai,Maharashtra
+EC-500547,2025-08-13,C0137,Electronics,Wireless Earbuds,Desktop,Email,Wallet,2,1780.0,0,3560.0,No,9,Returned,,Kolkata,West Bengal
+EC-500548,2025-08-13,C0260,Fashion,Denim Jacket,Desktop,Email,UPI,1,4100.0,99,3789.0,Yes,3,In Transit,,Delhi,Delhi
+EC-500549,2025-08-13,C0160,Electronics,Wireless Earbuds,Mobile,Social Media,Credit Card,2,5300.0,40,10640.0,No,2,Delivered,5,Delhi,Delhi
+EC-500550,2025-08-15,C0343,Sports,Cricket Bat,Mobile,Organic Search,Debit Card,2,6360.0,99,12819.0,No,6,Delivered,5,Jaipur,Rajasthan
+EC-500551,2025-08-16,C0025,Electronics,Wireless Earbuds,Mobile,Organic Search,UPI,3,3890.0,40,11710.0,No,6,In Transit,,Pune,Maharashtra
+EC-500552,2025-08-16,C0153,Sports,Dumbbell Set,Mobile,Paid Search,Cash on Delivery,2,4420.0,40,8880.0,No,3,Cancelled,,Kolkata,West Bengal
+EC-500553,2025-08-16,C0037,Fashion,Running Shoes,Mobile,Direct,UPI,1,2350.0,0,2115.0,Yes,4,Delivered,4,Hyderabad,Telangana
+EC-500554,2025-08-16,C0116,Sports,Dumbbell Set,Mobile,Direct,UPI,2,3230.0,0,6460.0,No,4,Delivered,2,Hyderabad,Telangana
+EC-500555,2025-08-16,C0284,Electronics,Power Bank,Desktop,Social Media,Credit Card,1,1390.0,99,1489.0,No,2,Delivered,5,Delhi,Delhi
+EC-500556,2025-08-17,C0379,Electronics,Wireless Earbuds,Desktop,Organic Search,Credit Card,3,1760.0,0,5280.0,No,7,Delivered,3,Hyderabad,Telangana
+EC-500557,2025-08-18,C0394,Fashion,Denim Jacket,Mobile,Direct,Debit Card,2,2250.0,0,4500.0,No,4,Delivered,3,Jaipur,Rajasthan
+EC-500558,2025-08-18,C0043,Electronics,Smart Watch,Mobile,Referral,UPI,1,10800.0,40,10840.0,No,5,Delivered,5,Bengaluru,Karnataka
+EC-500559,2025-08-19,C0288,Home & Kitchen,LED Lamp,Mobile,Social Media,UPI,1,1660.0,40,1700.0,No,8,Delivered,4,Mumbai,Maharashtra
+EC-500560,2025-08-19,C0119,Sports,Yoga Mat,Mobile,Paid Search,UPI,1,1280.0,60,1340.0,No,9,Delivered,5,Mumbai,Maharashtra
+EC-500561,2025-08-19,C0335,Sports,Cricket Bat,Desktop,Organic Search,Wallet,1,6990.0,99,7089.0,No,8,Cancelled,,Ahmedabad,Gujarat
+EC-500562,2025-08-19,C0319,Books & Stationery,Notebook Pack,Mobile,Social Media,Cash on Delivery,2,390.0,0,780.0,No,6,Delivered,4,Bengaluru,Karnataka
+EC-500563,2025-08-19,C0018,Sports,Yoga Mat,Mobile,Organic Search,UPI,1,790.0,40,830.0,No,3,Delivered,4,Mumbai,Maharashtra
+EC-500564,2025-08-19,C0002,Electronics,Power Bank,Mobile,Social Media,Debit Card,1,1610.0,99,1709.0,No,5,Delivered,4,Bengaluru,Karnataka
+EC-500565,2025-08-20,C0211,Sports,Cricket Bat,Mobile,Referral,Credit Card,3,3760.0,60,11340.0,No,5,Delivered,4,Jaipur,Rajasthan
+EC-500566,2025-08-20,C0108,Fashion,Denim Jacket,Mobile,Organic Search,Cash on Delivery,2,3470.0,0,6246.0,Yes,7,Delivered,4,Pune,Maharashtra
+EC-500567,2025-08-20,C0041,Sports,Yoga Mat,Mobile,Organic Search,Credit Card,1,1690.0,99,1789.0,No,3,Delivered,5,Bengaluru,Karnataka
+EC-500568,2025-08-21,C0277,Electronics,Power Bank,Mobile,Organic Search,UPI,3,1770.0,40,5350.0,No,5,Delivered,4,Hyderabad,Telangana
+EC-500569,2025-08-21,C0276,Electronics,Smart Watch,Desktop,Paid Search,Credit Card,1,6620.0,0,6620.0,No,2,Delivered,4,Chennai,Tamil Nadu
+EC-500570,2025-08-21,C0319,Electronics,Bluetooth Speaker,Mobile,Referral,Cash on Delivery,1,6620.0,0,6620.0,No,5,Returned,,Hyderabad,Telangana
+EC-500571,2025-08-21,C0103,Fashion,Denim Jacket,Mobile,Social Media,UPI,3,1940.0,40,5860.0,No,7,Delivered,5,Bengaluru,Karnataka
+EC-500572,2025-08-22,C0182,Fashion,Cotton T-Shirt,Desktop,Social Media,Credit Card,1,470.0,99,569.0,No,2,Delivered,2,Kolkata,West Bengal
+EC-500573,2025-08-23,C0365,Electronics,Wireless Earbuds,Desktop,Social Media,Cash on Delivery,1,5860.0,0,5274.0,Yes,9,In Transit,,Hyderabad,Telangana
+EC-500574,2025-08-23,C0119,Electronics,Wireless Earbuds,Mobile,Organic Search,Debit Card,1,5340.0,99,5439.0,No,4,Delivered,4,Kolkata,West Bengal
+EC-500575,2025-08-24,C0367,Electronics,Power Bank,Mobile,Paid Search,UPI,1,1860.0,60,1734.0,Yes,7,Cancelled,,Pune,Maharashtra
+EC-500576,2025-08-24,C0099,Beauty,Face Serum,Desktop,Direct,UPI,1,820.0,99,919.0,No,5,Returned,,Hyderabad,Telangana
+EC-500577,2025-08-24,C0259,Electronics,Bluetooth Speaker,Mobile,Direct,Cash on Delivery,4,2940.0,0,11760.0,No,3,Delivered,5,Bengaluru,Karnataka
+EC-500578,2025-08-24,C0149,Electronics,Smart Watch,Mobile,Organic Search,Debit Card,1,6280.0,99,6379.0,No,4,Delivered,1,Pune,Maharashtra
+EC-500579,2025-08-24,C0103,Home & Kitchen,LED Lamp,Tablet,Organic Search,Credit Card,3,720.0,99,2259.0,No,6,Delivered,5,Chennai,Tamil Nadu
+EC-500580,2025-08-25,C0383,Sports,Cricket Bat,Mobile,Organic Search,Cash on Delivery,1,3390.0,40,3430.0,No,3,Returned,,Hyderabad,Telangana
+EC-500581,2025-08-25,C0142,Sports,Dumbbell Set,Mobile,Social Media,Wallet,1,1330.0,60,1390.0,No,8,Delivered,5,Lucknow,Uttar Pradesh
+EC-500582,2025-08-26,C0066,Sports,Yoga Mat,Desktop,Social Media,UPI,1,940.0,99,1039.0,No,9,Delivered,4,Jaipur,Rajasthan
+EC-500583,2025-08-26,C0286,Sports,Yoga Mat,Desktop,Email,Credit Card,1,580.0,99,679.0,No,6,Delivered,4,Jaipur,Rajasthan
+EC-500584,2025-08-26,C0168,Sports,Dumbbell Set,Mobile,Organic Search,UPI,1,1730.0,40,1770.0,No,4,Delivered,5,Bengaluru,Karnataka
+EC-500585,2025-08-27,C0186,Sports,Yoga Mat,Desktop,Social Media,UPI,2,1330.0,99,2759.0,No,7,Delivered,3,Mumbai,Maharashtra
+EC-500586,2025-08-27,C0121,Fashion,Cotton T-Shirt,Mobile,Organic Search,Credit Card,1,780.0,0,702.0,Yes,3,Delivered,4,Hyderabad,Telangana
+EC-500587,2025-08-28,C0324,Fashion,Handbag,Desktop,Referral,Debit Card,1,1240.0,60,1176.0,Yes,2,Delivered,5,Chennai,Tamil Nadu
+EC-500588,2025-08-28,C0250,Books & Stationery,Notebook Pack,Mobile,Organic Search,UPI,1,430.0,40,470.0,No,9,Delivered,3,Hyderabad,Telangana
+EC-500589,2025-08-28,C0324,Home & Kitchen,Cookware Set,Mobile,Direct,UPI,4,2040.0,0,8160.0,No,7,Delivered,4,Chennai,Tamil Nadu
+EC-500590,2025-08-28,C0216,Fashion,Handbag,Mobile,Email,UPI,2,3030.0,99,6159.0,No,2,In Transit,,Chennai,Tamil Nadu
+EC-500591,2025-08-29,C0357,Electronics,Wireless Earbuds,Desktop,Paid Search,Wallet,2,4870.0,0,8766.0,Yes,4,Delivered,4,Pune,Maharashtra
+EC-500592,2025-08-29,C0172,Beauty,Face Serum,Mobile,Direct,Credit Card,3,1220.0,99,3393.0,Yes,6,Delivered,4,Pune,Maharashtra
+EC-500593,2025-08-29,C0242,Sports,Cricket Bat,Tablet,Referral,Cash on Delivery,2,2390.0,40,4342.0,Yes,4,Delivered,5,Delhi,Delhi
+EC-500594,2025-08-29,C0096,Home & Kitchen,LED Lamp,Mobile,Organic Search,Cash on Delivery,1,550.0,60,610.0,No,3,Returned,,Mumbai,Maharashtra
+EC-500595,2025-08-29,C0093,Electronics,Smart Watch,Desktop,Organic Search,Cash on Delivery,1,2680.0,60,2472.0,Yes,9,Delivered,4,Lucknow,Uttar Pradesh
+EC-500596,2025-08-29,C0044,Books & Stationery,Novel Bestseller,Mobile,Social Media,UPI,1,500.0,99,599.0,No,3,Delivered,4,Ahmedabad,Gujarat
+EC-500597,2025-08-29,C0319,Beauty,Hair Dryer,Desktop,Email,Cash on Delivery,1,1470.0,40,1510.0,No,2,Delivered,3,Ahmedabad,Gujarat
+EC-500598,2025-08-30,C0065,Electronics,Bluetooth Speaker,Mobile,Direct,UPI,3,2630.0,40,7141.0,Yes,8,Delivered,4,Chennai,Tamil Nadu
+EC-500599,2025-08-30,C0243,Fashion,Denim Jacket,Mobile,Email,UPI,1,2100.0,40,2140.0,No,5,Returned,,Hyderabad,Telangana
+EC-500600,2025-08-30,C0137,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,4,5700.0,40,20560.0,Yes,6,Delivered,4,Delhi,Delhi
+EC-500601,2025-08-31,C0077,Fashion,Denim Jacket,Mobile,Social Media,Debit Card,1,2780.0,60,2840.0,No,2,Delivered,2,Delhi,Delhi
+EC-500602,2025-08-31,C0356,Fashion,Handbag,Tablet,Paid Search,UPI,1,3430.0,99,3186.0,Yes,7,In Transit,,Kolkata,West Bengal
+EC-500603,2025-08-31,C0216,Books & Stationery,Notebook Pack,Mobile,Organic Search,UPI,3,590.0,40,1810.0,No,8,Delivered,4,Lucknow,Uttar Pradesh
+EC-500604,2025-08-31,C0194,Sports,Dumbbell Set,Mobile,Direct,Net Banking,1,1520.0,99,1619.0,No,4,Delivered,2,Hyderabad,Telangana
+EC-500605,2025-08-31,C0353,Home & Kitchen,LED Lamp,Mobile,Direct,Debit Card,1,480.0,60,540.0,No,4,Returned,,Mumbai,Maharashtra
+EC-500606,2025-09-01,C0297,Sports,Yoga Mat,Mobile,Social Media,Cash on Delivery,1,1680.0,40,1552.0,Yes,3,Cancelled,,Ahmedabad,Gujarat
+EC-500607,2025-09-01,C0254,Books & Stationery,Planner Diary,Desktop,Social Media,Debit Card,2,350.0,40,670.0,Yes,7,Delivered,5,Jaipur,Rajasthan
+EC-500608,2025-09-01,C0093,Fashion,Denim Jacket,Desktop,Organic Search,Wallet,2,3850.0,60,7760.0,No,8,In Transit,,Lucknow,Uttar Pradesh
+EC-500609,2025-09-02,C0349,Electronics,Wireless Earbuds,Tablet,Paid Search,UPI,1,1720.0,40,1588.0,Yes,5,In Transit,,Ahmedabad,Gujarat
+EC-500610,2025-09-02,C0297,Sports,Dumbbell Set,Desktop,Paid Search,UPI,2,1240.0,40,2520.0,No,4,Delivered,5,Bengaluru,Karnataka
+EC-500611,2025-09-03,C0082,Fashion,Running Shoes,Mobile,Social Media,Cash on Delivery,1,3810.0,99,3909.0,No,9,Delivered,4,Kolkata,West Bengal
+EC-500612,2025-09-04,C0241,Electronics,Wireless Earbuds,Mobile,Social Media,Debit Card,1,4590.0,40,4171.0,Yes,3,Delivered,4,Jaipur,Rajasthan
+EC-500613,2025-09-04,C0393,Home & Kitchen,Air Fryer,Mobile,Organic Search,Debit Card,2,8610.0,99,15597.0,Yes,8,Delivered,5,Delhi,Delhi
+EC-500614,2025-09-05,C0105,Sports,Dumbbell Set,Desktop,Social Media,Debit Card,1,2430.0,60,2247.0,Yes,6,Delivered,4,Bengaluru,Karnataka
+EC-500615,2025-09-05,C0005,Sports,Cricket Bat,Mobile,Organic Search,Cash on Delivery,1,2990.0,40,3030.0,No,7,Returned,,Kolkata,West Bengal
+EC-500616,2025-09-05,C0357,Electronics,Bluetooth Speaker,Mobile,Organic Search,Net Banking,2,3810.0,40,7660.0,No,5,Delivered,4,Hyderabad,Telangana
+EC-500617,2025-09-06,C0217,Beauty,Perfume,Mobile,Social Media,UPI,1,2680.0,40,2720.0,No,4,Delivered,4,Kolkata,West Bengal
+EC-500618,2025-09-06,C0302,Fashion,Cotton T-Shirt,Desktop,Organic Search,Cash on Delivery,1,410.0,0,369.0,Yes,6,In Transit,,Mumbai,Maharashtra
+EC-500619,2025-09-07,C0153,Home & Kitchen,Air Fryer,Mobile,Email,UPI,1,7120.0,0,7120.0,No,8,Delivered,5,Mumbai,Maharashtra
+EC-500620,2025-09-07,C0344,Electronics,Power Bank,Mobile,Social Media,Credit Card,1,1290.0,99,1389.0,No,7,Delivered,5,Mumbai,Maharashtra
+EC-500621,2025-09-07,C0121,Home & Kitchen,Air Fryer,Mobile,Paid Search,Cash on Delivery,3,7220.0,0,21660.0,No,2,Delivered,4,Chennai,Tamil Nadu
+EC-500622,2025-09-07,C0121,Electronics,Power Bank,Mobile,Paid Search,Debit Card,1,2140.0,0,1926.0,Yes,2,Delivered,4,Lucknow,Uttar Pradesh
+EC-500623,2025-09-08,C0064,Electronics,Bluetooth Speaker,Desktop,Social Media,Credit Card,1,5470.0,60,5530.0,No,7,In Transit,,Chennai,Tamil Nadu
+EC-500624,2025-09-08,C0268,Fashion,Denim Jacket,Mobile,Email,UPI,1,3430.0,0,3430.0,No,5,Delivered,2,Chennai,Tamil Nadu
+EC-500625,2025-09-08,C0328,Books & Stationery,Novel Bestseller,Desktop,Paid Search,Debit Card,2,570.0,40,1180.0,No,4,In Transit,,Pune,Maharashtra
+EC-500626,2025-09-10,C0166,Sports,Dumbbell Set,Mobile,Paid Search,UPI,4,1760.0,0,7040.0,No,3,Returned,,Ahmedabad,Gujarat
+EC-500627,2025-09-11,C0203,Books & Stationery,Novel Bestseller,Mobile,Direct,UPI,1,600.0,40,640.0,No,9,Delivered,3,Bengaluru,Karnataka
+EC-500628,2025-09-11,C0334,Beauty,Face Serum,Mobile,Social Media,Debit Card,1,1730.0,99,1656.0,Yes,7,Delivered,4,Kolkata,West Bengal
+EC-500629,2025-09-11,C0277,Fashion,Cotton T-Shirt,Tablet,Organic Search,Cash on Delivery,1,790.0,60,850.0,No,8,Delivered,4,Ahmedabad,Gujarat
+EC-500630,2025-09-11,C0058,Electronics,Wireless Earbuds,Mobile,Organic Search,Credit Card,3,3700.0,99,11199.0,No,9,Delivered,3,Jaipur,Rajasthan
+EC-500631,2025-09-11,C0127,Fashion,Cotton T-Shirt,Desktop,Paid Search,Credit Card,3,610.0,60,1890.0,No,8,Delivered,4,Chennai,Tamil Nadu
+EC-500632,2025-09-12,C0025,Fashion,Denim Jacket,Mobile,Organic Search,UPI,1,3800.0,40,3840.0,No,2,Delivered,4,Mumbai,Maharashtra
+EC-500633,2025-09-12,C0383,Fashion,Denim Jacket,Desktop,Organic Search,Debit Card,2,3230.0,0,6460.0,No,4,Delivered,3,Delhi,Delhi
+EC-500634,2025-09-12,C0303,Home & Kitchen,LED Lamp,Mobile,Paid Search,Debit Card,1,1110.0,0,1110.0,No,2,In Transit,,Mumbai,Maharashtra
+EC-500635,2025-09-12,C0324,Electronics,Wireless Earbuds,Desktop,Referral,UPI,4,4190.0,40,16800.0,No,2,Delivered,4,Chennai,Tamil Nadu
+EC-500636,2025-09-13,C0199,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,1,3610.0,40,3289.0,Yes,8,Delivered,3,Kolkata,West Bengal
+EC-500637,2025-09-13,C0235,Beauty,Hair Dryer,Mobile,Social Media,Cash on Delivery,4,1880.0,0,7520.0,No,2,Delivered,5,Bengaluru,Karnataka
+EC-500638,2025-09-13,C0140,Sports,Yoga Mat,Mobile,Social Media,UPI,1,1440.0,0,1296.0,Yes,7,In Transit,,Chennai,Tamil Nadu
+EC-500639,2025-09-14,C0220,Home & Kitchen,LED Lamp,Mobile,Organic Search,UPI,2,1140.0,40,2320.0,No,7,Cancelled,,Jaipur,Rajasthan
+EC-500640,2025-09-14,C0244,Home & Kitchen,LED Lamp,Mobile,Social Media,UPI,2,720.0,60,1500.0,No,4,Delivered,3,Bengaluru,Karnataka
+EC-500641,2025-09-14,C0370,Electronics,Wireless Earbuds,Tablet,Email,UPI,1,5750.0,60,5235.0,Yes,3,Delivered,3,Lucknow,Uttar Pradesh
+EC-500642,2025-09-15,C0383,Fashion,Denim Jacket,Mobile,Social Media,UPI,1,2880.0,99,2979.0,No,8,Delivered,3,Ahmedabad,Gujarat
+EC-500643,2025-09-15,C0392,Fashion,Running Shoes,Tablet,Social Media,Net Banking,2,6150.0,60,11130.0,Yes,6,Delivered,5,Mumbai,Maharashtra
+EC-500644,2025-09-15,C0172,Electronics,Wireless Earbuds,Desktop,Social Media,Wallet,1,3220.0,40,3260.0,No,4,Delivered,3,Lucknow,Uttar Pradesh
+EC-500645,2025-09-15,C0288,Sports,Cricket Bat,Tablet,Social Media,Credit Card,1,2220.0,0,1998.0,Yes,9,Delivered,4,Pune,Maharashtra
+EC-500646,2025-09-15,C0157,Electronics,Bluetooth Speaker,Mobile,Paid Search,UPI,3,5240.0,0,15720.0,No,4,Cancelled,,Ahmedabad,Gujarat
+EC-500647,2025-09-16,C0309,Sports,Dumbbell Set,Mobile,Social Media,Cash on Delivery,1,1320.0,60,1248.0,Yes,2,Delivered,3,Chennai,Tamil Nadu
+EC-500648,2025-09-16,C0315,Electronics,Smart Watch,Tablet,Social Media,UPI,1,11430.0,60,10347.0,Yes,6,Delivered,3,Kolkata,West Bengal
+EC-500649,2025-09-16,C0061,Fashion,Denim Jacket,Mobile,Direct,Cash on Delivery,2,3590.0,40,7220.0,No,9,Delivered,4,Hyderabad,Telangana
+EC-500650,2025-09-16,C0073,Fashion,Cotton T-Shirt,Mobile,Email,Cash on Delivery,1,510.0,60,519.0,Yes,6,Returned,,Delhi,Delhi
+EC-500651,2025-09-16,C0363,Electronics,Bluetooth Speaker,Mobile,Email,Cash on Delivery,1,1490.0,99,1589.0,No,8,Delivered,4,Ahmedabad,Gujarat
+EC-500652,2025-09-16,C0226,Sports,Dumbbell Set,Desktop,Organic Search,Net Banking,1,2940.0,99,3039.0,No,2,Delivered,4,Lucknow,Uttar Pradesh
+EC-500653,2025-09-17,C0354,Electronics,Wireless Earbuds,Desktop,Organic Search,UPI,1,3360.0,60,3420.0,No,9,Delivered,4,Ahmedabad,Gujarat
+EC-500654,2025-09-17,C0331,Electronics,Bluetooth Speaker,Desktop,Social Media,Net Banking,1,4060.0,40,4100.0,No,4,Delivered,3,Pune,Maharashtra
+EC-500655,2025-09-18,C0240,Fashion,Denim Jacket,Mobile,Direct,UPI,3,4200.0,99,11439.0,Yes,2,Delivered,5,Ahmedabad,Gujarat
+EC-500656,2025-09-18,C0045,Electronics,Bluetooth Speaker,Desktop,Organic Search,Debit Card,2,6750.0,99,13599.0,No,4,Delivered,2,Mumbai,Maharashtra
+EC-500657,2025-09-18,C0037,Beauty,Perfume,Mobile,Email,UPI,2,3210.0,99,5877.0,Yes,4,Delivered,4,Jaipur,Rajasthan
+EC-500658,2025-09-18,C0164,Sports,Yoga Mat,Mobile,Paid Search,Credit Card,2,1450.0,99,2999.0,No,2,Cancelled,,Mumbai,Maharashtra
+EC-500659,2025-09-18,C0007,Sports,Yoga Mat,Mobile,Paid Search,UPI,1,1550.0,60,1455.0,Yes,4,Delivered,4,Bengaluru,Karnataka
+EC-500660,2025-09-18,C0033,Electronics,Wireless Earbuds,Mobile,Paid Search,UPI,4,3170.0,40,12720.0,No,5,Delivered,4,Kolkata,West Bengal
+EC-500661,2025-09-19,C0192,Beauty,Face Serum,Mobile,Paid Search,Credit Card,2,1280.0,0,2560.0,No,7,Delivered,2,Hyderabad,Telangana
+EC-500662,2025-09-19,C0142,Home & Kitchen,Air Fryer,Mobile,Organic Search,Cash on Delivery,3,4180.0,99,11385.0,Yes,6,Delivered,5,Chennai,Tamil Nadu
+EC-500663,2025-09-19,C0190,Electronics,Bluetooth Speaker,Mobile,Organic Search,Net Banking,3,4450.0,60,12075.0,Yes,5,Delivered,2,Jaipur,Rajasthan
+EC-500664,2025-09-20,C0154,Beauty,Perfume,Mobile,Organic Search,Cash on Delivery,2,3250.0,99,5949.0,Yes,9,Delivered,5,Jaipur,Rajasthan
+EC-500665,2025-09-21,C0198,Fashion,Running Shoes,Desktop,Direct,Credit Card,1,2300.0,40,2110.0,Yes,2,Delivered,3,Delhi,Delhi
+EC-500666,2025-09-21,C0346,Sports,Cricket Bat,Mobile,Social Media,Cash on Delivery,1,4960.0,40,4504.0,Yes,3,Delivered,5,Delhi,Delhi
+EC-500667,2025-09-21,C0318,Fashion,Running Shoes,Mobile,Social Media,Wallet,1,6080.0,99,5571.0,Yes,4,Returned,,Kolkata,West Bengal
+EC-500668,2025-09-21,C0245,Home & Kitchen,Air Fryer,Desktop,Paid Search,Credit Card,1,4700.0,99,4799.0,No,3,Delivered,3,Jaipur,Rajasthan
+EC-500669,2025-09-22,C0311,Fashion,Cotton T-Shirt,Mobile,Paid Search,Cash on Delivery,1,510.0,0,510.0,No,7,Delivered,4,Jaipur,Rajasthan
+EC-500670,2025-09-22,C0023,Books & Stationery,Novel Bestseller,Mobile,Direct,UPI,1,260.0,99,359.0,No,8,Delivered,4,Hyderabad,Telangana
+EC-500671,2025-09-23,C0207,Beauty,Face Serum,Mobile,Direct,UPI,1,1920.0,40,1960.0,No,9,Cancelled,,Ahmedabad,Gujarat
+EC-500672,2025-09-23,C0120,Fashion,Running Shoes,Mobile,Organic Search,UPI,1,3000.0,0,3000.0,No,3,Delivered,4,Kolkata,West Bengal
+EC-500673,2025-09-24,C0325,Electronics,Smart Watch,Desktop,Email,Credit Card,1,14340.0,0,12906.0,Yes,6,Returned,,Pune,Maharashtra
+EC-500674,2025-09-26,C0080,Home & Kitchen,Air Fryer,Mobile,Paid Search,Net Banking,2,6220.0,0,12440.0,No,7,Delivered,5,Jaipur,Rajasthan
+EC-500675,2025-09-26,C0247,Home & Kitchen,Cookware Set,Mobile,Organic Search,UPI,2,2650.0,0,4770.0,Yes,4,Delivered,5,Mumbai,Maharashtra
+EC-500676,2025-09-26,C0272,Beauty,Perfume,Mobile,Organic Search,Wallet,4,1180.0,0,4720.0,No,6,Delivered,3,Kolkata,West Bengal
+EC-500677,2025-09-27,C0116,Home & Kitchen,Cookware Set,Mobile,Paid Search,Credit Card,2,5070.0,99,10239.0,No,6,Delivered,3,Hyderabad,Telangana
+EC-500678,2025-09-27,C0168,Fashion,Running Shoes,Mobile,Email,Net Banking,1,2440.0,0,2440.0,No,5,Delivered,4,Lucknow,Uttar Pradesh
+EC-500679,2025-09-29,C0391,Electronics,Wireless Earbuds,Mobile,Direct,Net Banking,1,2960.0,60,2724.0,Yes,8,Delivered,4,Chennai,Tamil Nadu
+EC-500680,2025-09-29,C0106,Electronics,Power Bank,Desktop,Social Media,UPI,1,1150.0,40,1190.0,No,4,Delivered,5,Mumbai,Maharashtra
+EC-500681,2025-09-30,C0207,Home & Kitchen,Air Fryer,Mobile,Social Media,Credit Card,1,4890.0,60,4950.0,No,9,Delivered,4,Pune,Maharashtra
+EC-500682,2025-09-30,C0236,Fashion,Cotton T-Shirt,Desktop,Direct,Cash on Delivery,3,920.0,40,2800.0,No,6,Delivered,4,Hyderabad,Telangana
+EC-500683,2025-09-30,C0204,Electronics,Wireless Earbuds,Mobile,Paid Search,UPI,1,3280.0,0,3280.0,No,3,Delivered,4,Pune,Maharashtra
+EC-500684,2025-10-02,C0065,Fashion,Running Shoes,Mobile,Referral,Credit Card,1,3550.0,40,3590.0,No,3,Cancelled,,Bengaluru,Karnataka
+EC-500685,2025-10-02,C0200,Electronics,Bluetooth Speaker,Mobile,Email,UPI,2,5950.0,99,10809.0,Yes,3,Delivered,4,Hyderabad,Telangana
+EC-500686,2025-10-02,C0107,Books & Stationery,Planner Diary,Mobile,Email,Cash on Delivery,1,580.0,60,640.0,No,5,Delivered,5,Ahmedabad,Gujarat
+EC-500687,2025-10-02,C0065,Home & Kitchen,Cookware Set,Mobile,Paid Search,UPI,1,1970.0,60,1833.0,Yes,2,Delivered,4,Hyderabad,Telangana
+EC-500688,2025-10-03,C0082,Home & Kitchen,Cookware Set,Mobile,Direct,UPI,1,3160.0,99,2943.0,Yes,2,Delivered,3,Chennai,Tamil Nadu
+EC-500689,2025-10-03,C0095,Fashion,Handbag,Mobile,Email,Wallet,2,2970.0,40,5386.0,Yes,4,Delivered,4,Ahmedabad,Gujarat
+EC-500690,2025-10-04,C0105,Electronics,Power Bank,Desktop,Paid Search,Debit Card,1,2970.0,40,3010.0,No,9,Delivered,3,Ahmedabad,Gujarat
+EC-500691,2025-10-04,C0083,Electronics,Power Bank,Mobile,Direct,Debit Card,2,2360.0,0,4720.0,No,4,Returned,,Delhi,Delhi
+EC-500692,2025-10-04,C0072,Electronics,Wireless Earbuds,Mobile,Organic Search,Cash on Delivery,2,2130.0,0,3834.0,Yes,9,Delivered,4,Mumbai,Maharashtra
+EC-500693,2025-10-05,C0067,Sports,Yoga Mat,Mobile,Organic Search,Wallet,1,1410.0,0,1410.0,No,7,Cancelled,,Hyderabad,Telangana
+EC-500694,2025-10-05,C0075,Fashion,Cotton T-Shirt,Desktop,Paid Search,UPI,1,740.0,99,765.0,Yes,8,Delivered,4,Delhi,Delhi
+EC-500695,2025-10-05,C0055,Electronics,Wireless Earbuds,Mobile,Organic Search,Credit Card,1,2560.0,0,2560.0,No,6,Returned,,Jaipur,Rajasthan
+EC-500696,2025-10-06,C0305,Electronics,Power Bank,Mobile,Social Media,Net Banking,1,1660.0,99,1759.0,No,9,Returned,,Kolkata,West Bengal
+EC-500697,2025-10-06,C0326,Home & Kitchen,Bedsheet Set,Mobile,Direct,UPI,3,1640.0,99,5019.0,No,5,Delivered,5,Mumbai,Maharashtra
+EC-500698,2025-10-06,C0253,Electronics,Power Bank,Mobile,Paid Search,Cash on Delivery,3,2610.0,99,7929.0,No,7,Cancelled,,Kolkata,West Bengal
+EC-500699,2025-10-07,C0315,Electronics,Wireless Earbuds,Mobile,Social Media,Net Banking,1,5360.0,40,5400.0,No,4,Delivered,4,Bengaluru,Karnataka
+EC-500700,2025-10-07,C0279,Sports,Yoga Mat,Mobile,Referral,UPI,1,1070.0,60,1130.0,No,5,Delivered,4,Hyderabad,Telangana
+EC-500701,2025-10-08,C0353,Fashion,Cotton T-Shirt,Mobile,Email,UPI,2,420.0,0,840.0,No,2,Delivered,4,Bengaluru,Karnataka
+EC-500702,2025-10-08,C0065,Fashion,Running Shoes,Mobile,Organic Search,UPI,2,4920.0,0,9840.0,No,6,Delivered,2,Delhi,Delhi
+EC-500703,2025-10-08,C0117,Books & Stationery,Notebook Pack,Mobile,Email,UPI,4,470.0,99,1979.0,No,4,Delivered,3,Pune,Maharashtra
+EC-500704,2025-10-08,C0319,Home & Kitchen,Bedsheet Set,Desktop,Organic Search,Credit Card,1,2110.0,40,1939.0,Yes,4,Delivered,5,Pune,Maharashtra
+EC-500705,2025-10-09,C0030,Fashion,Running Shoes,Mobile,Paid Search,Net Banking,1,3900.0,99,3999.0,No,6,Delivered,4,Delhi,Delhi
+EC-500706,2025-10-10,C0295,Fashion,Handbag,Tablet,Paid Search,Debit Card,2,2380.0,99,4859.0,No,9,Delivered,3,Chennai,Tamil Nadu
+EC-500707,2025-10-10,C0159,Electronics,Wireless Earbuds,Mobile,Social Media,UPI,4,3440.0,40,12424.0,Yes,8,Delivered,3,Chennai,Tamil Nadu
+EC-500708,2025-10-10,C0334,Books & Stationery,Notebook Pack,Mobile,Social Media,Wallet,3,250.0,60,810.0,No,4,Delivered,4,Bengaluru,Karnataka
+EC-500709,2025-10-10,C0315,Sports,Cricket Bat,Desktop,Social Media,UPI,1,6650.0,40,6025.0,Yes,7,Cancelled,,Hyderabad,Telangana
+EC-500710,2025-10-10,C0204,Fashion,Handbag,Mobile,Organic Search,UPI,2,2320.0,99,4739.0,No,3,Delivered,3,Chennai,Tamil Nadu
+EC-500711,2025-10-10,C0170,Books & Stationery,Notebook Pack,Mobile,Direct,UPI,1,440.0,0,440.0,No,4,Delivered,3,Chennai,Tamil Nadu
+EC-500712,2025-10-10,C0279,Fashion,Cotton T-Shirt,Desktop,Email,Cash on Delivery,2,400.0,60,860.0,No,8,Delivered,5,Mumbai,Maharashtra
+EC-500713,2025-10-11,C0277,Electronics,Smart Watch,Mobile,Paid Search,UPI,2,8150.0,40,16340.0,No,4,Delivered,3,Hyderabad,Telangana
+EC-500714,2025-10-12,C0318,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Credit Card,1,2300.0,60,2360.0,No,2,In Transit,,Jaipur,Rajasthan
+EC-500715,2025-10-12,C0020,Fashion,Denim Jacket,Tablet,Organic Search,Credit Card,1,4060.0,60,3714.0,Yes,5,Delivered,5,Bengaluru,Karnataka
+EC-500716,2025-10-12,C0080,Fashion,Handbag,Mobile,Referral,UPI,1,3270.0,0,2943.0,Yes,8,Delivered,5,Mumbai,Maharashtra
+EC-500717,2025-10-12,C0070,Home & Kitchen,Air Fryer,Desktop,Direct,Net Banking,2,5570.0,99,10125.0,Yes,6,Delivered,5,Pune,Maharashtra
+EC-500718,2025-10-12,C0217,Electronics,Smart Watch,Mobile,Direct,Credit Card,2,6560.0,0,13120.0,No,9,Delivered,3,Ahmedabad,Gujarat
+EC-500719,2025-10-12,C0207,Home & Kitchen,Air Fryer,Mobile,Referral,Net Banking,4,8380.0,40,30208.0,Yes,3,Delivered,5,Jaipur,Rajasthan
+EC-500720,2025-10-13,C0222,Beauty,Perfume,Mobile,Email,Net Banking,1,730.0,60,790.0,No,8,Delivered,3,Lucknow,Uttar Pradesh
+EC-500721,2025-10-13,C0211,Home & Kitchen,Bedsheet Set,Mobile,Direct,Net Banking,1,1320.0,99,1419.0,No,2,Delivered,2,Kolkata,West Bengal
+EC-500722,2025-10-13,C0123,Beauty,Perfume,Desktop,Social Media,Debit Card,1,760.0,99,783.0,Yes,3,Delivered,3,Delhi,Delhi
+EC-500723,2025-10-14,C0201,Fashion,Cotton T-Shirt,Mobile,Social Media,Debit Card,4,1130.0,40,4560.0,No,5,Delivered,3,Jaipur,Rajasthan
+EC-500724,2025-10-14,C0019,Books & Stationery,Novel Bestseller,Mobile,Social Media,UPI,1,500.0,40,540.0,No,7,Delivered,3,Ahmedabad,Gujarat
+EC-500725,2025-10-15,C0085,Fashion,Running Shoes,Mobile,Organic Search,Wallet,2,2590.0,40,5220.0,No,5,Delivered,3,Lucknow,Uttar Pradesh
+EC-500726,2025-10-15,C0080,Fashion,Cotton T-Shirt,Tablet,Organic Search,Wallet,1,1070.0,0,963.0,Yes,8,Delivered,4,Bengaluru,Karnataka
+EC-500727,2025-10-16,C0140,Electronics,Smart Watch,Mobile,Organic Search,Credit Card,3,12300.0,99,33309.0,Yes,2,Returned,,Mumbai,Maharashtra
+EC-500728,2025-10-16,C0048,Electronics,Wireless Earbuds,Mobile,Referral,Credit Card,1,3540.0,99,3639.0,No,9,Delivered,5,Bengaluru,Karnataka
+EC-500729,2025-10-16,C0132,Sports,Cricket Bat,Mobile,Paid Search,Credit Card,1,4310.0,60,4370.0,No,9,In Transit,,Bengaluru,Karnataka
+EC-500730,2025-10-16,C0211,Books & Stationery,Novel Bestseller,Desktop,Direct,UPI,2,380.0,40,724.0,Yes,5,Delivered,4,Delhi,Delhi
+EC-500731,2025-10-16,C0111,Fashion,Handbag,Mobile,Email,Credit Card,1,3050.0,40,2785.0,Yes,3,Returned,,Bengaluru,Karnataka
+EC-500732,2025-10-16,C0195,Beauty,Hair Dryer,Desktop,Social Media,UPI,1,1060.0,40,1100.0,No,2,Delivered,4,Ahmedabad,Gujarat
+EC-500733,2025-10-17,C0371,Home & Kitchen,Air Fryer,Mobile,Email,UPI,3,8120.0,40,24400.0,No,7,Delivered,5,Kolkata,West Bengal
+EC-500734,2025-10-17,C0254,Fashion,Handbag,Desktop,Organic Search,Cash on Delivery,1,3410.0,60,3470.0,No,4,Delivered,4,Kolkata,West Bengal
+EC-500735,2025-10-18,C0300,Electronics,Bluetooth Speaker,Mobile,Organic Search,Debit Card,1,4960.0,0,4960.0,No,7,Delivered,3,Delhi,Delhi
+EC-500736,2025-10-19,C0155,Electronics,Smart Watch,Mobile,Direct,Debit Card,1,3820.0,60,3498.0,Yes,7,Delivered,4,Hyderabad,Telangana
+EC-500737,2025-10-19,C0168,Electronics,Bluetooth Speaker,Mobile,Paid Search,Cash on Delivery,4,1810.0,60,7300.0,No,9,Delivered,5,Pune,Maharashtra
+EC-500738,2025-10-19,C0227,Fashion,Denim Jacket,Mobile,Organic Search,Cash on Delivery,3,3690.0,60,11130.0,No,6,Cancelled,,Pune,Maharashtra
+EC-500739,2025-10-19,C0018,Electronics,Wireless Earbuds,Desktop,Paid Search,UPI,2,5470.0,99,11039.0,No,5,Delivered,3,Mumbai,Maharashtra
+EC-500740,2025-10-20,C0273,Electronics,Power Bank,Mobile,Paid Search,Wallet,3,1130.0,99,3489.0,No,5,Delivered,3,Ahmedabad,Gujarat
+EC-500741,2025-10-20,C0182,Home & Kitchen,Air Fryer,Desktop,Organic Search,Net Banking,1,5990.0,60,6050.0,No,7,Cancelled,,Mumbai,Maharashtra
+EC-500742,2025-10-20,C0322,Fashion,Cotton T-Shirt,Desktop,Direct,UPI,1,1000.0,0,900.0,Yes,9,Delivered,4,Pune,Maharashtra
+EC-500743,2025-10-20,C0271,Books & Stationery,Novel Bestseller,Mobile,Direct,Cash on Delivery,1,390.0,0,390.0,No,6,Delivered,4,Lucknow,Uttar Pradesh
+EC-500744,2025-10-20,C0359,Electronics,Bluetooth Speaker,Mobile,Email,Credit Card,1,2110.0,40,2150.0,No,7,Delivered,5,Pune,Maharashtra
+EC-500745,2025-10-20,C0186,Sports,Cricket Bat,Mobile,Email,Wallet,1,5200.0,0,5200.0,No,9,Delivered,4,Delhi,Delhi
+EC-500746,2025-10-20,C0355,Fashion,Running Shoes,Mobile,Social Media,Wallet,2,4390.0,60,7962.0,Yes,4,Delivered,4,Hyderabad,Telangana
+EC-500747,2025-10-20,C0220,Books & Stationery,Notebook Pack,Tablet,Social Media,Cash on Delivery,1,220.0,60,280.0,No,9,Cancelled,,Mumbai,Maharashtra
+EC-500748,2025-10-21,C0316,Electronics,Smart Watch,Mobile,Paid Search,UPI,1,5850.0,99,5949.0,No,3,Cancelled,,Bengaluru,Karnataka
+EC-500749,2025-10-21,C0236,Books & Stationery,Novel Bestseller,Mobile,Organic Search,UPI,1,370.0,0,333.0,Yes,9,Delivered,3,Lucknow,Uttar Pradesh
+EC-500750,2025-10-21,C0134,Home & Kitchen,Cookware Set,Tablet,Paid Search,Wallet,1,5750.0,60,5810.0,No,3,Delivered,4,Chennai,Tamil Nadu
+EC-500751,2025-10-21,C0142,Sports,Yoga Mat,Mobile,Organic Search,Credit Card,1,1260.0,0,1260.0,No,2,Delivered,3,Lucknow,Uttar Pradesh
+EC-500752,2025-10-22,C0150,Electronics,Wireless Earbuds,Mobile,Social Media,Wallet,3,2720.0,40,8200.0,No,7,Delivered,4,Mumbai,Maharashtra
+EC-500753,2025-10-22,C0344,Fashion,Handbag,Desktop,Direct,Net Banking,1,3700.0,0,3700.0,No,7,Delivered,3,Hyderabad,Telangana
+EC-500754,2025-10-22,C0305,Books & Stationery,Planner Diary,Desktop,Social Media,Cash on Delivery,2,420.0,40,880.0,No,6,Delivered,1,Lucknow,Uttar Pradesh
+EC-500755,2025-10-23,C0275,Home & Kitchen,Bedsheet Set,Mobile,Referral,UPI,1,840.0,40,880.0,No,6,Returned,,Jaipur,Rajasthan
+EC-500756,2025-10-24,C0374,Home & Kitchen,Air Fryer,Mobile,Social Media,UPI,3,7940.0,0,21438.0,Yes,6,Delivered,4,Chennai,Tamil Nadu
+EC-500757,2025-10-24,C0335,Home & Kitchen,Air Fryer,Desktop,Direct,Credit Card,1,7260.0,99,6633.0,Yes,9,Delivered,2,Delhi,Delhi
+EC-500758,2025-10-25,C0269,Home & Kitchen,LED Lamp,Mobile,Email,Cash on Delivery,2,1720.0,99,3195.0,Yes,3,Delivered,4,Delhi,Delhi
+EC-500759,2025-10-25,C0018,Home & Kitchen,Bedsheet Set,Tablet,Paid Search,Cash on Delivery,1,2470.0,0,2223.0,Yes,9,Delivered,4,Kolkata,West Bengal
+EC-500760,2025-10-25,C0050,Fashion,Denim Jacket,Tablet,Organic Search,Debit Card,1,4340.0,0,4340.0,No,2,Cancelled,,Delhi,Delhi
+EC-500761,2025-10-25,C0266,Fashion,Denim Jacket,Desktop,Social Media,Wallet,1,2920.0,60,2980.0,No,4,Delivered,3,Kolkata,West Bengal
+EC-500762,2025-10-26,C0161,Books & Stationery,Novel Bestseller,Mobile,Direct,UPI,4,340.0,60,1284.0,Yes,4,Delivered,3,Hyderabad,Telangana
+EC-500763,2025-10-26,C0257,Home & Kitchen,Air Fryer,Mobile,Direct,UPI,1,4840.0,0,4356.0,Yes,4,Delivered,5,Chennai,Tamil Nadu
+EC-500764,2025-10-26,C0013,Electronics,Wireless Earbuds,Mobile,Paid Search,Wallet,2,4770.0,40,9580.0,No,3,Delivered,3,Bengaluru,Karnataka
+EC-500765,2025-10-26,C0122,Sports,Cricket Bat,Mobile,Email,Cash on Delivery,3,2120.0,99,6459.0,No,6,Delivered,5,Ahmedabad,Gujarat
+EC-500766,2025-10-26,C0212,Fashion,Cotton T-Shirt,Mobile,Organic Search,Credit Card,1,1020.0,60,978.0,Yes,3,Delivered,3,Hyderabad,Telangana
+EC-500767,2025-10-26,C0025,Sports,Yoga Mat,Mobile,Paid Search,Debit Card,3,1240.0,60,3780.0,No,7,Delivered,4,Pune,Maharashtra
+EC-500768,2025-10-27,C0349,Electronics,Wireless Earbuds,Tablet,Social Media,Debit Card,2,5170.0,0,10340.0,No,4,Delivered,4,Hyderabad,Telangana
+EC-500769,2025-10-27,C0099,Books & Stationery,Novel Bestseller,Mobile,Referral,Debit Card,1,450.0,40,490.0,No,2,Delivered,5,Chennai,Tamil Nadu
+EC-500770,2025-10-27,C0203,Electronics,Bluetooth Speaker,Mobile,Paid Search,UPI,2,5390.0,0,10780.0,No,3,Delivered,4,Hyderabad,Telangana
+EC-500771,2025-10-27,C0259,Electronics,Smart Watch,Mobile,Organic Search,UPI,1,11990.0,60,12050.0,No,4,Delivered,4,Hyderabad,Telangana
+EC-500772,2025-10-27,C0340,Home & Kitchen,Bedsheet Set,Mobile,Direct,UPI,1,1640.0,99,1739.0,No,7,Delivered,4,Ahmedabad,Gujarat
+EC-500773,2025-10-27,C0005,Sports,Cricket Bat,Desktop,Social Media,Net Banking,1,5900.0,0,5900.0,No,7,Delivered,4,Kolkata,West Bengal
+EC-500774,2025-10-27,C0028,Beauty,Perfume,Mobile,Direct,Credit Card,1,2760.0,99,2859.0,No,7,Delivered,3,Lucknow,Uttar Pradesh
+EC-500775,2025-10-28,C0051,Electronics,Power Bank,Tablet,Organic Search,Debit Card,1,2190.0,40,2011.0,Yes,4,Delivered,4,Hyderabad,Telangana
+EC-500776,2025-10-28,C0352,Electronics,Smart Watch,Desktop,Organic Search,Credit Card,1,10330.0,99,10429.0,No,8,Delivered,3,Delhi,Delhi
+EC-500777,2025-10-28,C0102,Electronics,Power Bank,Mobile,Direct,Cash on Delivery,1,2390.0,0,2151.0,Yes,2,Cancelled,,Pune,Maharashtra
+EC-500778,2025-10-29,C0296,Electronics,Wireless Earbuds,Desktop,Direct,UPI,2,4010.0,0,8020.0,No,2,Delivered,3,Hyderabad,Telangana
+EC-500779,2025-10-30,C0289,Sports,Dumbbell Set,Mobile,Paid Search,Debit Card,2,2820.0,40,5680.0,No,3,Delivered,4,Jaipur,Rajasthan
+EC-500780,2025-10-31,C0281,Fashion,Cotton T-Shirt,Tablet,Direct,Debit Card,1,410.0,0,369.0,Yes,3,Delivered,5,Jaipur,Rajasthan
+EC-500781,2025-10-31,C0247,Fashion,Running Shoes,Desktop,Direct,Net Banking,1,6110.0,60,6170.0,No,6,Delivered,5,Delhi,Delhi
+EC-500782,2025-10-31,C0392,Electronics,Bluetooth Speaker,Desktop,Organic Search,Debit Card,1,4450.0,40,4490.0,No,2,Delivered,5,Jaipur,Rajasthan
+EC-500783,2025-10-31,C0298,Sports,Cricket Bat,Mobile,Organic Search,UPI,1,5180.0,99,4761.0,Yes,3,Delivered,4,Ahmedabad,Gujarat
+EC-500784,2025-11-01,C0082,Sports,Dumbbell Set,Mobile,Organic Search,UPI,3,4270.0,60,11589.0,Yes,2,Cancelled,,Chennai,Tamil Nadu
+EC-500785,2025-11-01,C0070,Fashion,Handbag,Mobile,Email,Cash on Delivery,1,2330.0,60,2157.0,Yes,8,Returned,,Hyderabad,Telangana
+EC-500786,2025-11-01,C0071,Beauty,Hair Dryer,Desktop,Paid Search,Credit Card,2,2630.0,99,5359.0,No,6,Delivered,3,Mumbai,Maharashtra
+EC-500787,2025-11-01,C0322,Beauty,Face Serum,Desktop,Social Media,UPI,1,1870.0,60,1743.0,Yes,9,In Transit,,Jaipur,Rajasthan
+EC-500788,2025-11-02,C0263,Fashion,Cotton T-Shirt,Desktop,Social Media,Credit Card,1,440.0,99,495.0,Yes,9,Delivered,2,Hyderabad,Telangana
+EC-500789,2025-11-02,C0395,Home & Kitchen,LED Lamp,Mobile,Paid Search,Credit Card,3,1370.0,60,4170.0,No,8,Delivered,3,Mumbai,Maharashtra
+EC-500790,2025-11-02,C0165,Electronics,Smart Watch,Tablet,Organic Search,Net Banking,1,14810.0,60,14870.0,No,2,Returned,,Jaipur,Rajasthan
+EC-500791,2025-11-02,C0124,Electronics,Wireless Earbuds,Desktop,Organic Search,Credit Card,3,4400.0,0,13200.0,No,9,Delivered,5,Pune,Maharashtra
+EC-500792,2025-11-02,C0193,Fashion,Handbag,Mobile,Paid Search,UPI,4,3060.0,99,12339.0,No,2,Delivered,3,Pune,Maharashtra
+EC-500793,2025-11-03,C0341,Electronics,Power Bank,Tablet,Paid Search,Credit Card,3,2100.0,0,5670.0,Yes,5,Delivered,4,Jaipur,Rajasthan
+EC-500794,2025-11-03,C0064,Fashion,Handbag,Mobile,Direct,Credit Card,1,2660.0,0,2394.0,Yes,3,Delivered,3,Delhi,Delhi
+EC-500795,2025-11-03,C0194,Electronics,Power Bank,Desktop,Organic Search,Credit Card,1,2500.0,60,2560.0,No,3,Delivered,2,Jaipur,Rajasthan
+EC-500796,2025-11-03,C0384,Fashion,Handbag,Mobile,Direct,Cash on Delivery,1,3230.0,99,3006.0,Yes,6,Delivered,5,Chennai,Tamil Nadu
+EC-500797,2025-11-04,C0241,Books & Stationery,Notebook Pack,Mobile,Organic Search,Net Banking,2,490.0,0,980.0,No,2,Delivered,4,Lucknow,Uttar Pradesh
+EC-500798,2025-11-04,C0085,Beauty,Perfume,Mobile,Social Media,UPI,3,1640.0,60,4488.0,Yes,7,Delivered,5,Jaipur,Rajasthan
+EC-500799,2025-11-04,C0049,Beauty,Face Serum,Mobile,Referral,Credit Card,2,730.0,0,1460.0,No,2,Delivered,5,Bengaluru,Karnataka
+EC-500800,2025-11-04,C0172,Sports,Dumbbell Set,Tablet,Email,Cash on Delivery,1,4330.0,60,4390.0,No,2,Delivered,4,Delhi,Delhi
+EC-500801,2025-11-04,C0399,Electronics,Power Bank,Mobile,Paid Search,UPI,2,830.0,99,1759.0,No,9,Returned,,Lucknow,Uttar Pradesh
+EC-500802,2025-11-05,C0299,Fashion,Denim Jacket,Desktop,Direct,Debit Card,2,2270.0,40,4580.0,No,8,Delivered,5,Lucknow,Uttar Pradesh
+EC-500803,2025-11-05,C0237,Beauty,Hair Dryer,Desktop,Paid Search,Credit Card,1,2190.0,40,2011.0,Yes,5,Returned,,Kolkata,West Bengal
+EC-500804,2025-11-05,C0100,Fashion,Handbag,Mobile,Email,UPI,1,1290.0,40,1330.0,No,2,Delivered,4,Hyderabad,Telangana
+EC-500805,2025-11-05,C0075,Fashion,Running Shoes,Mobile,Email,Cash on Delivery,1,2800.0,99,2619.0,Yes,8,Delivered,2,Hyderabad,Telangana
+EC-500806,2025-11-06,C0331,Sports,Yoga Mat,Desktop,Paid Search,Cash on Delivery,2,880.0,99,1859.0,No,7,Delivered,5,Hyderabad,Telangana
+EC-500807,2025-11-06,C0111,Fashion,Cotton T-Shirt,Mobile,Social Media,Net Banking,3,550.0,40,1525.0,Yes,8,Delivered,5,Ahmedabad,Gujarat
+EC-500808,2025-11-06,C0040,Electronics,Bluetooth Speaker,Mobile,Email,Cash on Delivery,4,5340.0,40,21400.0,No,5,Delivered,4,Chennai,Tamil Nadu
+EC-500809,2025-11-06,C0112,Electronics,Power Bank,Desktop,Organic Search,Net Banking,1,2850.0,99,2664.0,Yes,7,Delivered,5,Delhi,Delhi
+EC-500810,2025-11-06,C0228,Fashion,Cotton T-Shirt,Mobile,Direct,Wallet,2,1190.0,60,2202.0,Yes,4,Delivered,4,Bengaluru,Karnataka
+EC-500811,2025-11-06,C0197,Sports,Cricket Bat,Mobile,Direct,UPI,2,2700.0,40,5440.0,No,4,Delivered,5,Jaipur,Rajasthan
+EC-500812,2025-11-06,C0253,Electronics,Bluetooth Speaker,Mobile,Paid Search,Cash on Delivery,1,4700.0,0,4230.0,Yes,3,Delivered,4,Ahmedabad,Gujarat
+EC-500813,2025-11-07,C0378,Electronics,Wireless Earbuds,Mobile,Organic Search,Cash on Delivery,1,2220.0,99,2097.0,Yes,7,Delivered,5,Kolkata,West Bengal
+EC-500814,2025-11-08,C0128,Home & Kitchen,Cookware Set,Mobile,Paid Search,Credit Card,1,5110.0,99,4698.0,Yes,9,Cancelled,,Pune,Maharashtra
+EC-500815,2025-11-08,C0142,Home & Kitchen,Bedsheet Set,Mobile,Organic Search,Cash on Delivery,1,990.0,60,1050.0,No,8,Delivered,4,Lucknow,Uttar Pradesh
+EC-500816,2025-11-08,C0187,Fashion,Cotton T-Shirt,Mobile,Paid Search,UPI,1,950.0,99,1049.0,No,8,Delivered,3,Bengaluru,Karnataka
+EC-500817,2025-11-08,C0157,Sports,Cricket Bat,Mobile,Referral,Debit Card,2,1740.0,0,3480.0,No,6,Delivered,3,Pune,Maharashtra
+EC-500818,2025-11-08,C0357,Sports,Cricket Bat,Mobile,Organic Search,Cash on Delivery,3,6660.0,99,18081.0,Yes,9,Delivered,4,Chennai,Tamil Nadu
+EC-500819,2025-11-09,C0285,Sports,Yoga Mat,Mobile,Email,Cash on Delivery,1,1430.0,99,1529.0,No,6,Cancelled,,Ahmedabad,Gujarat
+EC-500820,2025-11-09,C0057,Fashion,Denim Jacket,Mobile,Organic Search,Cash on Delivery,2,4090.0,40,8220.0,No,2,Delivered,5,Delhi,Delhi
+EC-500821,2025-11-09,C0354,Sports,Cricket Bat,Mobile,Direct,Credit Card,1,3810.0,0,3810.0,No,7,Delivered,5,Lucknow,Uttar Pradesh
+EC-500822,2025-11-09,C0244,Home & Kitchen,Air Fryer,Mobile,Social Media,Debit Card,1,8050.0,40,8090.0,No,9,Delivered,4,Lucknow,Uttar Pradesh
+EC-500823,2025-11-09,C0118,Fashion,Running Shoes,Tablet,Paid Search,Credit Card,1,3860.0,40,3900.0,No,9,Delivered,4,Ahmedabad,Gujarat
+EC-500824,2025-11-10,C0275,Fashion,Running Shoes,Desktop,Organic Search,Cash on Delivery,1,4520.0,0,4068.0,Yes,5,Delivered,4,Lucknow,Uttar Pradesh
+EC-500825,2025-11-10,C0173,Electronics,Bluetooth Speaker,Desktop,Organic Search,UPI,1,6240.0,40,5656.0,Yes,6,Delivered,4,Chennai,Tamil Nadu
+EC-500826,2025-11-10,C0298,Fashion,Cotton T-Shirt,Desktop,Paid Search,Credit Card,1,630.0,60,690.0,No,3,Delivered,4,Mumbai,Maharashtra
+EC-500827,2025-11-10,C0145,Fashion,Running Shoes,Mobile,Paid Search,Credit Card,2,4480.0,40,9000.0,No,7,Delivered,5,Hyderabad,Telangana
+EC-500828,2025-11-10,C0398,Fashion,Denim Jacket,Tablet,Paid Search,Debit Card,1,2390.0,0,2390.0,No,4,Delivered,3,Ahmedabad,Gujarat
+EC-500829,2025-11-11,C0220,Electronics,Bluetooth Speaker,Mobile,Organic Search,Cash on Delivery,1,6420.0,40,6460.0,No,8,Delivered,4,Hyderabad,Telangana
+EC-500830,2025-11-11,C0122,Home & Kitchen,Air Fryer,Desktop,Paid Search,Cash on Delivery,1,4420.0,0,3978.0,Yes,7,Delivered,4,Lucknow,Uttar Pradesh
+EC-500831,2025-11-11,C0117,Home & Kitchen,Bedsheet Set,Mobile,Direct,Debit Card,1,1420.0,99,1519.0,No,2,Delivered,4,Mumbai,Maharashtra
+EC-500832,2025-11-11,C0240,Beauty,Perfume,Tablet,Organic Search,Net Banking,1,3190.0,0,2871.0,Yes,8,Delivered,4,Ahmedabad,Gujarat
+EC-500833,2025-11-12,C0229,Home & Kitchen,Bedsheet Set,Mobile,Paid Search,Net Banking,1,1480.0,40,1520.0,No,4,Delivered,5,Delhi,Delhi
+EC-500834,2025-11-12,C0090,Home & Kitchen,Bedsheet Set,Desktop,Direct,Credit Card,3,1530.0,40,4630.0,No,4,Delivered,3,Pune,Maharashtra
+EC-500835,2025-11-12,C0367,Fashion,Handbag,Desktop,Referral,Credit Card,1,2640.0,0,2640.0,No,8,Delivered,4,Hyderabad,Telangana
+EC-500836,2025-11-12,C0238,Electronics,Smart Watch,Desktop,Organic Search,Cash on Delivery,2,9700.0,0,19400.0,No,9,Delivered,3,Bengaluru,Karnataka
+EC-500837,2025-11-13,C0219,Home & Kitchen,Bedsheet Set,Mobile,Email,UPI,1,870.0,0,870.0,No,2,Returned,,Jaipur,Rajasthan
+EC-500838,2025-11-13,C0104,Home & Kitchen,LED Lamp,Desktop,Direct,UPI,2,620.0,99,1215.0,Yes,3,Delivered,4,Pune,Maharashtra
+EC-500839,2025-11-13,C0089,Fashion,Running Shoes,Desktop,Direct,UPI,1,6070.0,99,5562.0,Yes,6,Delivered,5,Delhi,Delhi
+EC-500840,2025-11-14,C0187,Books & Stationery,Planner Diary,Desktop,Paid Search,Credit Card,1,860.0,0,774.0,Yes,8,Delivered,4,Mumbai,Maharashtra
+EC-500841,2025-11-14,C0349,Beauty,Perfume,Desktop,Organic Search,UPI,3,3070.0,60,9270.0,No,7,Delivered,5,Bengaluru,Karnataka
+EC-500842,2025-11-14,C0230,Electronics,Power Bank,Desktop,Email,UPI,1,1290.0,99,1389.0,No,2,Cancelled,,Mumbai,Maharashtra
+EC-500843,2025-11-15,C0320,Fashion,Denim Jacket,Mobile,Email,Cash on Delivery,1,3000.0,99,2799.0,Yes,7,Delivered,3,Delhi,Delhi
+EC-500844,2025-11-15,C0053,Beauty,Face Serum,Desktop,Paid Search,Cash on Delivery,2,1530.0,60,3120.0,No,3,Delivered,3,Kolkata,West Bengal
+EC-500845,2025-11-15,C0335,Sports,Cricket Bat,Mobile,Paid Search,Cash on Delivery,1,6380.0,40,5782.0,Yes,7,Delivered,4,Delhi,Delhi
+EC-500846,2025-11-15,C0304,Fashion,Running Shoes,Mobile,Organic Search,UPI,1,5020.0,40,5060.0,No,7,Delivered,4,Mumbai,Maharashtra
+EC-500847,2025-11-16,C0175,Fashion,Denim Jacket,Desktop,Direct,Debit Card,2,4210.0,99,8519.0,No,6,Returned,,Pune,Maharashtra
+EC-500848,2025-11-17,C0351,Home & Kitchen,Cookware Set,Desktop,Social Media,Credit Card,1,4770.0,40,4810.0,No,2,Delivered,4,Jaipur,Rajasthan
+EC-500849,2025-11-17,C0149,Electronics,Wireless Earbuds,Mobile,Organic Search,UPI,1,1670.0,99,1769.0,No,6,Delivered,4,Ahmedabad,Gujarat
+EC-500850,2025-11-17,C0372,Home & Kitchen,Bedsheet Set,Mobile,Direct,Credit Card,1,840.0,0,840.0,No,9,Delivered,4,Hyderabad,Telangana
+EC-500851,2025-11-17,C0138,Fashion,Denim Jacket,Desktop,Paid Search,Credit Card,3,2140.0,0,6420.0,No,2,Delivered,4,Chennai,Tamil Nadu
+EC-500852,2025-11-17,C0267,Beauty,Hair Dryer,Mobile,Direct,Debit Card,3,1140.0,60,3480.0,No,6,Delivered,4,Pune,Maharashtra
+EC-500853,2025-11-17,C0121,Fashion,Handbag,Mobile,Organic Search,UPI,1,3380.0,0,3380.0,No,5,Delivered,5,Chennai,Tamil Nadu
+EC-500854,2025-11-17,C0038,Home & Kitchen,Air Fryer,Mobile,Paid Search,Credit Card,3,4010.0,0,10827.0,Yes,2,Delivered,5,Mumbai,Maharashtra
+EC-500855,2025-11-18,C0367,Beauty,Face Serum,Desktop,Direct,Credit Card,2,1400.0,0,2520.0,Yes,2,Delivered,4,Hyderabad,Telangana
+EC-500856,2025-11-18,C0271,Home & Kitchen,Cookware Set,Mobile,Social Media,UPI,1,2900.0,0,2900.0,No,9,Delivered,4,Chennai,Tamil Nadu
+EC-500857,2025-11-18,C0253,Electronics,Smart Watch,Mobile,Paid Search,Net Banking,2,11650.0,99,23399.0,No,9,Delivered,4,Bengaluru,Karnataka
+EC-500858,2025-11-18,C0162,Home & Kitchen,Cookware Set,Desktop,Email,UPI,4,5460.0,40,19696.0,Yes,9,Delivered,4,Delhi,Delhi
+EC-500859,2025-11-18,C0287,Home & Kitchen,Cookware Set,Mobile,Organic Search,Cash on Delivery,1,5150.0,99,4734.0,Yes,2,Delivered,4,Delhi,Delhi
+EC-500860,2025-11-19,C0221,Home & Kitchen,LED Lamp,Mobile,Social Media,UPI,2,790.0,60,1640.0,No,7,Delivered,3,Kolkata,West Bengal
+EC-500861,2025-11-19,C0333,Electronics,Wireless Earbuds,Tablet,Email,Net Banking,2,5170.0,40,9346.0,Yes,5,Delivered,5,Delhi,Delhi
+EC-500862,2025-11-19,C0268,Fashion,Running Shoes,Mobile,Social Media,Cash on Delivery,1,2800.0,60,2580.0,Yes,9,Delivered,3,Mumbai,Maharashtra
+EC-500863,2025-11-20,C0243,Fashion,Handbag,Mobile,Organic Search,Cash on Delivery,1,2610.0,60,2409.0,Yes,5,Delivered,5,Jaipur,Rajasthan
+EC-500864,2025-11-20,C0165,Sports,Cricket Bat,Desktop,Organic Search,Debit Card,1,1530.0,99,1629.0,No,8,Delivered,2,Hyderabad,Telangana
+EC-500865,2025-11-20,C0011,Fashion,Denim Jacket,Mobile,Paid Search,Cash on Delivery,3,4400.0,99,13299.0,No,4,Delivered,3,Pune,Maharashtra
+EC-500866,2025-11-20,C0188,Fashion,Running Shoes,Tablet,Organic Search,Wallet,1,2080.0,60,2140.0,No,2,Delivered,4,Ahmedabad,Gujarat
+EC-500867,2025-11-20,C0217,Home & Kitchen,Cookware Set,Mobile,Direct,Net Banking,2,5010.0,60,10080.0,No,5,Delivered,4,Chennai,Tamil Nadu
+EC-500868,2025-11-20,C0201,Fashion,Cotton T-Shirt,Tablet,Direct,UPI,1,820.0,99,919.0,No,3,Delivered,2,Pune,Maharashtra
+EC-500869,2025-11-20,C0244,Books & Stationery,Novel Bestseller,Mobile,Paid Search,Wallet,1,390.0,0,390.0,No,7,Delivered,3,Chennai,Tamil Nadu
+EC-500870,2025-11-20,C0080,Fashion,Running Shoes,Mobile,Direct,Cash on Delivery,3,3470.0,99,9468.0,Yes,6,Delivered,5,Mumbai,Maharashtra
+EC-500871,2025-11-20,C0027,Sports,Dumbbell Set,Mobile,Social Media,Credit Card,2,2270.0,0,4086.0,Yes,2,Delivered,2,Jaipur,Rajasthan
+EC-500872,2025-11-21,C0211,Sports,Cricket Bat,Mobile,Social Media,UPI,2,3660.0,60,7380.0,No,3,Cancelled,,Chennai,Tamil Nadu
+EC-500873,2025-11-21,C0379,Electronics,Smart Watch,Mobile,Social Media,Credit Card,1,13260.0,40,13300.0,No,5,Cancelled,,Jaipur,Rajasthan
+EC-500874,2025-11-21,C0319,Home & Kitchen,Air Fryer,Desktop,Paid Search,Wallet,1,4160.0,99,4259.0,No,5,Delivered,5,Delhi,Delhi
+EC-500875,2025-11-22,C0030,Home & Kitchen,LED Lamp,Mobile,Email,Debit Card,1,1010.0,0,909.0,Yes,8,Delivered,4,Pune,Maharashtra
+EC-500876,2025-11-23,C0265,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,1,1920.0,0,1728.0,Yes,2,Delivered,4,Hyderabad,Telangana
+EC-500877,2025-11-23,C0364,Sports,Dumbbell Set,Mobile,Paid Search,UPI,3,1780.0,60,5400.0,No,9,Delivered,4,Ahmedabad,Gujarat
+EC-500878,2025-11-23,C0260,Electronics,Bluetooth Speaker,Desktop,Social Media,Credit Card,2,4100.0,0,8200.0,No,5,Returned,,Jaipur,Rajasthan
+EC-500879,2025-11-23,C0034,Fashion,Handbag,Mobile,Referral,UPI,1,2110.0,40,2150.0,No,6,Delivered,5,Mumbai,Maharashtra
+EC-500880,2025-11-24,C0128,Electronics,Smart Watch,Tablet,Email,UPI,1,8310.0,40,7519.0,Yes,5,Cancelled,,Lucknow,Uttar Pradesh
+EC-500881,2025-11-25,C0271,Electronics,Wireless Earbuds,Mobile,Email,UPI,2,5130.0,0,10260.0,No,2,Delivered,4,Delhi,Delhi
+EC-500882,2025-11-25,C0314,Beauty,Hair Dryer,Desktop,Organic Search,Credit Card,3,3060.0,0,8262.0,Yes,8,Delivered,3,Kolkata,West Bengal
+EC-500883,2025-11-25,C0388,Home & Kitchen,LED Lamp,Mobile,Direct,Credit Card,2,1050.0,40,2140.0,No,4,Delivered,4,Mumbai,Maharashtra
+EC-500884,2025-11-26,C0317,Books & Stationery,Novel Bestseller,Mobile,Direct,UPI,4,490.0,0,1960.0,No,2,Delivered,5,Chennai,Tamil Nadu
+EC-500885,2025-11-26,C0327,Sports,Cricket Bat,Mobile,Direct,Debit Card,2,4190.0,99,8479.0,No,2,Delivered,5,Pune,Maharashtra
+EC-500886,2025-11-26,C0020,Fashion,Handbag,Mobile,Organic Search,Credit Card,1,3640.0,99,3739.0,No,4,Delivered,4,Ahmedabad,Gujarat
+EC-500887,2025-11-27,C0392,Electronics,Wireless Earbuds,Mobile,Direct,Cash on Delivery,2,3760.0,0,6768.0,Yes,7,Delivered,5,Delhi,Delhi
+EC-500888,2025-11-27,C0306,Books & Stationery,Notebook Pack,Desktop,Organic Search,UPI,2,360.0,60,780.0,No,3,Delivered,4,Hyderabad,Telangana
+EC-500889,2025-11-27,C0194,Fashion,Cotton T-Shirt,Mobile,Referral,UPI,3,450.0,99,1449.0,No,7,Delivered,3,Kolkata,West Bengal
+EC-500890,2025-11-28,C0223,Electronics,Bluetooth Speaker,Mobile,Paid Search,Debit Card,2,1790.0,40,3620.0,No,8,Delivered,4,Hyderabad,Telangana
+EC-500891,2025-11-28,C0159,Electronics,Bluetooth Speaker,Mobile,Paid Search,Cash on Delivery,1,2330.0,0,2097.0,Yes,5,Delivered,5,Kolkata,West Bengal
+EC-500892,2025-11-28,C0369,Home & Kitchen,Air Fryer,Desktop,Paid Search,UPI,1,4250.0,40,3865.0,Yes,5,In Transit,,Pune,Maharashtra
+EC-500893,2025-11-28,C0173,Fashion,Denim Jacket,Desktop,Referral,Debit Card,1,2950.0,40,2990.0,No,2,Delivered,5,Kolkata,West Bengal
+EC-500894,2025-11-29,C0023,Fashion,Running Shoes,Desktop,Organic Search,Cash on Delivery,3,6360.0,0,17172.0,Yes,9,In Transit,,Chennai,Tamil Nadu
+EC-500895,2025-11-29,C0206,Electronics,Smart Watch,Mobile,Social Media,UPI,1,10360.0,40,9364.0,Yes,3,Delivered,3,Pune,Maharashtra
+EC-500896,2025-11-29,C0152,Books & Stationery,Novel Bestseller,Mobile,Direct,Debit Card,1,530.0,60,590.0,No,2,Delivered,4,Delhi,Delhi
+EC-500897,2025-11-29,C0396,Fashion,Handbag,Mobile,Direct,Net Banking,1,1790.0,40,1830.0,No,7,Returned,,Delhi,Delhi
+EC-500898,2025-11-29,C0063,Books & Stationery,Notebook Pack,Mobile,Direct,UPI,1,630.0,60,627.0,Yes,8,Delivered,5,Hyderabad,Telangana
+EC-500899,2025-11-29,C0315,Beauty,Face Serum,Mobile,Email,Debit Card,3,940.0,99,2637.0,Yes,9,Delivered,5,Chennai,Tamil Nadu
+EC-500900,2025-11-29,C0387,Home & Kitchen,LED Lamp,Mobile,Organic Search,Credit Card,1,1760.0,40,1800.0,No,3,Delivered,5,Pune,Maharashtra
+EC-500901,2025-12-01,C0296,Books & Stationery,Notebook Pack,Mobile,Direct,Credit Card,3,280.0,60,900.0,No,6,In Transit,,Jaipur,Rajasthan
+EC-500902,2025-12-01,C0009,Electronics,Smart Watch,Desktop,Email,UPI,1,5460.0,0,5460.0,No,7,In Transit,,Chennai,Tamil Nadu
+EC-500903,2025-12-01,C0172,Fashion,Handbag,Mobile,Paid Search,Net Banking,1,3990.0,60,3651.0,Yes,2,Delivered,3,Bengaluru,Karnataka
+EC-500904,2025-12-01,C0030,Beauty,Hair Dryer,Mobile,Direct,Debit Card,2,1170.0,99,2439.0,No,8,Delivered,3,Hyderabad,Telangana
+EC-500905,2025-12-02,C0071,Electronics,Bluetooth Speaker,Mobile,Paid Search,UPI,1,3280.0,40,2992.0,Yes,2,Delivered,4,Lucknow,Uttar Pradesh
+EC-500906,2025-12-02,C0265,Fashion,Denim Jacket,Mobile,Paid Search,UPI,1,3990.0,40,4030.0,No,9,Delivered,4,Ahmedabad,Gujarat
+EC-500907,2025-12-02,C0018,Fashion,Handbag,Desktop,Organic Search,Net Banking,1,3110.0,99,3209.0,No,2,Delivered,4,Pune,Maharashtra
+EC-500908,2025-12-02,C0151,Fashion,Handbag,Desktop,Email,Cash on Delivery,1,3920.0,99,3627.0,Yes,7,Delivered,3,Kolkata,West Bengal
+EC-500909,2025-12-03,C0104,Sports,Dumbbell Set,Mobile,Organic Search,UPI,3,1660.0,40,5020.0,No,3,Delivered,5,Lucknow,Uttar Pradesh
+EC-500910,2025-12-03,C0055,Fashion,Running Shoes,Mobile,Social Media,UPI,1,3300.0,99,3069.0,Yes,9,Delivered,4,Delhi,Delhi
+EC-500911,2025-12-03,C0338,Home & Kitchen,LED Lamp,Desktop,Organic Search,Cash on Delivery,2,1270.0,0,2286.0,Yes,7,Delivered,3,Kolkata,West Bengal
+EC-500912,2025-12-04,C0272,Sports,Dumbbell Set,Mobile,Direct,Wallet,2,4140.0,0,8280.0,No,9,Delivered,4,Pune,Maharashtra
+EC-500913,2025-12-05,C0129,Beauty,Perfume,Mobile,Email,Cash on Delivery,1,1520.0,99,1467.0,Yes,2,Delivered,4,Chennai,Tamil Nadu
+EC-500914,2025-12-06,C0391,Home & Kitchen,Bedsheet Set,Mobile,Paid Search,Debit Card,2,740.0,99,1579.0,No,7,Delivered,4,Hyderabad,Telangana
+EC-500915,2025-12-06,C0173,Sports,Yoga Mat,Desktop,Organic Search,UPI,1,1450.0,60,1510.0,No,3,Delivered,5,Kolkata,West Bengal
+EC-500916,2025-12-06,C0132,Electronics,Wireless Earbuds,Mobile,Social Media,Cash on Delivery,1,4670.0,99,4769.0,No,8,Delivered,4,Kolkata,West Bengal
+EC-500917,2025-12-06,C0381,Home & Kitchen,LED Lamp,Mobile,Organic Search,Debit Card,3,1480.0,0,3996.0,Yes,9,Delivered,3,Jaipur,Rajasthan
+EC-500918,2025-12-06,C0123,Beauty,Hair Dryer,Desktop,Direct,Cash on Delivery,4,1840.0,99,6723.0,Yes,6,In Transit,,Ahmedabad,Gujarat
+EC-500919,2025-12-06,C0266,Fashion,Running Shoes,Mobile,Paid Search,Debit Card,2,4240.0,60,8540.0,No,5,Delivered,4,Ahmedabad,Gujarat
+EC-500920,2025-12-07,C0248,Electronics,Power Bank,Desktop,Paid Search,Cash on Delivery,1,2640.0,99,2739.0,No,5,Cancelled,,Lucknow,Uttar Pradesh
+EC-500921,2025-12-07,C0091,Home & Kitchen,LED Lamp,Mobile,Paid Search,UPI,2,750.0,99,1599.0,No,5,Delivered,3,Hyderabad,Telangana
+EC-500922,2025-12-07,C0349,Electronics,Smart Watch,Desktop,Email,Net Banking,1,9700.0,60,9760.0,No,6,Delivered,4,Jaipur,Rajasthan
+EC-500923,2025-12-07,C0044,Sports,Dumbbell Set,Mobile,Paid Search,Cash on Delivery,1,2920.0,0,2920.0,No,6,Cancelled,,Ahmedabad,Gujarat
+EC-500924,2025-12-07,C0394,Fashion,Denim Jacket,Desktop,Organic Search,Cash on Delivery,1,3990.0,60,4050.0,No,4,Delivered,3,Pune,Maharashtra
+EC-500925,2025-12-07,C0320,Beauty,Perfume,Mobile,Referral,UPI,1,3010.0,60,3070.0,No,7,Delivered,4,Hyderabad,Telangana
+EC-500926,2025-12-08,C0194,Electronics,Wireless Earbuds,Mobile,Organic Search,Debit Card,3,4640.0,0,13920.0,No,7,Delivered,4,Chennai,Tamil Nadu
+EC-500927,2025-12-08,C0166,Home & Kitchen,LED Lamp,Desktop,Email,Net Banking,1,1290.0,99,1389.0,No,9,Cancelled,,Chennai,Tamil Nadu
+EC-500928,2025-12-09,C0342,Fashion,Handbag,Mobile,Paid Search,Credit Card,3,2850.0,0,8550.0,No,3,Delivered,4,Jaipur,Rajasthan
+EC-500929,2025-12-09,C0302,Electronics,Bluetooth Speaker,Desktop,Social Media,UPI,1,3940.0,60,4000.0,No,8,Delivered,5,Kolkata,West Bengal
+EC-500930,2025-12-09,C0233,Electronics,Power Bank,Tablet,Paid Search,Debit Card,1,2940.0,99,3039.0,No,9,In Transit,,Jaipur,Rajasthan
+EC-500931,2025-12-09,C0077,Fashion,Running Shoes,Desktop,Organic Search,Cash on Delivery,1,4630.0,99,4729.0,No,7,Delivered,5,Ahmedabad,Gujarat
+EC-500932,2025-12-10,C0069,Fashion,Handbag,Mobile,Paid Search,UPI,2,3100.0,60,5640.0,Yes,5,Delivered,5,Mumbai,Maharashtra
+EC-500933,2025-12-10,C0073,Electronics,Power Bank,Mobile,Paid Search,Debit Card,1,1950.0,99,2049.0,No,4,Delivered,4,Kolkata,West Bengal
+EC-500934,2025-12-10,C0238,Home & Kitchen,Cookware Set,Desktop,Social Media,Credit Card,3,4710.0,99,14229.0,No,7,Delivered,3,Kolkata,West Bengal
+EC-500935,2025-12-10,C0300,Electronics,Bluetooth Speaker,Tablet,Paid Search,UPI,1,5950.0,60,6010.0,No,6,Delivered,4,Chennai,Tamil Nadu
+EC-500936,2025-12-11,C0392,Fashion,Handbag,Mobile,Organic Search,Wallet,1,1600.0,60,1500.0,Yes,5,Delivered,2,Chennai,Tamil Nadu
+EC-500937,2025-12-11,C0125,Electronics,Power Bank,Mobile,Organic Search,Credit Card,3,1380.0,99,3825.0,Yes,4,Delivered,4,Kolkata,West Bengal
+EC-500938,2025-12-11,C0094,Fashion,Handbag,Mobile,Organic Search,Net Banking,1,2040.0,0,1836.0,Yes,7,Delivered,3,Kolkata,West Bengal
+EC-500939,2025-12-12,C0339,Sports,Cricket Bat,Mobile,Paid Search,UPI,1,6060.0,40,5494.0,Yes,2,Delivered,4,Ahmedabad,Gujarat
+EC-500940,2025-12-12,C0304,Fashion,Handbag,Mobile,Paid Search,Net Banking,4,2050.0,99,8299.0,No,3,Delivered,4,Lucknow,Uttar Pradesh
+EC-500941,2025-12-12,C0326,Home & Kitchen,Air Fryer,Mobile,Paid Search,UPI,1,8640.0,0,8640.0,No,4,In Transit,,Ahmedabad,Gujarat
+EC-500942,2025-12-12,C0269,Electronics,Power Bank,Mobile,Social Media,Debit Card,1,2230.0,40,2047.0,Yes,6,Delivered,5,Kolkata,West Bengal
+EC-500943,2025-12-13,C0187,Electronics,Power Bank,Desktop,Social Media,Credit Card,2,2140.0,60,4340.0,No,4,Delivered,5,Chennai,Tamil Nadu
+EC-500944,2025-12-13,C0073,Fashion,Denim Jacket,Mobile,Social Media,Net Banking,1,1910.0,40,1950.0,No,5,Delivered,4,Ahmedabad,Gujarat
+EC-500945,2025-12-13,C0221,Beauty,Face Serum,Desktop,Organic Search,UPI,1,920.0,0,920.0,No,5,Cancelled,,Jaipur,Rajasthan
+EC-500946,2025-12-13,C0331,Home & Kitchen,Air Fryer,Mobile,Organic Search,UPI,1,8090.0,40,7321.0,Yes,8,Delivered,5,Chennai,Tamil Nadu
+EC-500947,2025-12-13,C0170,Sports,Cricket Bat,Mobile,Social Media,UPI,1,5340.0,99,5439.0,No,5,Delivered,3,Lucknow,Uttar Pradesh
+EC-500948,2025-12-15,C0208,Fashion,Denim Jacket,Tablet,Social Media,UPI,1,3510.0,40,3199.0,Yes,8,Delivered,3,Chennai,Tamil Nadu
+EC-500949,2025-12-15,C0225,Electronics,Wireless Earbuds,Desktop,Email,Credit Card,3,2560.0,60,7740.0,No,3,Delivered,4,Mumbai,Maharashtra
+EC-500950,2025-12-16,C0071,Fashion,Running Shoes,Tablet,Social Media,UPI,1,3790.0,0,3411.0,Yes,7,Delivered,5,Chennai,Tamil Nadu
+EC-500951,2025-12-16,C0155,Fashion,Denim Jacket,Mobile,Social Media,Net Banking,1,2100.0,60,2160.0,No,4,Delivered,3,Chennai,Tamil Nadu
+EC-500952,2025-12-17,C0344,Fashion,Handbag,Desktop,Social Media,Net Banking,1,3350.0,99,3449.0,No,7,Delivered,5,Pune,Maharashtra
+EC-500953,2025-12-17,C0144,Home & Kitchen,LED Lamp,Desktop,Social Media,Credit Card,1,660.0,60,720.0,No,5,Delivered,4,Bengaluru,Karnataka
+EC-500954,2025-12-17,C0114,Beauty,Face Serum,Mobile,Email,UPI,2,1040.0,60,2140.0,No,8,Delivered,4,Pune,Maharashtra
+EC-500955,2025-12-18,C0121,Books & Stationery,Planner Diary,Mobile,Social Media,Credit Card,1,460.0,99,513.0,Yes,3,Delivered,3,Chennai,Tamil Nadu
+EC-500956,2025-12-18,C0092,Fashion,Running Shoes,Mobile,Organic Search,UPI,1,5430.0,60,4947.0,Yes,4,Delivered,4,Hyderabad,Telangana
+EC-500957,2025-12-18,C0076,Fashion,Running Shoes,Mobile,Organic Search,Cash on Delivery,1,2260.0,99,2359.0,No,2,Cancelled,,Pune,Maharashtra
+EC-500958,2025-12-19,C0069,Electronics,Wireless Earbuds,Mobile,Paid Search,Cash on Delivery,2,2020.0,60,4100.0,No,6,In Transit,,Bengaluru,Karnataka
+EC-500959,2025-12-19,C0252,Beauty,Hair Dryer,Mobile,Organic Search,Credit Card,1,2300.0,0,2300.0,No,9,Delivered,5,Jaipur,Rajasthan
+EC-500960,2025-12-20,C0165,Fashion,Running Shoes,Tablet,Social Media,Net Banking,2,1890.0,0,3402.0,Yes,3,Delivered,2,Hyderabad,Telangana
+EC-500961,2025-12-20,C0060,Electronics,Smart Watch,Mobile,Organic Search,UPI,1,3020.0,99,2817.0,Yes,4,Delivered,3,Hyderabad,Telangana
+EC-500962,2025-12-21,C0343,Books & Stationery,Planner Diary,Mobile,Paid Search,UPI,1,550.0,40,590.0,No,7,In Transit,,Pune,Maharashtra
+EC-500963,2025-12-21,C0148,Sports,Dumbbell Set,Mobile,Social Media,Debit Card,1,4100.0,99,4199.0,No,4,In Transit,,Bengaluru,Karnataka
+EC-500964,2025-12-21,C0008,Sports,Yoga Mat,Mobile,Organic Search,UPI,2,1140.0,0,2052.0,Yes,6,Delivered,5,Ahmedabad,Gujarat
+EC-500965,2025-12-21,C0292,Fashion,Running Shoes,Tablet,Direct,Net Banking,2,3210.0,99,6519.0,No,3,Delivered,4,Lucknow,Uttar Pradesh
+EC-500966,2025-12-22,C0195,Fashion,Handbag,Mobile,Email,Cash on Delivery,2,1000.0,99,1899.0,Yes,2,Delivered,5,Kolkata,West Bengal
+EC-500967,2025-12-22,C0273,Sports,Dumbbell Set,Mobile,Organic Search,Credit Card,1,3100.0,99,2889.0,Yes,5,Returned,,Hyderabad,Telangana
+EC-500968,2025-12-22,C0194,Fashion,Denim Jacket,Mobile,Paid Search,Wallet,1,2170.0,99,2269.0,No,9,Delivered,5,Mumbai,Maharashtra
+EC-500969,2025-12-22,C0017,Fashion,Handbag,Desktop,Paid Search,Cash on Delivery,1,3220.0,0,2898.0,Yes,5,Delivered,3,Pune,Maharashtra
+EC-500970,2025-12-22,C0103,Sports,Dumbbell Set,Mobile,Direct,Wallet,1,4390.0,60,4450.0,No,3,Delivered,5,Mumbai,Maharashtra
+EC-500971,2025-12-23,C0096,Home & Kitchen,Cookware Set,Mobile,Organic Search,Cash on Delivery,1,5610.0,0,5610.0,No,2,Delivered,4,Lucknow,Uttar Pradesh
+EC-500972,2025-12-23,C0367,Fashion,Cotton T-Shirt,Mobile,Organic Search,Cash on Delivery,1,850.0,60,825.0,Yes,9,In Transit,,Hyderabad,Telangana
+EC-500973,2025-12-23,C0133,Home & Kitchen,Bedsheet Set,Desktop,Organic Search,Credit Card,1,2220.0,40,2260.0,No,2,Returned,,Hyderabad,Telangana
+EC-500974,2025-12-24,C0310,Books & Stationery,Notebook Pack,Mobile,Paid Search,Credit Card,2,470.0,40,980.0,No,8,Delivered,5,Hyderabad,Telangana
+EC-500975,2025-12-25,C0301,Electronics,Bluetooth Speaker,Mobile,Social Media,Credit Card,1,3060.0,99,2853.0,Yes,4,Delivered,4,Bengaluru,Karnataka
+EC-500976,2025-12-25,C0065,Electronics,Wireless Earbuds,Desktop,Paid Search,Debit Card,1,5160.0,0,4644.0,Yes,8,Delivered,5,Delhi,Delhi
+EC-500977,2025-12-25,C0125,Sports,Dumbbell Set,Desktop,Social Media,UPI,1,4120.0,0,4120.0,No,9,Cancelled,,Mumbai,Maharashtra
+EC-500978,2025-12-25,C0250,Fashion,Handbag,Mobile,Paid Search,Cash on Delivery,1,3530.0,0,3177.0,Yes,9,Returned,,Jaipur,Rajasthan
+EC-500979,2025-12-25,C0243,Fashion,Cotton T-Shirt,Mobile,Direct,Debit Card,1,610.0,40,650.0,No,9,Delivered,5,Lucknow,Uttar Pradesh
+EC-500980,2025-12-25,C0246,Fashion,Cotton T-Shirt,Tablet,Organic Search,Net Banking,1,440.0,40,436.0,Yes,6,Delivered,4,Bengaluru,Karnataka
+EC-500981,2025-12-25,C0303,Electronics,Bluetooth Speaker,Mobile,Organic Search,UPI,1,2750.0,60,2810.0,No,6,Delivered,3,Chennai,Tamil Nadu
+EC-500982,2025-12-27,C0236,Home & Kitchen,LED Lamp,Mobile,Social Media,UPI,2,1700.0,0,3400.0,No,4,Delivered,5,Hyderabad,Telangana
+EC-500983,2025-12-27,C0100,Home & Kitchen,Air Fryer,Mobile,Paid Search,Net Banking,1,6080.0,99,6179.0,No,7,Delivered,4,Hyderabad,Telangana
+EC-500984,2025-12-27,C0126,Beauty,Face Serum,Tablet,Referral,UPI,1,530.0,0,530.0,No,2,Delivered,4,Mumbai,Maharashtra
+EC-500985,2025-12-27,C0174,Beauty,Hair Dryer,Mobile,Social Media,Credit Card,1,1850.0,0,1850.0,No,5,Delivered,3,Delhi,Delhi
+EC-500986,2025-12-27,C0163,Fashion,Cotton T-Shirt,Mobile,Organic Search,UPI,1,1120.0,40,1048.0,Yes,8,Delivered,4,Chennai,Tamil Nadu
+EC-500987,2025-12-28,C0347,Electronics,Power Bank,Desktop,Organic Search,Credit Card,1,1420.0,0,1420.0,No,4,Delivered,4,Pune,Maharashtra
+EC-500988,2025-12-28,C0256,Fashion,Handbag,Mobile,Social Media,Wallet,1,3090.0,99,3189.0,No,9,Delivered,3,Ahmedabad,Gujarat
+EC-500989,2025-12-29,C0342,Electronics,Smart Watch,Mobile,Email,Credit Card,1,9400.0,40,9440.0,No,2,Delivered,5,Kolkata,West Bengal
+EC-500990,2025-12-30,C0140,Sports,Cricket Bat,Mobile,Direct,UPI,1,3520.0,0,3168.0,Yes,4,Cancelled,,Bengaluru,Karnataka
+EC-500991,2025-12-30,C0055,Electronics,Wireless Earbuds,Mobile,Paid Search,Debit Card,2,3760.0,99,6867.0,Yes,8,Delivered,5,Pune,Maharashtra
+EC-500992,2025-12-30,C0200,Fashion,Handbag,Desktop,Paid Search,UPI,3,3330.0,99,10089.0,No,9,Delivered,3,Hyderabad,Telangana
+EC-500993,2025-12-31,C0328,Electronics,Smart Watch,Mobile,Organic Search,Debit Card,1,3650.0,0,3650.0,No,7,Cancelled,,Pune,Maharashtra
+EC-500994,2025-12-31,C0284,Sports,Dumbbell Set,Desktop,Organic Search,Wallet,1,3220.0,40,3260.0,No,2,Returned,,Jaipur,Rajasthan
+EC-500995,2025-12-31,C0068,Books & Stationery,Notebook Pack,Desktop,Social Media,Cash on Delivery,2,340.0,99,779.0,No,6,Delivered,3,Hyderabad,Telangana
+EC-500996,2025-12-31,C0262,Books & Stationery,Notebook Pack,Mobile,Organic Search,UPI,1,560.0,0,560.0,No,2,Cancelled,,Ahmedabad,Gujarat
+EC-500997,2025-12-31,C0342,Fashion,Cotton T-Shirt,Mobile,Email,UPI,2,1010.0,40,1858.0,Yes,5,Returned,,Ahmedabad,Gujarat
+EC-500998,2025-12-31,C0347,Electronics,Wireless Earbuds,Mobile,Organic Search,UPI,2,5890.0,60,11840.0,No,8,Delivered,5,Jaipur,Rajasthan
+EC-500999,2025-12-31,C0145,Fashion,Denim Jacket,Mobile,Paid Search,UPI,4,3090.0,60,11184.0,Yes,8,Delivered,3,Ahmedabad,Gujarat
+EC-501000,2025-12-31,C0122,Sports,Dumbbell Set,Desktop,Direct,Wallet,1,1790.0,0,1790.0,No,8,Delivered,4,Chennai,Tamil Nadu

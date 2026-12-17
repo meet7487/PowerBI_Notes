@@ -1,0 +1,217 @@
+ProjectID,ProjectName,TaskID,TaskName,Phase,Department,Owner,StartDate,PlannedEndDate,ActualEndDate,PlannedDays,ActualDays,PercentComplete,Status,Priority,BudgetINR,ActualCostINR,RiskLevel,TeamSize
+PRJ-01,ERP Implementation,PRJ-01-T01,Define scope,Initiation,IT,Suresh Agarwal,2024-09-01,2024-09-08,2024-09-08,7,7,100,Completed,Medium,114000,93000,Low,7
+PRJ-01,ERP Implementation,PRJ-01-T02,Stakeholder approval,Initiation,IT,Priya Joshi,2024-09-08,2024-09-21,2024-09-26,13,18,100,Completed,Low,124000,141000,Low,7
+PRJ-01,ERP Implementation,PRJ-01-T03,Budget sign-off,Initiation,IT,Nikhil Iyer,2024-09-21,2024-10-02,2024-10-06,11,15,100,Completed,High,118000,142000,High,4
+PRJ-01,ERP Implementation,PRJ-01-T04,Requirement gathering,Planning,IT,Karan Khan,2024-10-02,2024-10-19,2024-10-22,17,20,100,Completed,Medium,361000,317000,Medium,4
+PRJ-01,ERP Implementation,PRJ-01-T05,Project schedule,Planning,IT,Aditya Singh,2024-10-19,2024-11-19,2024-11-17,31,29,100,Completed,Medium,280000,289000,Low,11
+PRJ-01,ERP Implementation,PRJ-01-T06,Risk assessment,Planning,IT,Priya Joshi,2024-11-19,2024-12-14,2024-12-12,25,23,100,Completed,Low,322000,393000,Low,6
+PRJ-01,ERP Implementation,PRJ-01-T07,Solution design,Design,IT,Aditya Singh,2024-12-14,2024-12-27,2024-12-28,13,14,100,Completed,Medium,105000,113000,Low,6
+PRJ-01,ERP Implementation,PRJ-01-T08,Prototype review,Design,IT,Priya Joshi,2024-12-27,2025-01-09,,13,,65,Delayed,High,159000,85000,Low,2
+PRJ-01,ERP Implementation,PRJ-01-T09,Design approval,Design,IT,Mohit Bose,2025-01-09,2025-01-31,,22,,37,In Progress,Medium,206000,77000,Medium,7
+PRJ-01,ERP Implementation,PRJ-01-T10,Build core module,Development,IT,Suresh Agarwal,2025-01-31,2025-02-11,,11,,0,Not Started,Critical,234000,0,Low,11
+PRJ-01,ERP Implementation,PRJ-01-T11,Integration work,Development,IT,Priya Joshi,2025-02-11,2025-03-09,,26,,0,Not Started,Low,308000,0,Low,4
+PRJ-01,ERP Implementation,PRJ-01-T12,Vendor coordination,Development,IT,Aarav Reddy,2025-03-09,2025-04-07,,29,,0,Not Started,High,630000,0,High,2
+PRJ-01,ERP Implementation,PRJ-01-T13,Unit testing,Testing,IT,Priya Joshi,2025-04-07,2025-04-29,,22,,0,Not Started,Medium,232000,0,Medium,5
+PRJ-01,ERP Implementation,PRJ-01-T14,User acceptance testing,Testing,IT,Priya Joshi,2025-04-29,2025-05-11,,12,,0,On Hold,Medium,263000,0,Low,2
+PRJ-01,ERP Implementation,PRJ-01-T15,Go-live preparation,Deployment,IT,Kavya Kumar,2025-05-11,2025-06-10,,30,,0,Not Started,Low,506000,0,Medium,8
+PRJ-01,ERP Implementation,PRJ-01-T16,Production release,Deployment,IT,Suresh Agarwal,2025-06-10,2025-06-17,,7,,0,Not Started,High,152000,0,Medium,3
+PRJ-01,ERP Implementation,PRJ-01-T17,Post-release support,Deployment,IT,Diya Agarwal,2025-06-17,2025-07-21,,34,,0,Not Started,Medium,622000,0,Medium,6
+PRJ-01,ERP Implementation,PRJ-01-T18,Project closure,Deployment,IT,Mohit Bose,2025-07-21,2025-07-31,,10,,0,On Hold,High,87000,0,Low,10
+PRJ-02,Mobile App Launch,PRJ-02-T01,Define scope,Initiation,IT,Harsh Rao,2024-11-24,2024-12-28,2024-12-26,34,32,100,Completed,Medium,376000,451000,Medium,11
+PRJ-02,Mobile App Launch,PRJ-02-T02,Stakeholder approval,Initiation,IT,Harsh Rao,2024-12-28,2025-01-09,2025-01-13,12,16,100,Completed,High,246000,274000,Medium,3
+PRJ-02,Mobile App Launch,PRJ-02-T03,Budget sign-off,Initiation,IT,Diya Agarwal,2025-01-09,2025-01-16,2025-01-17,7,8,100,Completed,High,78000,71000,High,7
+PRJ-02,Mobile App Launch,PRJ-02-T04,Requirement gathering,Planning,IT,Ananya Gupta,2025-01-16,2025-02-03,2025-02-01,18,16,100,Completed,High,320000,381000,Medium,5
+PRJ-02,Mobile App Launch,PRJ-02-T05,Project schedule,Planning,IT,Aarav Reddy,2025-02-03,2025-02-22,2025-02-27,19,24,100,Completed,Medium,206000,179000,Low,10
+PRJ-02,Mobile App Launch,PRJ-02-T06,Risk assessment,Planning,IT,Suresh Agarwal,2025-02-22,2025-03-20,2025-03-16,26,22,100,Completed,Medium,423000,399000,High,8
+PRJ-02,Mobile App Launch,PRJ-02-T07,Solution design,Design,IT,Mohit Bose,2025-03-20,2025-04-04,2025-04-07,15,18,100,Completed,Medium,198000,250000,High,3
+PRJ-02,Mobile App Launch,PRJ-02-T08,Prototype review,Design,IT,Harsh Rao,2025-04-04,2025-04-15,2025-04-14,11,10,100,Completed,High,142000,124000,Medium,3
+PRJ-02,Mobile App Launch,PRJ-02-T09,Design approval,Design,IT,Aditya Singh,2025-04-15,2025-04-25,2025-04-25,10,10,100,Completed,Low,147000,151000,Low,3
+PRJ-02,Mobile App Launch,PRJ-02-T10,Build core module,Development,IT,Harsh Rao,2025-04-25,2025-05-18,,23,,65,In Progress,Critical,223000,143000,Low,10
+PRJ-02,Mobile App Launch,PRJ-02-T11,Integration work,Development,IT,Harsh Rao,2025-05-18,2025-06-09,,22,,75,In Progress,Medium,346000,298000,High,11
+PRJ-02,Mobile App Launch,PRJ-02-T12,Vendor coordination,Development,IT,Ananya Gupta,2025-06-09,2025-06-17,,8,,0,Not Started,Critical,120000,0,Low,7
+PRJ-02,Mobile App Launch,PRJ-02-T13,Unit testing,Testing,IT,Priya Joshi,2025-06-17,2025-06-24,,7,,0,Not Started,Medium,87000,0,Low,10
+PRJ-02,Mobile App Launch,PRJ-02-T14,User acceptance testing,Testing,IT,Harsh Rao,2025-06-24,2025-07-16,,22,,0,Not Started,Critical,374000,0,Low,5
+PRJ-02,Mobile App Launch,PRJ-02-T15,Go-live preparation,Deployment,IT,Harsh Rao,2025-07-16,2025-08-03,,18,,0,Not Started,Medium,360000,0,Medium,9
+PRJ-02,Mobile App Launch,PRJ-02-T16,Production release,Deployment,IT,Harsh Rao,2025-08-03,2025-08-19,,16,,0,Not Started,Medium,147000,0,High,8
+PRJ-02,Mobile App Launch,PRJ-02-T17,Post-release support,Deployment,IT,Karan Khan,2025-08-19,2025-08-25,,6,,0,Not Started,Medium,53000,0,Medium,7
+PRJ-02,Mobile App Launch,PRJ-02-T18,Project closure,Deployment,IT,Kavya Kumar,2025-08-25,2025-09-05,,11,,0,Not Started,Low,146000,0,Medium,10
+PRJ-03,Warehouse Automation,PRJ-03-T01,Define scope,Initiation,Operations,Mohit Bose,2024-11-01,2024-11-12,2024-11-11,11,10,100,Completed,High,234000,286000,Low,6
+PRJ-03,Warehouse Automation,PRJ-03-T02,Stakeholder approval,Initiation,Operations,Priya Joshi,2024-11-12,2024-12-05,2024-12-12,23,30,100,Completed,High,499000,627000,Low,3
+PRJ-03,Warehouse Automation,PRJ-03-T03,Budget sign-off,Initiation,Operations,Isha Kapoor,2024-12-05,2024-12-24,2024-12-29,19,24,100,Completed,Low,284000,338000,Low,7
+PRJ-03,Warehouse Automation,PRJ-03-T04,Requirement gathering,Planning,Operations,Aditya Singh,2024-12-24,2025-01-17,2025-01-24,24,31,100,Completed,Medium,279000,316000,High,4
+PRJ-03,Warehouse Automation,PRJ-03-T05,Project schedule,Planning,Operations,Harsh Rao,2025-01-17,2025-02-02,2025-02-01,16,15,100,Completed,High,295000,314000,High,2
+PRJ-03,Warehouse Automation,PRJ-03-T06,Risk assessment,Planning,Operations,Nikhil Iyer,2025-02-02,2025-03-04,2025-02-28,30,26,100,Completed,High,460000,370000,Low,7
+PRJ-03,Warehouse Automation,PRJ-03-T07,Solution design,Design,Operations,Kavya Kumar,2025-03-04,2025-03-24,2025-03-31,20,27,100,Completed,Low,269000,274000,Medium,7
+PRJ-03,Warehouse Automation,PRJ-03-T08,Prototype review,Design,Operations,Harsh Rao,2025-03-24,2025-04-25,2025-05-03,32,40,100,Completed,Low,572000,637000,Low,11
+PRJ-03,Warehouse Automation,PRJ-03-T09,Design approval,Design,Operations,Aditya Singh,2025-04-25,2025-05-27,,32,,64,In Progress,Medium,484000,302000,Low,6
+PRJ-03,Warehouse Automation,PRJ-03-T10,Build core module,Development,Operations,Mohit Bose,2025-05-27,2025-06-02,,6,,0,Not Started,Medium,87000,0,Low,6
+PRJ-03,Warehouse Automation,PRJ-03-T11,Integration work,Development,Operations,Karan Khan,2025-06-02,2025-06-19,,17,,0,On Hold,Low,247000,0,Medium,9
+PRJ-03,Warehouse Automation,PRJ-03-T12,Vendor coordination,Development,Operations,Harsh Rao,2025-06-19,2025-07-09,,20,,0,On Hold,High,425000,0,Low,9
+PRJ-03,Warehouse Automation,PRJ-03-T13,Unit testing,Testing,Operations,Harsh Rao,2025-07-09,2025-08-10,,32,,0,Not Started,Low,676000,0,Low,11
+PRJ-03,Warehouse Automation,PRJ-03-T14,User acceptance testing,Testing,Operations,Harsh Rao,2025-08-10,2025-09-05,,26,,0,Not Started,Medium,382000,0,Medium,10
+PRJ-03,Warehouse Automation,PRJ-03-T15,Go-live preparation,Deployment,Operations,Nikhil Iyer,2025-09-05,2025-09-20,,15,,0,Not Started,High,255000,0,Low,4
+PRJ-03,Warehouse Automation,PRJ-03-T16,Production release,Deployment,Operations,Priya Joshi,2025-09-20,2025-10-23,,33,,0,Not Started,Medium,420000,0,High,10
+PRJ-03,Warehouse Automation,PRJ-03-T17,Post-release support,Deployment,Operations,Harsh Rao,2025-10-23,2025-11-14,,22,,0,Not Started,Medium,223000,0,Low,10
+PRJ-03,Warehouse Automation,PRJ-03-T18,Project closure,Deployment,Operations,Harsh Rao,2025-11-14,2025-11-22,,8,,0,On Hold,Medium,79000,0,High,9
+PRJ-04,Brand Refresh Campaign,PRJ-04-T01,Define scope,Initiation,Marketing,Suresh Agarwal,2024-06-08,2024-07-10,2024-07-21,32,43,100,Completed,Low,401000,478000,High,6
+PRJ-04,Brand Refresh Campaign,PRJ-04-T02,Stakeholder approval,Initiation,Marketing,Nikhil Iyer,2024-07-10,2024-07-31,2024-08-08,21,29,100,Completed,Critical,416000,337000,Medium,2
+PRJ-04,Brand Refresh Campaign,PRJ-04-T03,Budget sign-off,Initiation,Marketing,Nikhil Iyer,2024-07-31,2024-09-01,2024-08-30,32,30,100,Completed,High,618000,559000,Medium,6
+PRJ-04,Brand Refresh Campaign,PRJ-04-T04,Requirement gathering,Planning,Marketing,Nikhil Iyer,2024-09-01,2024-09-28,2024-09-23,27,22,100,Completed,Low,514000,506000,Medium,3
+PRJ-04,Brand Refresh Campaign,PRJ-04-T05,Project schedule,Planning,Marketing,Ananya Gupta,2024-09-28,2024-11-01,2024-11-10,34,43,100,Completed,Low,672000,719000,High,10
+PRJ-04,Brand Refresh Campaign,PRJ-04-T06,Risk assessment,Planning,Marketing,Nikhil Iyer,2024-11-01,2024-11-10,2024-11-09,9,8,100,Completed,Medium,130000,136000,Medium,5
+PRJ-04,Brand Refresh Campaign,PRJ-04-T07,Solution design,Design,Marketing,Nikhil Iyer,2024-11-10,2024-12-08,2024-12-04,28,24,100,Completed,Critical,232000,263000,Medium,8
+PRJ-04,Brand Refresh Campaign,PRJ-04-T08,Prototype review,Design,Marketing,Aditya Singh,2024-12-08,2025-01-02,2025-01-08,25,31,100,Completed,High,267000,318000,Medium,10
+PRJ-04,Brand Refresh Campaign,PRJ-04-T09,Design approval,Design,Marketing,Priya Joshi,2025-01-02,2025-01-29,2025-01-30,27,28,100,Completed,High,368000,443000,Low,6
+PRJ-04,Brand Refresh Campaign,PRJ-04-T10,Build core module,Development,Marketing,Karan Khan,2025-01-29,2025-02-22,2025-02-24,24,26,100,Completed,High,383000,470000,Medium,5
+PRJ-04,Brand Refresh Campaign,PRJ-04-T11,Integration work,Development,Marketing,Nikhil Iyer,2025-02-22,2025-02-28,2025-02-28,6,6,100,Completed,Medium,65000,71000,Medium,4
+PRJ-04,Brand Refresh Campaign,PRJ-04-T12,Vendor coordination,Development,Marketing,Ananya Gupta,2025-02-28,2025-03-06,2025-03-05,6,5,100,Completed,High,69000,67000,Medium,8
+PRJ-04,Brand Refresh Campaign,PRJ-04-T13,Unit testing,Testing,Marketing,Nikhil Iyer,2025-03-06,2025-04-08,2025-04-08,33,33,100,Completed,Low,492000,557000,Low,5
+PRJ-04,Brand Refresh Campaign,PRJ-04-T14,User acceptance testing,Testing,Marketing,Isha Kapoor,2025-04-08,2025-05-01,2025-04-28,23,20,100,Completed,High,318000,272000,Low,11
+PRJ-04,Brand Refresh Campaign,PRJ-04-T15,Go-live preparation,Deployment,Marketing,Ananya Gupta,2025-05-01,2025-05-30,2025-05-28,29,27,100,Completed,Critical,355000,423000,High,11
+PRJ-04,Brand Refresh Campaign,PRJ-04-T16,Production release,Deployment,Marketing,Nikhil Iyer,2025-05-30,2025-06-09,,10,,36,In Progress,High,89000,36000,Low,7
+PRJ-04,Brand Refresh Campaign,PRJ-04-T17,Post-release support,Deployment,Marketing,Diya Agarwal,2025-06-09,2025-06-17,,8,,24,In Progress,High,66000,16000,Medium,5
+PRJ-04,Brand Refresh Campaign,PRJ-04-T18,Project closure,Deployment,Marketing,Mohit Bose,2025-06-17,2025-06-25,,8,,0,Not Started,Medium,165000,0,Medium,7
+PRJ-05,Payroll System Upgrade,PRJ-05-T01,Define scope,Initiation,HR,Karan Khan,2024-04-09,2024-05-01,2024-04-28,22,19,100,Completed,Critical,276000,304000,Low,7
+PRJ-05,Payroll System Upgrade,PRJ-05-T02,Stakeholder approval,Initiation,HR,Karan Khan,2024-05-01,2024-05-07,2024-05-07,6,6,100,Completed,Critical,70000,62000,Low,8
+PRJ-05,Payroll System Upgrade,PRJ-05-T03,Budget sign-off,Initiation,HR,Suresh Agarwal,2024-05-07,2024-05-13,2024-05-15,6,8,100,Completed,High,94000,112000,Medium,3
+PRJ-05,Payroll System Upgrade,PRJ-05-T04,Requirement gathering,Planning,HR,Suresh Agarwal,2024-05-13,2024-06-10,2024-06-05,28,23,100,Completed,Medium,442000,440000,Low,6
+PRJ-05,Payroll System Upgrade,PRJ-05-T05,Project schedule,Planning,HR,Karan Khan,2024-06-10,2024-07-10,2024-07-17,30,37,100,Completed,Medium,394000,345000,Medium,8
+PRJ-05,Payroll System Upgrade,PRJ-05-T06,Risk assessment,Planning,HR,Karan Khan,2024-07-10,2024-07-16,2024-07-17,6,7,100,Completed,Medium,83000,90000,Medium,4
+PRJ-05,Payroll System Upgrade,PRJ-05-T07,Solution design,Design,HR,Aarav Reddy,2024-07-16,2024-07-29,2024-07-30,13,14,100,Completed,High,158000,182000,Low,7
+PRJ-05,Payroll System Upgrade,PRJ-05-T08,Prototype review,Design,HR,Isha Kapoor,2024-07-29,2024-08-13,2024-08-18,15,20,100,Completed,Medium,234000,272000,Medium,6
+PRJ-05,Payroll System Upgrade,PRJ-05-T09,Design approval,Design,HR,Aarav Reddy,2024-08-13,2024-08-25,2024-08-29,12,16,100,Completed,Medium,172000,211000,Low,8
+PRJ-05,Payroll System Upgrade,PRJ-05-T10,Build core module,Development,HR,Aditya Singh,2024-08-25,2024-09-21,2024-09-30,27,36,100,Completed,Medium,589000,673000,Medium,10
+PRJ-05,Payroll System Upgrade,PRJ-05-T11,Integration work,Development,HR,Karan Khan,2024-09-21,2024-10-08,2024-10-07,17,16,100,Completed,Medium,285000,319000,Medium,3
+PRJ-05,Payroll System Upgrade,PRJ-05-T12,Vendor coordination,Development,HR,Karan Khan,2024-10-08,2024-11-03,2024-11-07,26,30,100,Completed,Medium,417000,540000,Medium,10
+PRJ-05,Payroll System Upgrade,PRJ-05-T13,Unit testing,Testing,HR,Karan Khan,2024-11-03,2024-11-16,2024-11-15,13,12,100,Completed,High,178000,181000,Low,10
+PRJ-05,Payroll System Upgrade,PRJ-05-T14,User acceptance testing,Testing,HR,Mohit Bose,2024-11-16,2024-12-09,2024-12-08,23,22,100,Completed,Medium,283000,325000,Low,7
+PRJ-05,Payroll System Upgrade,PRJ-05-T15,Go-live preparation,Deployment,HR,Karan Khan,2024-12-09,2024-12-20,2024-12-23,11,14,100,Completed,Low,191000,214000,Low,5
+PRJ-05,Payroll System Upgrade,PRJ-05-T16,Production release,Deployment,HR,Suresh Agarwal,2024-12-20,2025-01-21,2025-01-25,32,36,100,Completed,High,289000,371000,Low,5
+PRJ-05,Payroll System Upgrade,PRJ-05-T17,Post-release support,Deployment,HR,Aditya Singh,2025-01-21,2025-01-28,,7,,76,In Progress,Low,73000,70000,High,5
+PRJ-05,Payroll System Upgrade,PRJ-05-T18,Project closure,Deployment,HR,Aditya Singh,2025-01-28,2025-02-28,,31,,0,Not Started,High,629000,0,Low,8
+PRJ-06,Customer Portal,PRJ-06-T01,Define scope,Initiation,IT,Harsh Rao,2024-04-24,2024-05-14,2024-05-13,20,19,100,Completed,Medium,418000,429000,Low,10
+PRJ-06,Customer Portal,PRJ-06-T02,Stakeholder approval,Initiation,IT,Aditya Singh,2024-05-14,2024-06-10,2024-06-10,27,27,100,Completed,Medium,403000,507000,Medium,9
+PRJ-06,Customer Portal,PRJ-06-T03,Budget sign-off,Initiation,IT,Harsh Rao,2024-06-10,2024-06-24,2024-06-28,14,18,100,Completed,Medium,278000,262000,High,4
+PRJ-06,Customer Portal,PRJ-06-T04,Requirement gathering,Planning,IT,Harsh Rao,2024-06-24,2024-07-03,2024-07-04,9,10,100,Completed,Medium,89000,72000,Medium,8
+PRJ-06,Customer Portal,PRJ-06-T05,Project schedule,Planning,IT,Kavya Kumar,2024-07-03,2024-07-24,2024-07-26,21,23,100,Completed,Medium,394000,316000,High,7
+PRJ-06,Customer Portal,PRJ-06-T06,Risk assessment,Planning,IT,Harsh Rao,2024-07-24,2024-08-15,2024-08-17,22,24,100,Completed,Medium,409000,449000,Low,4
+PRJ-06,Customer Portal,PRJ-06-T07,Solution design,Design,IT,Ananya Gupta,2024-08-15,2024-09-06,2024-09-07,22,23,100,Completed,High,242000,222000,Medium,5
+PRJ-06,Customer Portal,PRJ-06-T08,Prototype review,Design,IT,Harsh Rao,2024-09-06,2024-09-11,2024-09-12,5,6,100,Completed,Medium,55000,64000,High,9
+PRJ-06,Customer Portal,PRJ-06-T09,Design approval,Design,IT,Diya Agarwal,2024-09-11,2024-09-16,2024-09-16,5,5,100,Completed,Medium,52000,56000,Medium,11
+PRJ-06,Customer Portal,PRJ-06-T10,Build core module,Development,IT,Nikhil Iyer,2024-09-16,2024-10-07,2024-10-10,21,24,100,Completed,Low,185000,195000,Medium,4
+PRJ-06,Customer Portal,PRJ-06-T11,Integration work,Development,IT,Diya Agarwal,2024-10-07,2024-10-26,2024-10-30,19,23,100,Completed,Medium,344000,410000,Low,7
+PRJ-06,Customer Portal,PRJ-06-T12,Vendor coordination,Development,IT,Harsh Rao,2024-10-26,2024-11-20,2024-11-23,25,28,100,Completed,Critical,406000,330000,Low,3
+PRJ-06,Customer Portal,PRJ-06-T13,Unit testing,Testing,IT,Aditya Singh,2024-11-20,2024-12-11,2024-12-17,21,27,100,Completed,Medium,324000,281000,Low,6
+PRJ-06,Customer Portal,PRJ-06-T14,User acceptance testing,Testing,IT,Harsh Rao,2024-12-11,2024-12-17,2024-12-18,6,7,100,Completed,Medium,91000,96000,Medium,2
+PRJ-06,Customer Portal,PRJ-06-T15,Go-live preparation,Deployment,IT,Aditya Singh,2024-12-17,2024-12-27,2024-12-30,10,13,100,Completed,Low,200000,233000,Medium,3
+PRJ-06,Customer Portal,PRJ-06-T16,Production release,Deployment,IT,Diya Agarwal,2024-12-27,2025-01-20,2025-01-23,24,27,100,Completed,Medium,507000,430000,Low,3
+PRJ-06,Customer Portal,PRJ-06-T17,Post-release support,Deployment,IT,Suresh Agarwal,2025-01-20,2025-02-01,,12,,27,Delayed,High,185000,60000,Medium,10
+PRJ-06,Customer Portal,PRJ-06-T18,Project closure,Deployment,IT,Harsh Rao,2025-02-01,2025-02-23,,22,,0,Not Started,Medium,207000,0,Medium,6
+PRJ-07,New Store Rollout,PRJ-07-T01,Define scope,Initiation,Operations,Harsh Rao,2024-05-20,2024-05-31,2024-06-02,11,13,100,Completed,High,126000,145000,Medium,5
+PRJ-07,New Store Rollout,PRJ-07-T02,Stakeholder approval,Initiation,Operations,Ananya Gupta,2024-05-31,2024-06-28,2024-06-29,28,29,100,Completed,Medium,464000,415000,Medium,2
+PRJ-07,New Store Rollout,PRJ-07-T03,Budget sign-off,Initiation,Operations,Harsh Rao,2024-06-28,2024-07-08,2024-07-11,10,13,100,Completed,High,161000,146000,Medium,9
+PRJ-07,New Store Rollout,PRJ-07-T04,Requirement gathering,Planning,Operations,Kavya Kumar,2024-07-08,2024-08-10,2024-08-12,33,35,100,Completed,Critical,634000,693000,Medium,2
+PRJ-07,New Store Rollout,PRJ-07-T05,Project schedule,Planning,Operations,Karan Khan,2024-08-10,2024-08-24,2024-08-23,14,13,100,Completed,Medium,161000,177000,Medium,8
+PRJ-07,New Store Rollout,PRJ-07-T06,Risk assessment,Planning,Operations,Ananya Gupta,2024-08-24,2024-09-02,2024-09-05,9,12,100,Completed,High,119000,119000,Low,6
+PRJ-07,New Store Rollout,PRJ-07-T07,Solution design,Design,Operations,Harsh Rao,2024-09-02,2024-09-28,2024-09-30,26,28,100,Completed,Medium,348000,371000,Low,8
+PRJ-07,New Store Rollout,PRJ-07-T08,Prototype review,Design,Operations,Harsh Rao,2024-09-28,2024-10-03,,5,,27,In Progress,Medium,74000,22000,Medium,8
+PRJ-07,New Store Rollout,PRJ-07-T09,Design approval,Design,Operations,Priya Joshi,2024-10-03,2024-10-08,,5,,0,Not Started,High,70000,0,Low,10
+PRJ-07,New Store Rollout,PRJ-07-T10,Build core module,Development,Operations,Harsh Rao,2024-10-08,2024-10-14,,6,,0,On Hold,High,111000,0,High,6
+PRJ-07,New Store Rollout,PRJ-07-T11,Integration work,Development,Operations,Harsh Rao,2024-10-14,2024-10-21,,7,,0,Not Started,Medium,95000,0,High,10
+PRJ-07,New Store Rollout,PRJ-07-T12,Vendor coordination,Development,Operations,Harsh Rao,2024-10-21,2024-11-07,,17,,0,Not Started,High,309000,0,Medium,6
+PRJ-07,New Store Rollout,PRJ-07-T13,Unit testing,Testing,Operations,Nikhil Iyer,2024-11-07,2024-12-10,,33,,0,Not Started,Medium,716000,0,Low,4
+PRJ-07,New Store Rollout,PRJ-07-T14,User acceptance testing,Testing,Operations,Harsh Rao,2024-12-10,2025-01-13,,34,,0,Not Started,Critical,626000,0,Medium,10
+PRJ-07,New Store Rollout,PRJ-07-T15,Go-live preparation,Deployment,Operations,Priya Joshi,2025-01-13,2025-02-03,,21,,0,Not Started,High,169000,0,Medium,4
+PRJ-07,New Store Rollout,PRJ-07-T16,Production release,Deployment,Operations,Diya Agarwal,2025-02-03,2025-02-18,,15,,0,Not Started,Low,216000,0,Medium,10
+PRJ-07,New Store Rollout,PRJ-07-T17,Post-release support,Deployment,Operations,Diya Agarwal,2025-02-18,2025-03-05,,15,,0,Not Started,Medium,308000,0,Low,6
+PRJ-07,New Store Rollout,PRJ-07-T18,Project closure,Deployment,Operations,Suresh Agarwal,2025-03-05,2025-04-04,,30,,0,Not Started,Medium,387000,0,Medium,10
+PRJ-08,Data Warehouse Build,PRJ-08-T01,Define scope,Initiation,IT,Mohit Bose,2024-01-07,2024-01-16,2024-01-19,9,12,100,Completed,Low,90000,92000,Medium,10
+PRJ-08,Data Warehouse Build,PRJ-08-T02,Stakeholder approval,Initiation,IT,Mohit Bose,2024-01-16,2024-02-19,2024-02-21,34,36,100,Completed,Medium,598000,664000,Low,11
+PRJ-08,Data Warehouse Build,PRJ-08-T03,Budget sign-off,Initiation,IT,Aditya Singh,2024-02-19,2024-03-19,2024-03-26,29,36,100,Completed,Low,504000,653000,High,11
+PRJ-08,Data Warehouse Build,PRJ-08-T04,Requirement gathering,Planning,IT,Diya Agarwal,2024-03-19,2024-04-12,2024-04-08,24,20,100,Completed,Critical,369000,431000,Medium,11
+PRJ-08,Data Warehouse Build,PRJ-08-T05,Project schedule,Planning,IT,Nikhil Iyer,2024-04-12,2024-04-19,2024-04-19,7,7,100,Completed,High,113000,104000,Low,9
+PRJ-08,Data Warehouse Build,PRJ-08-T06,Risk assessment,Planning,IT,Priya Joshi,2024-04-19,2024-05-08,2024-05-11,19,22,100,Completed,High,186000,160000,Medium,10
+PRJ-08,Data Warehouse Build,PRJ-08-T07,Solution design,Design,IT,Harsh Rao,2024-05-08,2024-05-21,2024-05-20,13,12,100,Completed,Medium,178000,153000,Low,10
+PRJ-08,Data Warehouse Build,PRJ-08-T08,Prototype review,Design,IT,Priya Joshi,2024-05-21,2024-06-05,2024-06-06,15,16,100,Completed,Medium,129000,129000,Low,5
+PRJ-08,Data Warehouse Build,PRJ-08-T09,Design approval,Design,IT,Priya Joshi,2024-06-05,2024-07-04,,29,,59,In Progress,Low,509000,363000,Medium,2
+PRJ-08,Data Warehouse Build,PRJ-08-T10,Build core module,Development,IT,Priya Joshi,2024-07-04,2024-07-11,,7,,41,In Progress,High,116000,49000,Medium,4
+PRJ-08,Data Warehouse Build,PRJ-08-T11,Integration work,Development,IT,Priya Joshi,2024-07-11,2024-08-05,,25,,0,Not Started,Medium,531000,0,Low,9
+PRJ-08,Data Warehouse Build,PRJ-08-T12,Vendor coordination,Development,IT,Priya Joshi,2024-08-05,2024-08-30,,25,,0,Not Started,Medium,355000,0,Medium,10
+PRJ-08,Data Warehouse Build,PRJ-08-T13,Unit testing,Testing,IT,Priya Joshi,2024-08-30,2024-09-13,,14,,0,Not Started,High,268000,0,Low,2
+PRJ-08,Data Warehouse Build,PRJ-08-T14,User acceptance testing,Testing,IT,Kavya Kumar,2024-09-13,2024-09-18,,5,,0,Not Started,Medium,54000,0,Medium,5
+PRJ-08,Data Warehouse Build,PRJ-08-T15,Go-live preparation,Deployment,IT,Suresh Agarwal,2024-09-18,2024-09-25,,7,,0,Not Started,Medium,93000,0,Low,2
+PRJ-08,Data Warehouse Build,PRJ-08-T16,Production release,Deployment,IT,Priya Joshi,2024-09-25,2024-10-04,,9,,0,On Hold,Medium,77000,0,Medium,10
+PRJ-08,Data Warehouse Build,PRJ-08-T17,Post-release support,Deployment,IT,Harsh Rao,2024-10-04,2024-10-18,,14,,0,Not Started,Medium,280000,0,Low,6
+PRJ-08,Data Warehouse Build,PRJ-08-T18,Project closure,Deployment,IT,Karan Khan,2024-10-18,2024-11-13,,26,,0,Not Started,Medium,240000,0,High,3
+PRJ-09,Compliance Audit Program,PRJ-09-T01,Define scope,Initiation,Finance,Aarav Reddy,2024-01-30,2024-03-02,2024-03-01,32,31,100,Completed,High,570000,616000,Low,9
+PRJ-09,Compliance Audit Program,PRJ-09-T02,Stakeholder approval,Initiation,Finance,Kavya Kumar,2024-03-02,2024-03-12,2024-03-11,10,9,100,Completed,Low,219000,201000,Low,9
+PRJ-09,Compliance Audit Program,PRJ-09-T03,Budget sign-off,Initiation,Finance,Kavya Kumar,2024-03-12,2024-04-06,2024-04-10,25,29,100,Completed,Medium,412000,356000,Low,10
+PRJ-09,Compliance Audit Program,PRJ-09-T04,Requirement gathering,Planning,Finance,Kavya Kumar,2024-04-06,2024-04-13,2024-04-16,7,10,100,Completed,Medium,93000,84000,Low,3
+PRJ-09,Compliance Audit Program,PRJ-09-T05,Project schedule,Planning,Finance,Isha Kapoor,2024-04-13,2024-04-22,2024-04-20,9,7,100,Completed,Medium,187000,207000,Medium,3
+PRJ-09,Compliance Audit Program,PRJ-09-T06,Risk assessment,Planning,Finance,Kavya Kumar,2024-04-22,2024-04-27,2024-04-27,5,5,100,Completed,Medium,60000,58000,Medium,7
+PRJ-09,Compliance Audit Program,PRJ-09-T07,Solution design,Design,Finance,Suresh Agarwal,2024-04-27,2024-05-05,2024-05-06,8,9,100,Completed,Medium,147000,177000,Low,11
+PRJ-09,Compliance Audit Program,PRJ-09-T08,Prototype review,Design,Finance,Karan Khan,2024-05-05,2024-05-30,2024-05-30,25,25,100,Completed,High,489000,437000,Medium,7
+PRJ-09,Compliance Audit Program,PRJ-09-T09,Design approval,Design,Finance,Kavya Kumar,2024-05-30,2024-06-07,2024-06-09,8,10,100,Completed,Low,92000,82000,High,4
+PRJ-09,Compliance Audit Program,PRJ-09-T10,Build core module,Development,Finance,Nikhil Iyer,2024-06-07,2024-06-23,2024-06-20,16,13,100,Completed,Medium,226000,270000,Low,4
+PRJ-09,Compliance Audit Program,PRJ-09-T11,Integration work,Development,Finance,Nikhil Iyer,2024-06-23,2024-07-26,2024-07-19,33,26,100,Completed,Low,532000,679000,Medium,9
+PRJ-09,Compliance Audit Program,PRJ-09-T12,Vendor coordination,Development,Finance,Kavya Kumar,2024-07-26,2024-08-12,2024-08-12,17,17,100,Completed,Medium,243000,224000,Medium,8
+PRJ-09,Compliance Audit Program,PRJ-09-T13,Unit testing,Testing,Finance,Ananya Gupta,2024-08-12,2024-09-08,2024-09-08,27,27,100,Completed,Medium,399000,468000,Low,4
+PRJ-09,Compliance Audit Program,PRJ-09-T14,User acceptance testing,Testing,Finance,Kavya Kumar,2024-09-08,2024-09-30,,22,,71,In Progress,Low,365000,283000,Low,8
+PRJ-09,Compliance Audit Program,PRJ-09-T15,Go-live preparation,Deployment,Finance,Isha Kapoor,2024-09-30,2024-10-30,,30,,57,In Progress,Medium,450000,282000,Low,9
+PRJ-09,Compliance Audit Program,PRJ-09-T16,Production release,Deployment,Finance,Kavya Kumar,2024-10-30,2024-11-06,,7,,0,Not Started,Critical,76000,0,Medium,6
+PRJ-09,Compliance Audit Program,PRJ-09-T17,Post-release support,Deployment,Finance,Kavya Kumar,2024-11-06,2024-11-15,,9,,0,Not Started,High,166000,0,High,3
+PRJ-09,Compliance Audit Program,PRJ-09-T18,Project closure,Deployment,Finance,Kavya Kumar,2024-11-15,2024-11-22,,7,,0,On Hold,Low,104000,0,Medium,3
+PRJ-10,Training Academy,PRJ-10-T01,Define scope,Initiation,HR,Isha Kapoor,2024-10-30,2024-11-11,2024-11-11,12,12,100,Completed,Low,211000,263000,High,10
+PRJ-10,Training Academy,PRJ-10-T02,Stakeholder approval,Initiation,HR,Priya Joshi,2024-11-11,2024-12-05,2024-12-07,24,26,100,Completed,High,297000,315000,Medium,2
+PRJ-10,Training Academy,PRJ-10-T03,Budget sign-off,Initiation,HR,Priya Joshi,2024-12-05,2024-12-31,2024-12-30,26,25,100,Completed,High,563000,584000,Low,6
+PRJ-10,Training Academy,PRJ-10-T04,Requirement gathering,Planning,HR,Kavya Kumar,2024-12-31,2025-01-15,2025-01-14,15,14,100,Completed,Low,327000,304000,High,5
+PRJ-10,Training Academy,PRJ-10-T05,Project schedule,Planning,HR,Priya Joshi,2025-01-15,2025-01-24,2025-01-23,9,8,100,Completed,Medium,171000,160000,Medium,10
+PRJ-10,Training Academy,PRJ-10-T06,Risk assessment,Planning,HR,Isha Kapoor,2025-01-24,2025-02-07,2025-02-06,14,13,100,Completed,High,118000,149000,Low,7
+PRJ-10,Training Academy,PRJ-10-T07,Solution design,Design,HR,Priya Joshi,2025-02-07,2025-02-12,2025-02-13,5,6,100,Completed,High,108000,131000,High,3
+PRJ-10,Training Academy,PRJ-10-T08,Prototype review,Design,HR,Nikhil Iyer,2025-02-12,2025-03-12,2025-03-15,28,31,100,Completed,Low,419000,418000,Low,5
+PRJ-10,Training Academy,PRJ-10-T09,Design approval,Design,HR,Ananya Gupta,2025-03-12,2025-04-03,2025-04-06,22,25,100,Completed,High,282000,234000,High,11
+PRJ-10,Training Academy,PRJ-10-T10,Build core module,Development,HR,Harsh Rao,2025-04-03,2025-04-25,2025-04-22,22,19,100,Completed,Low,244000,245000,Medium,2
+PRJ-10,Training Academy,PRJ-10-T11,Integration work,Development,HR,Isha Kapoor,2025-04-25,2025-05-23,2025-05-25,28,30,100,Completed,Medium,372000,478000,High,3
+PRJ-10,Training Academy,PRJ-10-T12,Vendor coordination,Development,HR,Priya Joshi,2025-05-23,2025-06-03,2025-06-03,11,11,100,Completed,Critical,103000,103000,Medium,11
+PRJ-10,Training Academy,PRJ-10-T13,Unit testing,Testing,HR,Harsh Rao,2025-06-03,2025-06-11,2025-06-13,8,10,100,Completed,High,68000,84000,Medium,11
+PRJ-10,Training Academy,PRJ-10-T14,User acceptance testing,Testing,HR,Aditya Singh,2025-06-11,2025-07-03,,22,,34,Delayed,Medium,201000,62000,Low,6
+PRJ-10,Training Academy,PRJ-10-T15,Go-live preparation,Deployment,HR,Mohit Bose,2025-07-03,2025-07-15,,12,,22,In Progress,Medium,173000,47000,Medium,10
+PRJ-10,Training Academy,PRJ-10-T16,Production release,Deployment,HR,Isha Kapoor,2025-07-15,2025-08-18,,34,,0,Not Started,High,404000,0,Medium,5
+PRJ-10,Training Academy,PRJ-10-T17,Post-release support,Deployment,HR,Priya Joshi,2025-08-18,2025-08-25,,7,,0,Not Started,High,73000,0,Medium,3
+PRJ-10,Training Academy,PRJ-10-T18,Project closure,Deployment,HR,Priya Joshi,2025-08-25,2025-09-22,,28,,0,Not Started,Medium,261000,0,Medium,3
+PRJ-11,Supply Chain Optimization,PRJ-11-T01,Define scope,Initiation,Operations,Kavya Kumar,2024-01-24,2024-02-19,2024-02-20,26,27,100,Completed,High,319000,295000,Medium,6
+PRJ-11,Supply Chain Optimization,PRJ-11-T02,Stakeholder approval,Initiation,Operations,Diya Agarwal,2024-02-19,2024-03-06,2024-03-08,16,18,100,Completed,Medium,196000,171000,Medium,10
+PRJ-11,Supply Chain Optimization,PRJ-11-T03,Budget sign-off,Initiation,Operations,Kavya Kumar,2024-03-06,2024-03-24,2024-03-25,18,19,100,Completed,High,195000,239000,Medium,11
+PRJ-11,Supply Chain Optimization,PRJ-11-T04,Requirement gathering,Planning,Operations,Ananya Gupta,2024-03-24,2024-04-15,2024-04-23,22,30,100,Completed,Critical,450000,391000,Medium,10
+PRJ-11,Supply Chain Optimization,PRJ-11-T05,Project schedule,Planning,Operations,Ananya Gupta,2024-04-15,2024-05-03,2024-05-04,18,19,100,Completed,Medium,234000,276000,Medium,7
+PRJ-11,Supply Chain Optimization,PRJ-11-T06,Risk assessment,Planning,Operations,Aarav Reddy,2024-05-03,2024-06-05,2024-06-14,33,42,100,Completed,High,345000,281000,Low,6
+PRJ-11,Supply Chain Optimization,PRJ-11-T07,Solution design,Design,Operations,Diya Agarwal,2024-06-05,2024-06-26,2024-07-04,21,29,100,Completed,Low,265000,292000,Low,5
+PRJ-11,Supply Chain Optimization,PRJ-11-T08,Prototype review,Design,Operations,Aditya Singh,2024-06-26,2024-07-12,2024-07-13,16,17,100,Completed,Low,330000,327000,Medium,4
+PRJ-11,Supply Chain Optimization,PRJ-11-T09,Design approval,Design,Operations,Ananya Gupta,2024-07-12,2024-08-05,2024-08-14,24,33,100,Completed,Medium,317000,305000,Low,11
+PRJ-11,Supply Chain Optimization,PRJ-11-T10,Build core module,Development,Operations,Nikhil Iyer,2024-08-05,2024-08-31,2024-08-27,26,22,100,Completed,High,412000,394000,Low,5
+PRJ-11,Supply Chain Optimization,PRJ-11-T11,Integration work,Development,Operations,Suresh Agarwal,2024-08-31,2024-09-06,,6,,66,In Progress,High,102000,60000,Medium,11
+PRJ-11,Supply Chain Optimization,PRJ-11-T12,Vendor coordination,Development,Operations,Ananya Gupta,2024-09-06,2024-09-28,,22,,25,Delayed,Critical,285000,93000,Low,6
+PRJ-11,Supply Chain Optimization,PRJ-11-T13,Unit testing,Testing,Operations,Ananya Gupta,2024-09-28,2024-10-14,,16,,0,On Hold,Low,273000,0,Low,10
+PRJ-11,Supply Chain Optimization,PRJ-11-T14,User acceptance testing,Testing,Operations,Ananya Gupta,2024-10-14,2024-10-27,,13,,0,Not Started,Medium,245000,0,Low,7
+PRJ-11,Supply Chain Optimization,PRJ-11-T15,Go-live preparation,Deployment,Operations,Ananya Gupta,2024-10-27,2024-11-30,,34,,0,Not Started,Low,430000,0,Medium,8
+PRJ-11,Supply Chain Optimization,PRJ-11-T16,Production release,Deployment,Operations,Karan Khan,2024-11-30,2024-12-15,,15,,0,Not Started,High,129000,0,Low,2
+PRJ-11,Supply Chain Optimization,PRJ-11-T17,Post-release support,Deployment,Operations,Ananya Gupta,2024-12-15,2024-12-30,,15,,0,Not Started,High,328000,0,Low,11
+PRJ-11,Supply Chain Optimization,PRJ-11-T18,Project closure,Deployment,Operations,Ananya Gupta,2024-12-30,2025-01-09,,10,,0,Not Started,High,192000,0,Medium,7
+PRJ-12,Loyalty Program Launch,PRJ-12-T01,Define scope,Initiation,Marketing,Mohit Bose,2024-03-25,2024-04-14,2024-04-20,20,26,100,Completed,Low,303000,346000,Medium,5
+PRJ-12,Loyalty Program Launch,PRJ-12-T02,Stakeholder approval,Initiation,Marketing,Mohit Bose,2024-04-14,2024-04-28,2024-04-28,14,14,100,Completed,High,114000,146000,Low,3
+PRJ-12,Loyalty Program Launch,PRJ-12-T03,Budget sign-off,Initiation,Marketing,Priya Joshi,2024-04-28,2024-05-17,2024-05-19,19,21,100,Completed,High,367000,425000,Low,11
+PRJ-12,Loyalty Program Launch,PRJ-12-T04,Requirement gathering,Planning,Marketing,Harsh Rao,2024-05-17,2024-06-13,2024-06-20,27,34,100,Completed,Medium,464000,378000,Medium,4
+PRJ-12,Loyalty Program Launch,PRJ-12-T05,Project schedule,Planning,Marketing,Ananya Gupta,2024-06-13,2024-07-03,2024-07-10,20,27,100,Completed,Medium,396000,419000,Low,11
+PRJ-12,Loyalty Program Launch,PRJ-12-T06,Risk assessment,Planning,Marketing,Kavya Kumar,2024-07-03,2024-07-24,2024-07-31,21,28,100,Completed,Medium,330000,266000,High,6
+PRJ-12,Loyalty Program Launch,PRJ-12-T07,Solution design,Design,Marketing,Mohit Bose,2024-07-24,2024-08-20,2024-08-21,27,28,100,Completed,Critical,539000,693000,Low,6
+PRJ-12,Loyalty Program Launch,PRJ-12-T08,Prototype review,Design,Marketing,Aditya Singh,2024-08-20,2024-09-15,2024-09-17,26,28,100,Completed,Medium,321000,350000,Low,11
+PRJ-12,Loyalty Program Launch,PRJ-12-T09,Design approval,Design,Marketing,Mohit Bose,2024-09-15,2024-09-28,2024-10-01,13,16,100,Completed,High,154000,167000,High,2
+PRJ-12,Loyalty Program Launch,PRJ-12-T10,Build core module,Development,Marketing,Aarav Reddy,2024-09-28,2024-10-21,,23,,42,In Progress,Medium,260000,100000,Low,6
+PRJ-12,Loyalty Program Launch,PRJ-12-T11,Integration work,Development,Marketing,Mohit Bose,2024-10-21,2024-10-26,,5,,32,In Progress,High,110000,42000,Low,6
+PRJ-12,Loyalty Program Launch,PRJ-12-T12,Vendor coordination,Development,Marketing,Kavya Kumar,2024-10-26,2024-11-10,,15,,0,Not Started,Medium,199000,0,Low,7
+PRJ-12,Loyalty Program Launch,PRJ-12-T13,Unit testing,Testing,Marketing,Mohit Bose,2024-11-10,2024-12-14,,34,,0,Not Started,Medium,583000,0,Medium,11
+PRJ-12,Loyalty Program Launch,PRJ-12-T14,User acceptance testing,Testing,Marketing,Diya Agarwal,2024-12-14,2024-12-20,,6,,0,Not Started,Medium,68000,0,Medium,7
+PRJ-12,Loyalty Program Launch,PRJ-12-T15,Go-live preparation,Deployment,Marketing,Kavya Kumar,2024-12-20,2025-01-16,,27,,0,Not Started,High,264000,0,Low,3
+PRJ-12,Loyalty Program Launch,PRJ-12-T16,Production release,Deployment,Marketing,Mohit Bose,2025-01-16,2025-02-03,,18,,0,Not Started,Medium,342000,0,Medium,2
+PRJ-12,Loyalty Program Launch,PRJ-12-T17,Post-release support,Deployment,Marketing,Suresh Agarwal,2025-02-03,2025-03-06,,31,,0,Not Started,High,317000,0,Low,3
+PRJ-12,Loyalty Program Launch,PRJ-12-T18,Project closure,Deployment,Marketing,Mohit Bose,2025-03-06,2025-03-15,,9,,0,Not Started,Medium,148000,0,High,11
